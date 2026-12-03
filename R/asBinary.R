@@ -9,20 +9,24 @@
 #' to 0.
 #'
 #' For **numeric** input, values must already be 0 or 1 (or `NA`);
-#' any other value raises an error.
+#' any other value raises an error. Both codes need not occur.
 #'
-#' For **factor** input, the vector must have exactly two levels. By
-#' default the second level is coded as 1. Use `pos` to specify which
-#' level should be coded as 1.
+#' For both, `pos = 0` (or `FALSE`) reverses the coding, `pos = 1` (or
+#' `TRUE`) keeps it.
+#'
+#' For **factor** input, the vector must have exactly two levels; one of
+#' them may be unobserved. By default the second level is coded as 1. Use
+#' `pos` to specify which level should be coded as 1.
 #'
 #' For **character** input, the vector must have exactly two distinct
-#' non-missing values. By default the alphabetically second value is coded
-#' as 1. The same `pos` logic applies.
+#' non-missing values, both observed. By default the alphabetically second
+#' value is coded as 1. The same `pos` logic applies.
 #'
 #' @param x a logical, numeric, integer, factor, or character vector.
-#' @param pos optional positive value. If supplied, observations equal to
-#'   `pos` are coded as 1 and all others as 0. Must be one of the
-#'   observed values or factor levels.
+#' @param pos optional positive value, a single non-missing value. If
+#'   supplied, observations equal to `pos` are coded as 1 and all others
+#'   as 0. Must be one of the observed values or factor levels; for
+#'   logical or numeric input, 0/`FALSE` or 1/`TRUE`.
 #' @param warn logical. If `TRUE` (default), a warning is issued when
 #'   a factor or character vector is coerced to binary without an explicit
 #'   `pos`, indicating which value is coded as 1.
@@ -36,8 +40,9 @@
 #' # logical
 #' asBinary(c(TRUE, FALSE, TRUE))
 #'
-#' # numeric (already binary)
+#' # numeric (already binary), and reversed
 #' asBinary(c(0, 1, 1, 0))
+#' asBinary(c(0, 1, 1, 0), pos = 0)
 #'
 #' # factor: second level coded as 1 by default
 #' asBinary(factor(c("control", "treatment", "control")))
@@ -57,19 +62,26 @@
 #' @export
 asBinary <- function(x, pos = NULL, warn = TRUE) {
 
-  ## -------------------------------------------------------------------
-  ## logical
-  ## -------------------------------------------------------------------
-  if (is.logical(x))
-    return(as.numeric(x))
+  if (!is.null(pos) && (length(pos) != 1L || anyNA(pos)))
+    stop("'pos' must be a single non-missing value")
 
   ## -------------------------------------------------------------------
-  ## numeric / integer
+  ## logical / numeric / integer: already 0/1, 'pos' may only reverse
   ## -------------------------------------------------------------------
-  if (is.numeric(x)) {
-    if (!all(x %in% c(0, 1, NA)))
+  if (is.logical(x) || is.numeric(x)) {
+
+    if (is.numeric(x) && !all(x %in% c(0, 1, NA)))
       stop("numeric 'x' must contain only 0, 1, or NA")
-    return(as.numeric(x))
+
+    result <- as.numeric(x)
+
+    if (is.null(pos))
+      return(result)
+
+    if (!pos %in% c(0, 1))
+      stop("'pos' must be 0 or 1 (FALSE or TRUE) for logical or numeric 'x'")
+
+    return(if (pos == 1) result else 1 - result)
   }
 
   ## -------------------------------------------------------------------
