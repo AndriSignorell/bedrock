@@ -2,6 +2,8 @@
 
 ## bedrock 0.1.24
 
+CRAN release: 2026-11-25
+
 - New [`caseWhen()`](../reference/caseWhen.md) recodes vectors using
   ordered `condition ~ value` rules. The first match wins. A missing
   condition yields `NA` for elements still awaiting a match. Use
