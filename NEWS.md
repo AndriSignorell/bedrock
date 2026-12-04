@@ -1,9 +1,21 @@
 
 # bedrock 0.1.24
 
+**New functions**
+
 * New `caseWhen()` recodes vectors using ordered `condition ~ value` rules.
   The first match wins. A missing condition yields `NA` for elements still
   awaiting a match. Use `na = "skip"` to continue to the next rule.
+* `groupApply()` applies a function to a vector by groups and returns a
+  plain data frame with one row per group: the grouping variables first,
+  then one column per element of the result. A single value gives one
+  column, a named vector one column per element (e.g. `est`, `lci`, `uci`),
+  a one-row data frame its columns. Unlike `tapply()` there is no list
+  matrix, and unlike `aggregate()` no matrix column. Methods for vectors
+  (`by = `) and for formulas (`y ~ g1 + g2`).
+
+**Updates**
+
 * `resolveContingency()` with `square = TRUE` now accepts paired ratings
   when at least two categories occur across the two raters, even if one
   rater always assigns the same category.

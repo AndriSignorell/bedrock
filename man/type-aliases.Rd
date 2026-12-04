@@ -17,43 +17,65 @@ chr(x, ...)
 
 nchr(x)
 
-bin(x, ...)
+bin(x, ..., warn = FALSE)
 }
 \arguments{
-\item{x}{a vector. For \code{bin()}, exactly two unique non-\code{NA}
-values are required.}
+\item{x}{a vector. For \code{bin()}, any input \code{\link[=asBinary]{asBinary()}} accepts.}
 
 \item{...}{further arguments passed to the underlying base function
 (\code{as.numeric}, \code{as.integer}, \code{as.character}, or
 \code{\link[=asBinary]{asBinary()}}).}
+
+\item{warn}{logical, passed to \code{\link[=asBinary]{asBinary()}}. \code{FALSE} (default)
+suppresses its warning.}
 }
 \value{
-a vector of the target type and the same length as \code{x}.
+a vector, matrix or array of the target type with the names,
+\code{dim} and \code{dimnames} of \code{x}; for \code{bin()}, a logical vector of the
+same length as \code{x}.
 }
 \description{
 Concise aliases for common base R coercion functions.
-\code{num()}, \code{int()}, \code{chr()} are direct wrappers around
-\code{as.numeric()}, \code{as.integer()}, and \code{as.character()}.
+\code{num()}, \code{int()}, \code{chr()} wrap \code{as.numeric()}, \code{as.integer()}, and
+\code{as.character()}, but keep the shape of \code{x}.
 \code{nchr()} handles the common pitfall of coercing factors to numeric.
-\code{bin()} converts any two-valued vector to logical.
+\code{bin()} converts a binary vector to logical.
 }
 \details{
+The base coercion functions drop all attributes, so a matrix comes back
+as a plain vector. \code{num()}, \code{int()}, \code{chr()} and \code{nchr()} change only the
+type: names, and \code{dim} and \code{dimnames} of a matrix, array or table, are
+kept. The class is not (a table becomes a matrix or array), nor are
+other attributes. This holds for conversions that keep the length; if a
+class-specific method returns a different length, its result is passed
+on unchanged.
+
 \describe{
-\item{\code{num(x, ...)}}{equivalent to \code{as.numeric(x)}.}
-\item{\code{int(x, ...)}}{equivalent to \code{as.integer(x)}.}
-\item{\code{chr(x, ...)}}{equivalent to \code{as.character(x)}.}
-\item{\code{nchr(x)}}{shortcut for \code{as.numeric(as.character(x))}.
-Avoids the trap of \code{as.numeric(factor)} returning internal
-integer codes instead of the label values.}
-\item{\code{bin(x, ...)}}{converts a two-valued vector (character,
-factor, integer, or numeric) to logical. Mapping follows
-\code{\link[=factor]{factor()}} level order: the \emph{first} level becomes
-\code{FALSE}, the \emph{second} \code{TRUE}. To reverse, use
-\code{!bin(x)}.}
+\item{\code{num(x, ...)}}{\code{as.numeric(x)}, keeping the shape. A factor
+gives its integer codes, as in base R; use \code{nchr()} for the
+values of the labels.}
+\item{\code{int(x, ...)}}{\code{as.integer(x)}, keeping the shape.}
+\item{\code{chr(x, ...)}}{\code{as.character(x)}, keeping the shape.}
+\item{\code{nchr(x)}}{numeric values of \code{x}, keeping the shape. For a
+factor these are the values of its labels, avoiding the trap of
+\code{as.numeric(factor)} returning the internal integer codes; any
+other input goes to \code{as.numeric()} directly, so numbers keep their
+full precision and logicals become 0/1, which a detour through
+\code{as.character()} would lose.}
+\item{\code{bin(x, ...)}}{\code{as.logical(asBinary(x))}: 1 becomes \code{TRUE},
+0 \code{FALSE}. Which input is accepted and which value is coded as 1
+is decided by \code{\link[=asBinary]{asBinary()}}, see there. To reverse, name the value
+that becomes \code{TRUE} with \code{pos} (passed to \code{\link[=asBinary]{asBinary()}}):
+\code{bin(x, pos = "no")} turns the values and the \code{"coding"} attribute
+together. \code{!bin(x)} would turn the values only and leave \code{coding}
+describing the opposite mapping.}
 }
 }
 \examples{
 num("3.14")
+num(c(a = "1", b = "2"))                # names kept
+str(num(VADeaths))                      # still a 5 x 4 matrix
+int(table(c(1, 1, 2)))                  # dims kept, class dropped
 int(3.9)                               # truncates, does not round
 chr(1:3)
 nchr(factor(c("1.5", "2.0", "1.5"))) # correct: 1.5 2.0 1.5
@@ -61,7 +83,7 @@ as.numeric(factor(c("1.5", "2.0")))  # wrong:   1   2
 
 bin(c(0L, 1L, 0L, 1L))
 bin(c("no", "yes", "no"))            # "no" -> FALSE, "yes" -> TRUE
-!bin(c("no", "yes", "no"))           # reversed
+bin(c("no", "yes", "no"), pos = "no") # reversed: "no" -> TRUE
 bin(factor(c("m", "w", "m")))        # "m" -> FALSE, "w" -> TRUE
 
 }

@@ -2,10 +2,26 @@
 
 ## bedrock 0.1.24
 
+CRAN release: 2026-11-25
+
+**New functions**
+
 - New [`caseWhen()`](../reference/caseWhen.md) recodes vectors using
   ordered `condition ~ value` rules. The first match wins. A missing
   condition yields `NA` for elements still awaiting a match. Use
   `na = "skip"` to continue to the next rule.
+- [`groupApply()`](../reference/groupApply.md) applies a function to a
+  vector by groups and returns a plain data frame with one row per
+  group: the grouping variables first, then one column per element of
+  the result. A single value gives one column, a named vector one column
+  per element (e.g. `est`, `lci`, `uci`), a one-row data frame its
+  columns. Unlike [`tapply()`](https://rdrr.io/r/base/tapply.html) there
+  is no list matrix, and unlike
+  [`aggregate()`](https://rdrr.io/r/stats/aggregate.html) no matrix
+  column. Methods for vectors (`by =`) and for formulas (`y ~ g1 + g2`).
+
+**Updates**
+
 - [`resolveContingency()`](../reference/resolveContingency.md) with
   `square = TRUE` now accepts paired ratings when at least two
   categories occur across the two raters, even if one rater always

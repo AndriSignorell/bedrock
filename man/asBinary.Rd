@@ -9,9 +9,10 @@ asBinary(x, pos = NULL, warn = TRUE)
 \arguments{
 \item{x}{a logical, numeric, integer, factor, or character vector.}
 
-\item{pos}{optional positive value. If supplied, observations equal to
-\code{pos} are coded as 1 and all others as 0. Must be one of the
-observed values or factor levels.}
+\item{pos}{optional positive value, a single non-missing value. If
+supplied, observations equal to \code{pos} are coded as 1 and all others
+as 0. Must be one of the observed values or factor levels; for
+logical or numeric input, 0/\code{FALSE} or 1/\code{TRUE}.}
 
 \item{warn}{logical. If \code{TRUE} (default), a warning is issued when
 a factor or character vector is coerced to binary without an explicit
@@ -33,22 +34,26 @@ For \strong{logical} input, \code{TRUE} is mapped to 1 and \code{FALSE}
 to 0.
 
 For \strong{numeric} input, values must already be 0 or 1 (or \code{NA});
-any other value raises an error.
+any other value raises an error. Both codes need not occur.
 
-For \strong{factor} input, the vector must have exactly two levels. By
-default the second level is coded as 1. Use \code{pos} to specify which
-level should be coded as 1.
+For both, \code{pos = 0} (or \code{FALSE}) reverses the coding, \code{pos = 1} (or
+\code{TRUE}) keeps it.
+
+For \strong{factor} input, the vector must have exactly two levels; one of
+them may be unobserved. By default the second level is coded as 1. Use
+\code{pos} to specify which level should be coded as 1.
 
 For \strong{character} input, the vector must have exactly two distinct
-non-missing values. By default the alphabetically second value is coded
-as 1. The same \code{pos} logic applies.
+non-missing values, both observed. By default the alphabetically second
+value is coded as 1. The same \code{pos} logic applies.
 }
 \examples{
 # logical
 asBinary(c(TRUE, FALSE, TRUE))
 
-# numeric (already binary)
+# numeric (already binary), and reversed
 asBinary(c(0, 1, 1, 0))
+asBinary(c(0, 1, 1, 0), pos = 0)
 
 # factor: second level coded as 1 by default
 asBinary(factor(c("control", "treatment", "control")))

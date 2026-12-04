@@ -18,9 +18,10 @@ asBinary(x, pos = NULL, warn = TRUE)
 
 - pos:
 
-  optional positive value. If supplied, observations equal to `pos` are
-  coded as 1 and all others as 0. Must be one of the observed values or
-  factor levels.
+  optional positive value, a single non-missing value. If supplied,
+  observations equal to `pos` are coded as 1 and all others as 0. Must
+  be one of the observed values or factor levels; for logical or numeric
+  input, 0/`FALSE` or 1/`TRUE`.
 
 - warn:
 
@@ -40,15 +41,18 @@ and which to 1.
 For **logical** input, `TRUE` is mapped to 1 and `FALSE` to 0.
 
 For **numeric** input, values must already be 0 or 1 (or `NA`); any
-other value raises an error.
+other value raises an error. Both codes need not occur.
 
-For **factor** input, the vector must have exactly two levels. By
-default the second level is coded as 1. Use `pos` to specify which level
-should be coded as 1.
+For both, `pos = 0` (or `FALSE`) reverses the coding, `pos = 1` (or
+`TRUE`) keeps it.
+
+For **factor** input, the vector must have exactly two levels; one of
+them may be unobserved. By default the second level is coded as 1. Use
+`pos` to specify which level should be coded as 1.
 
 For **character** input, the vector must have exactly two distinct
-non-missing values. By default the alphabetically second value is coded
-as 1. The same `pos` logic applies.
+non-missing values, both observed. By default the alphabetically second
+value is coded as 1. The same `pos` logic applies.
 
 ## See also
 
@@ -64,9 +68,11 @@ Other data.recode: [`caseWhen()`](caseWhen.md),
 asBinary(c(TRUE, FALSE, TRUE))
 #> [1] 1 0 1
 
-# numeric (already binary)
+# numeric (already binary), and reversed
 asBinary(c(0, 1, 1, 0))
 #> [1] 0 1 1 0
+asBinary(c(0, 1, 1, 0), pos = 0)
+#> [1] 1 0 0 1
 
 # factor: second level coded as 1 by default
 asBinary(factor(c("control", "treatment", "control")))

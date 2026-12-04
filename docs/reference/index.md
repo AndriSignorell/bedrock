@@ -140,6 +140,9 @@ Reshaping, recoding, ordering, and inspecting data structures.
 
 - [`resolveGroups()`](resolveGroups.md) : Resolve Grouped Data
 
+- [`groupApply()`](groupApply.md) : Apply a Function by Groups and
+  Return a Data Frame
+
 ## Vectors
 
 Vector-level utilities: NA handling, moving windows, resizing.

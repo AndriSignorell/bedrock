@@ -17,7 +17,7 @@ as 0 and 1."><meta property="og:image" content="/logo.png"></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.24</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.26</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -71,9 +71,10 @@ as 0 and 1.</p>
 
 
 <dt id="arg-pos">pos<a class="anchor" aria-label="anchor" href="#arg-pos"></a></dt>
-<dd><p>optional positive value. If supplied, observations equal to
-<code>pos</code> are coded as 1 and all others as 0. Must be one of the
-observed values or factor levels.</p></dd>
+<dd><p>optional positive value, a single non-missing value. If
+supplied, observations equal to <code>pos</code> are coded as 1 and all others
+as 0. Must be one of the observed values or factor levels; for
+logical or numeric input, 0/<code>FALSE</code> or 1/<code>TRUE</code>.</p></dd>
 
 
 <dt id="arg-warn">warn<a class="anchor" aria-label="anchor" href="#arg-warn"></a></dt>
@@ -94,13 +95,15 @@ original value was mapped to 0 and which to 1.</p>
     <p>For <strong>logical</strong> input, <code>TRUE</code> is mapped to 1 and <code>FALSE</code>
 to 0.</p>
 <p>For <strong>numeric</strong> input, values must already be 0 or 1 (or <code>NA</code>);
-any other value raises an error.</p>
-<p>For <strong>factor</strong> input, the vector must have exactly two levels. By
-default the second level is coded as 1. Use <code>pos</code> to specify which
-level should be coded as 1.</p>
+any other value raises an error. Both codes need not occur.</p>
+<p>For both, <code>pos = 0</code> (or <code>FALSE</code>) reverses the coding, <code>pos = 1</code> (or
+<code>TRUE</code>) keeps it.</p>
+<p>For <strong>factor</strong> input, the vector must have exactly two levels; one of
+them may be unobserved. By default the second level is coded as 1. Use
+<code>pos</code> to specify which level should be coded as 1.</p>
 <p>For <strong>character</strong> input, the vector must have exactly two distinct
-non-missing values. By default the alphabetically second value is coded
-as 1. The same <code>pos</code> logic applies.</p>
+non-missing values, both observed. By default the alphabetically second
+value is coded as 1. The same <code>pos</code> logic applies.</p>
     </div>
     <div class="section level2">
     <h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a></h2>
@@ -121,9 +124,11 @@ as 1. The same <code>pos</code> logic applies.</p>
 <span class="r-in"><span><span class="fu">asBinary</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="cn">TRUE</span>, <span class="cn">FALSE</span>, <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [1] 1 0 1</span>
 <span class="r-in"><span></span></span>
-<span class="r-in"><span><span class="co"># numeric (already binary)</span></span></span>
+<span class="r-in"><span><span class="co"># numeric (already binary), and reversed</span></span></span>
 <span class="r-in"><span><span class="fu">asBinary</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">1</span>, <span class="fl">1</span>, <span class="fl">0</span><span class="op">)</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [1] 0 1 1 0</span>
+<span class="r-in"><span><span class="fu">asBinary</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">1</span>, <span class="fl">1</span>, <span class="fl">0</span><span class="op">)</span>, pos <span class="op">=</span> <span class="fl">0</span><span class="op">)</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1] 1 0 0 1</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># factor: second level coded as 1 by default</span></span></span>
 <span class="r-in"><span><span class="fu">asBinary</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/factor.html" class="external-link">factor</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"control"</span>, <span class="st">"treatment"</span>, <span class="st">"control"</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></span>

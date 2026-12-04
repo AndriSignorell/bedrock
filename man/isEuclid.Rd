@@ -4,7 +4,7 @@
 \alias{isEuclid}
 \title{Test if a Distance Matrix Is Euclidean}
 \usage{
-isEuclid(x, tol = 1e-07)
+isEuclid(x, tol = 0.0000001)
 }
 \arguments{
 \item{x}{an object of class \code{dist}.}

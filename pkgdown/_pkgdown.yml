@@ -113,6 +113,7 @@ reference:
   - resolveContingency
   - resolveFormula
   - resolveGroups
+  - groupApply
 
 - title: Vectors
   desc: >
