@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.25</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.26</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -48,8 +48,12 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.24" id="bedrock-0124">bedrock 0.1.24<a class="anchor" aria-label="anchor" href="#bedrock-0124"></a></h2><p class="text-muted">CRAN release: 2026-11-25</p>
+<p><strong>New functions</strong></p>
 <ul><li>New <code><a href="../reference/caseWhen.html">caseWhen()</a></code> recodes vectors using ordered <code>condition ~ value</code> rules. The first match wins. A missing condition yields <code>NA</code> for elements still awaiting a match. Use <code>na = "skip"</code> to continue to the next rule.</li>
 <li>
+<code><a href="../reference/groupApply.html">groupApply()</a></code> applies a function to a vector by groups and returns a plain data frame with one row per group: the grouping variables first, then one column per element of the result. A single value gives one column, a named vector one column per element (e.g. <code>est</code>, <code>lci</code>, <code>uci</code>), a one-row data frame its columns. Unlike <code><a href="https://rdrr.io/r/base/tapply.html" class="external-link">tapply()</a></code> there is no list matrix, and unlike <code><a href="https://rdrr.io/r/stats/aggregate.html" class="external-link">aggregate()</a></code> no matrix column. Methods for vectors (<code>by =</code>) and for formulas (<code>y ~ g1 + g2</code>).</li>
+</ul><p><strong>Updates</strong></p>
+<ul><li>
 <code><a href="../reference/resolveContingency.html">resolveContingency()</a></code> with <code>square = TRUE</code> now accepts paired ratings when at least two categories occur across the two raters, even if one rater always assigns the same category.</li>
 </ul></div>
     <div class="section level2">

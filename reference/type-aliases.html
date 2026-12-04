@@ -6,14 +6,14 @@
     }
   };
 </script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet"><script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"><script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Type Coercion Shortcuts — type-aliases"><meta name="description" content="Concise aliases for common base R coercion functions.
-num(), int(), chr() are direct wrappers around
-as.numeric(), as.integer(), and as.character().
+num(), int(), chr() wrap as.numeric(), as.integer(), and
+as.character(), but keep the shape of x.
 nchr() handles the common pitfall of coercing factors to numeric.
-bin() converts any two-valued vector to logical."><meta property="og:description" content="Concise aliases for common base R coercion functions.
-num(), int(), chr() are direct wrappers around
-as.numeric(), as.integer(), and as.character().
+bin() converts a binary vector to logical."><meta property="og:description" content="Concise aliases for common base R coercion functions.
+num(), int(), chr() wrap as.numeric(), as.integer(), and
+as.character(), but keep the shape of x.
 nchr() handles the common pitfall of coercing factors to numeric.
-bin() converts any two-valued vector to logical."><meta property="og:image" content="/logo.png"></head><body>
+bin() converts a binary vector to logical."><meta property="og:image" content="/logo.png"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
@@ -21,7 +21,7 @@ bin() converts any two-valued vector to logical."><meta property="og:image" cont
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.25</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.26</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -57,10 +57,10 @@ bin() converts any two-valued vector to logical."><meta property="og:image" cont
 
     <div class="ref-description section level2">
     <p>Concise aliases for common base R coercion functions.
-<code>num()</code>, <code>int()</code>, <code>chr()</code> are direct wrappers around
-<code><a href="https://rdrr.io/r/base/numeric.html" class="external-link">as.numeric()</a></code>, <code><a href="https://rdrr.io/r/base/integer.html" class="external-link">as.integer()</a></code>, and <code><a href="https://rdrr.io/r/base/character.html" class="external-link">as.character()</a></code>.
+<code>num()</code>, <code>int()</code>, <code>chr()</code> wrap <code><a href="https://rdrr.io/r/base/numeric.html" class="external-link">as.numeric()</a></code>, <code><a href="https://rdrr.io/r/base/integer.html" class="external-link">as.integer()</a></code>, and
+<code><a href="https://rdrr.io/r/base/character.html" class="external-link">as.character()</a></code>, but keep the shape of <code>x</code>.
 <code>nchr()</code> handles the common pitfall of coercing factors to numeric.
-<code>bin()</code> converts any two-valued vector to logical.</p>
+<code>bin()</code> converts a binary vector to logical.</p>
     </div>
 
     <div class="section level2">
@@ -73,7 +73,7 @@ bin() converts any two-valued vector to logical."><meta property="og:image" cont
 <span></span>
 <span><span class="fu">nchr</span><span class="op">(</span><span class="va">x</span><span class="op">)</span></span>
 <span></span>
-<span><span class="fu">bin</span><span class="op">(</span><span class="va">x</span>, <span class="va">...</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu">bin</span><span class="op">(</span><span class="va">x</span>, <span class="va">...</span>, warn <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span></code></pre></div>
     </div>
 
     <div class="section level2">
@@ -81,8 +81,7 @@ bin() converts any two-valued vector to logical."><meta property="og:image" cont
 
 
 <dl><dt id="arg-x">x<a class="anchor" aria-label="anchor" href="#arg-x"></a></dt>
-<dd><p>a vector. For <code>bin()</code>, exactly two unique non-<code>NA</code>
-values are required.</p></dd>
+<dd><p>a vector. For <code>bin()</code>, any input <code><a href="asBinary.html">asBinary()</a></code> accepts.</p></dd>
 
 
 <dt id="arg--">...<a class="anchor" aria-label="anchor" href="#arg--"></a></dt>
@@ -90,34 +89,54 @@ values are required.</p></dd>
 (<code>as.numeric</code>, <code>as.integer</code>, <code>as.character</code>, or
 <code><a href="asBinary.html">asBinary()</a></code>).</p></dd>
 
+
+<dt id="arg-warn">warn<a class="anchor" aria-label="anchor" href="#arg-warn"></a></dt>
+<dd><p>logical, passed to <code><a href="asBinary.html">asBinary()</a></code>. <code>FALSE</code> (default)
+suppresses its warning.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>a vector of the target type and the same length as <code>x</code>.</p>
+    <p>a vector, matrix or array of the target type with the names,
+<code>dim</code> and <code>dimnames</code> of <code>x</code>; for <code>bin()</code>, a logical vector of the
+same length as <code>x</code>.</p>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
-
+    <p>The base coercion functions drop all attributes, so a matrix comes back
+as a plain vector. <code>num()</code>, <code>int()</code>, <code>chr()</code> and <code>nchr()</code> change only the
+type: names, and <code>dim</code> and <code>dimnames</code> of a matrix, array or table, are
+kept. The class is not (a table becomes a matrix or array), nor are
+other attributes. This holds for conversions that keep the length; if a
+class-specific method returns a different length, its result is passed
+on unchanged.</p>
 <dl><dt><code>num(x, ...)</code></dt>
-<dd><p>equivalent to <code>as.numeric(x)</code>.</p></dd>
+<dd><p><code>as.numeric(x)</code>, keeping the shape. A factor
+gives its integer codes, as in base R; use <code>nchr()</code> for the
+values of the labels.</p></dd>
 
 <dt><code>int(x, ...)</code></dt>
-<dd><p>equivalent to <code>as.integer(x)</code>.</p></dd>
+<dd><p><code>as.integer(x)</code>, keeping the shape.</p></dd>
 
 <dt><code>chr(x, ...)</code></dt>
-<dd><p>equivalent to <code>as.character(x)</code>.</p></dd>
+<dd><p><code>as.character(x)</code>, keeping the shape.</p></dd>
 
 <dt><code>nchr(x)</code></dt>
-<dd><p>shortcut for <code>as.numeric(as.character(x))</code>.
-Avoids the trap of <code>as.numeric(factor)</code> returning internal
-integer codes instead of the label values.</p></dd>
+<dd><p>numeric values of <code>x</code>, keeping the shape. For a
+factor these are the values of its labels, avoiding the trap of
+<code>as.numeric(factor)</code> returning the internal integer codes; any
+other input goes to <code><a href="https://rdrr.io/r/base/numeric.html" class="external-link">as.numeric()</a></code> directly, so numbers keep their
+full precision and logicals become 0/1, which a detour through
+<code><a href="https://rdrr.io/r/base/character.html" class="external-link">as.character()</a></code> would lose.</p></dd>
 
 <dt><code>bin(x, ...)</code></dt>
-<dd><p>converts a two-valued vector (character,
-factor, integer, or numeric) to logical. Mapping follows
-<code><a href="https://rdrr.io/r/base/factor.html" class="external-link">factor()</a></code> level order: the <em>first</em> level becomes
-<code>FALSE</code>, the <em>second</em> <code>TRUE</code>. To reverse, use
-<code>!bin(x)</code>.</p></dd>
+<dd><p><code>as.logical(asBinary(x))</code>: 1 becomes <code>TRUE</code>,
+0 <code>FALSE</code>. Which input is accepted and which value is coded as 1
+is decided by <code><a href="asBinary.html">asBinary()</a></code>, see there. To reverse, name the value
+that becomes <code>TRUE</code> with <code>pos</code> (passed to <code><a href="asBinary.html">asBinary()</a></code>):
+<code>bin(x, pos = "no")</code> turns the values and the <code>"coding"</code> attribute
+together. <code>!bin(x)</code> would turn the values only and leave <code>coding</code>
+describing the opposite mapping.</p></dd>
 
 
 </dl></div>
@@ -133,6 +152,18 @@ factor, integer, or numeric) to logical. Mapping follows
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="fu">num</span><span class="op">(</span><span class="st">"3.14"</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [1] 3.14</span>
+<span class="r-in"><span><span class="fu">num</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span>a <span class="op">=</span> <span class="st">"1"</span>, b <span class="op">=</span> <span class="st">"2"</span><span class="op">)</span><span class="op">)</span>                <span class="co"># names kept</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> a b </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1 2 </span>
+<span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/str.html" class="external-link">str</a></span><span class="op">(</span><span class="fu">num</span><span class="op">(</span><span class="va">VADeaths</span><span class="op">)</span><span class="op">)</span>                      <span class="co"># still a 5 x 4 matrix</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  num [1:5, 1:4] 11.7 18.1 26.9 41 66 8.7 11.7 20.3 30.9 54.3 ...</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  - attr(*, "dimnames")=List of 2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..$ : chr [1:5] "50-54" "55-59" "60-64" "65-69" ...</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..$ : chr [1:4] "Rural Male" "Rural Female" "Urban Male" "Urban Female"</span>
+<span class="r-in"><span><span class="fu">int</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/table.html" class="external-link">table</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">1</span>, <span class="fl">1</span>, <span class="fl">2</span><span class="op">)</span><span class="op">)</span><span class="op">)</span>                  <span class="co"># dims kept, class dropped</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1 2 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2 1 </span>
 <span class="r-in"><span><span class="fu">int</span><span class="op">(</span><span class="fl">3.9</span><span class="op">)</span>                               <span class="co"># truncates, does not round</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [1] 3</span>
 <span class="r-in"><span><span class="fu">chr</span><span class="op">(</span><span class="fl">1</span><span class="op">:</span><span class="fl">3</span><span class="op">)</span></span></span>
@@ -149,10 +180,10 @@ factor, integer, or numeric) to logical. Mapping follows
 <span class="r-out co"><span class="r-pr">#&gt;</span> attr(,"coding")</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  no yes </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   0   1 </span>
-<span class="r-in"><span><span class="op">!</span><span class="fu">bin</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"no"</span>, <span class="st">"yes"</span>, <span class="st">"no"</span><span class="op">)</span><span class="op">)</span>           <span class="co"># reversed</span></span></span>
+<span class="r-in"><span><span class="fu">bin</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"no"</span>, <span class="st">"yes"</span>, <span class="st">"no"</span><span class="op">)</span>, pos <span class="op">=</span> <span class="st">"no"</span><span class="op">)</span> <span class="co"># reversed: "no" -&gt; TRUE</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [1]  TRUE FALSE  TRUE</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> attr(,"coding")</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  no yes </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> yes  no </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   0   1 </span>
 <span class="r-in"><span><span class="fu">bin</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/factor.html" class="external-link">factor</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"m"</span>, <span class="st">"w"</span>, <span class="st">"m"</span><span class="op">)</span><span class="op">)</span><span class="op">)</span>        <span class="co"># "m" -&gt; FALSE, "w" -&gt; TRUE</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [1] FALSE  TRUE FALSE</span>
