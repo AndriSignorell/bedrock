@@ -13,6 +13,9 @@
   a one-row data frame its columns. Unlike `tapply()` there is no list
   matrix, and unlike `aggregate()` no matrix column. Methods for vectors
   (`by = `) and for formulas (`y ~ g1 + g2`).
+* New function `parseTable()` converts a whitespace-separated text table 
+  into a `table` object, detecting row and column names automatically.
+
 
 **Updates**
 

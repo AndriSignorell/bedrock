@@ -198,6 +198,7 @@ reference:
   - mGsub
   - strSplitToCol
   - strSplitToDummy
+  - parseTable
 
 - title: Combinatorics
   desc: >

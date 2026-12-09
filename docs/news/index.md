@@ -19,6 +19,9 @@ CRAN release: 2026-11-25
   is no list matrix, and unlike
   [`aggregate()`](https://rdrr.io/r/stats/aggregate.html) no matrix
   column. Methods for vectors (`by =`) and for formulas (`y ~ g1 + g2`).
+- New function [`parseTable()`](../reference/parseTable.md) converts a
+  whitespace-separated text table into a `table` object, detecting row
+  and column names automatically.
 
 **Updates**
 

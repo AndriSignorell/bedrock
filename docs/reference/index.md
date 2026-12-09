@@ -221,6 +221,8 @@ Character conversion and string transformation.
   Columns
 - [`strSplitToDummy()`](strSplitToDummy.md) : Split a Character Vector
   into a Dummy Matrix
+- [`parseTable()`](parseTable.md) : Convert a Text Table to a Table
+  Object
 
 ## Combinatorics
 
