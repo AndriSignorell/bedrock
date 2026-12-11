@@ -66,7 +66,7 @@ non-dichotomous for filtering purposes.
 
 Other data.predicate: [`isDichotomous()`](isDichotomous.md),
 [`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md),
+[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
 [`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
 [`isZero()`](isZero.md), [`nUnique()`](nUnique.md)
 

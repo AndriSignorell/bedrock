@@ -94,6 +94,7 @@ reference:
   - isNumeric
   - isWholeLike
   - isZero
+  - isNone
   - nUnique
   # data.ci -- Property tests for confidence interval arguments
   - applySides

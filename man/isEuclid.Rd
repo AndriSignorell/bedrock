@@ -55,6 +55,7 @@ Other data.predicate:
 \code{\link[=flags]{flags()}},
 \code{\link[=isDichotomous]{isDichotomous()}},
 \code{\link[=isLowCardinality]{isLowCardinality()}},
+\code{\link[=isNone]{isNone()}},
 \code{\link[=isNumeric]{isNumeric()}},
 \code{\link[=isWholeLike]{isWholeLike()}},
 \code{\link[=isZero]{isZero()}},

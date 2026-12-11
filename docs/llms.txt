@@ -356,6 +356,8 @@ Reshaping, recoding, ordering, and inspecting data structures.
 
 - [`isZero()`](isZero.md) : Check a Vector For Being Zero
 
+- [`isNone()`](isNone.md) : Test Whether an Argument Asks for Nothing
+
 - [`nUnique()`](nUnique.md) : Count Unique Values
 
 - [`applySides()`](applySides.md) : Open One Side of a Confidence

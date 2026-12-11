@@ -62,6 +62,7 @@
 <url><loc>/reference/isFilePath.html</loc></url>
 <url><loc>/reference/isLowCardinality.html</loc></url>
 <url><loc>/reference/isNA.html</loc></url>
+<url><loc>/reference/isNone.html</loc></url>
 <url><loc>/reference/isNumeric.html</loc></url>
 <url><loc>/reference/isOdd.html</loc></url>
 <url><loc>/reference/isPrime.html</loc></url>

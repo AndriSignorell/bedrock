@@ -34,7 +34,7 @@ missing values (see `na.rm`).
 
 Other data.predicate: [`flags()`](flags.md),
 [`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md),
+[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
 [`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
 [`isZero()`](isZero.md), [`nUnique()`](nUnique.md)
 

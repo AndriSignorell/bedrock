@@ -59,7 +59,7 @@ non-negative.
 
 Other data.predicate: [`flags()`](flags.md),
 [`isDichotomous()`](isDichotomous.md), [`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md),
+[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
 [`isNumeric()`](isNumeric.md), [`isZero()`](isZero.md),
 [`nUnique()`](nUnique.md)
 

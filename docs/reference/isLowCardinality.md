@@ -33,8 +33,9 @@ non-`NA` values, `FALSE` otherwise.
 
 Other data.predicate: [`flags()`](flags.md),
 [`isDichotomous()`](isDichotomous.md), [`isEuclid()`](isEuclid.md),
-[`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
-[`isZero()`](isZero.md), [`nUnique()`](nUnique.md)
+[`isNone()`](isNone.md), [`isNumeric()`](isNumeric.md),
+[`isWholeLike()`](isWholeLike.md), [`isZero()`](isZero.md),
+[`nUnique()`](nUnique.md)
 
 ## Examples
 

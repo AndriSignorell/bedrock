@@ -40,7 +40,7 @@ Burns, P. (2011). *The R Inferno*.
 
 Other data.predicate: [`flags()`](flags.md),
 [`isDichotomous()`](isDichotomous.md), [`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md),
+[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
 [`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
 [`nUnique()`](nUnique.md)
 

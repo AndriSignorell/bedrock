@@ -51,7 +51,7 @@ attributes:
 
 Other data.predicate: [`flags()`](flags.md),
 [`isDichotomous()`](isDichotomous.md),
-[`isLowCardinality()`](isLowCardinality.md),
+[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
 [`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
 [`isZero()`](isZero.md), [`nUnique()`](nUnique.md)
 

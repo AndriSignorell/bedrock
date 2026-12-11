@@ -66,7 +66,7 @@ should be performed separately with an explicit
 
 Other data.predicate: [`flags()`](flags.md),
 [`isDichotomous()`](isDichotomous.md), [`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md),
+[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
 [`isWholeLike()`](isWholeLike.md), [`isZero()`](isZero.md),
 [`nUnique()`](nUnique.md)
 

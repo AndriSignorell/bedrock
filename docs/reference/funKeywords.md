@@ -51,8 +51,8 @@ funKeywords()
 
 ## Show Keywords associated with the 'merge' function
 funKeywords(merge)
-#> [1] "data"  "manip" "array"
+#> [1] "data"     "manip"    "array"    "methods1" "methods2" "spatial1" "spatial2"
 funKeywords("merge")
-#> [1] "data"  "manip" "array"
+#> [1] "data"     "manip"    "array"    "methods1" "methods2" "spatial1" "spatial2"
 # }
 ```
