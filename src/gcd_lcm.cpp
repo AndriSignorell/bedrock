@@ -13,21 +13,47 @@ using namespace Rcpp;
 
 
 // --------------------------------
-// least common multiple
+// greatest common divisor and least common multiple of a vector
+//
+// The whole vector is reduced here, and converted back to double only at
+// the end. The former R loop returned every intermediate result to R as a
+// double: above 2^53 it was rounded there, and the next step worked with a
+// different number. LCM(100000001, 100000003, 3) lost the factor 3 that
+// way - the intermediate 10000000400000003 became the even
+// 10000000400000004, which is divisible by 3 - and the result depended on
+// the order of the arguments.
+//
+// The R wrappers pass whole, finite, non-negative values of at most 2^53,
+// the bound up to which every integer is exact in a double (the same bound
+// as factorize()). A result above it is an error, not a rounded number.
+
+static const long long kExactLimit = 9007199254740992LL;   // 2^53
 
 // [[Rcpp::export]]
-long long lcm_cpp(long long int a, long long int b){
-  return
-  std::lcm(a,b);
+double gcd_vec_cpp(NumericVector x) {
+  long long g = 0;
+  for (R_xlen_t i = 0; i < x.size(); ++i) {
+    g = std::gcd(g, static_cast<long long>(x[i]));
+    if (g == 1) break;
+  }
+  return static_cast<double>(g);
 }
 
-// --------------------------------
-// greatest common divisor
-
 // [[Rcpp::export]]
-long long gcd_cpp(long long int a, long long int b){
-  return
-  std::gcd(a,b);
+double lcm_vec_cpp(NumericVector x) {
+  long long l = 1;
+  for (R_xlen_t i = 0; i < x.size(); ++i) {
+    const long long b = static_cast<long long>(x[i]);
+    if (b == 0) return 0.0;                    // zero is absorbing
+    // l / gcd(l, b) * b, the division first; both factors are <= 2^53,
+    // so the check below decides before anything can overflow
+    const long long q = l / std::gcd(l, b);
+    if (q > kExactLimit / b)
+      stop("the least common multiple exceeds 2^53 and cannot be "
+           "represented exactly");
+    l = q * b;
+  }
+  return static_cast<double>(l);
 }
 
 

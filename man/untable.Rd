@@ -49,7 +49,14 @@ Recreates the data.frame out of a contingency table x.
 \details{
 For x being a vector this reduces to \code{rep(..., n)} with n as vector
 (which is not supported by \code{rep()}). \code{NA}s in the table will be
-treated as 0 without raising an error.
+treated as 0, with a warning. All other frequencies must be finite,
+non-negative whole numbers; fractional counts are an error, rather than
+being truncated by \code{rep()}.
+
+With \code{type = "as.numeric"}, a one-dimensional \code{x} without labels is
+expanded to the positions \verb{1, 2, ...} (a weight vector). Explicit labels,
+and the labels of every dimension of a table with more than one, are
+kept and converted column by column.
 }
 \examples{
 

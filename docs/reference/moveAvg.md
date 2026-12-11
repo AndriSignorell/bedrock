@@ -92,13 +92,16 @@ At the boundaries the window is contracted to include only the available
 observations. For center alignment with even `order`, the boundary
 window width at position \\i\\ is \\i + \lfloor order/2 \rfloor\\.
 
-**Missing values**
+**Missing and non-finite values**
 
-`NA` in `x` propagates through
-[`cumsum()`](https://rdrr.io/r/base/cumsum.html) and will produce `NA`
-in all moving-average values whose window contains that observation.
-There is no `na.rm` option; pre-filter with `x[!is.na(x)]` if needed
-(note this changes index positions).
+A moving-average value is `NA` exactly when its window contains a
+missing value (`NA` or `NaN`); the windows before and after are not
+affected. A window containing `Inf` yields `Inf`, one containing `-Inf`
+yields `-Inf`, and one containing both yields `NaN`, as
+[`mean()`](https://rdrr.io/r/base/mean.html) would. The sums are
+accumulated in double precision, so integer input cannot overflow. There
+is no `na.rm` option; pre-filter with `x[!is.na(x)]` if needed (note
+this changes index positions).
 
 ## See also
 

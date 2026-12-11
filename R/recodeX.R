@@ -107,6 +107,11 @@ recodeX <- function(x, ..., keep=NULL, elseLevel=NA, ref= NULL,
   if(xchar <- is.character(x)){
     x <- factor(x)
   }
+
+  # the original missing values: only these are subject to an explicit NA
+  # rule. After the recoding, NA also stands for the unmatched levels when
+  # elseLevel = NA, and the two must not be confused.
+  wasNA <- is.na(x)
   
   # newlevels <- list(...)
   newlevels <- c(setNamesX(keep, names=keep), list(...))
@@ -128,13 +133,25 @@ recodeX <- function(x, ..., keep=NULL, elseLevel=NA, ref= NULL,
       names(newlevels)[[length(newlevels)]] <- elseLevel
     }
   }
+  # the new level receiving the original NAs, if any; NA itself is not a
+  # level of x and is taken out of the mapping
+  naLevel   <- names(newlevels)[vapply(newlevels, anyNA, logical(1L))]
+  newlevels <- lapply(newlevels, function(v) v[!is.na(v)])
+
   levels(x) <- newlevels
-  if(!useEmpty) x <- factor(x)  # delete potentially empty levels
-  
-  # handle NA levels
-  if(any(i <- sapply(lapply(newlevels, is.na), any)))
-    x[is.na(x)] <- names(newlevels)[i]
-  
+
+  if(length(naLevel)) {
+    # levels<- drops a level whose mapping is empty, i.e. one that was
+    # meant for the NAs alone; put it back in its place
+    if(!naLevel %in% levels(x))
+      x <- factor(x, levels=unique(names(newlevels)))
+    x[wasNA] <- naLevel
+  }
+
+  # drop empty levels only now: a level used for the NAs alone would
+  # otherwise be gone before they are assigned to it
+  if(!useEmpty) x <- factor(x)
+
   if(!is.null(ref))
     x <- relevel(x, ref=ref)
   

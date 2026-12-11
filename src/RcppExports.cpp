@@ -91,27 +91,25 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
-// lcm_cpp
-long long lcm_cpp(long long int a, long long int b);
-RcppExport SEXP _bedrock_lcm_cpp(SEXP aSEXP, SEXP bSEXP) {
+// gcd_vec_cpp
+double gcd_vec_cpp(NumericVector x);
+RcppExport SEXP _bedrock_gcd_vec_cpp(SEXP xSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< long long int >::type a(aSEXP);
-    Rcpp::traits::input_parameter< long long int >::type b(bSEXP);
-    rcpp_result_gen = Rcpp::wrap(lcm_cpp(a, b));
+    Rcpp::traits::input_parameter< NumericVector >::type x(xSEXP);
+    rcpp_result_gen = Rcpp::wrap(gcd_vec_cpp(x));
     return rcpp_result_gen;
 END_RCPP
 }
-// gcd_cpp
-long long gcd_cpp(long long int a, long long int b);
-RcppExport SEXP _bedrock_gcd_cpp(SEXP aSEXP, SEXP bSEXP) {
+// lcm_vec_cpp
+double lcm_vec_cpp(NumericVector x);
+RcppExport SEXP _bedrock_lcm_vec_cpp(SEXP xSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< long long int >::type a(aSEXP);
-    Rcpp::traits::input_parameter< long long int >::type b(bSEXP);
-    rcpp_result_gen = Rcpp::wrap(gcd_cpp(a, b));
+    Rcpp::traits::input_parameter< NumericVector >::type x(xSEXP);
+    rcpp_result_gen = Rcpp::wrap(lcm_vec_cpp(x));
     return rcpp_result_gen;
 END_RCPP
 }
@@ -172,8 +170,8 @@ static const R_CallMethodDef CallEntries[] = {
     {"_bedrock_is_prime_cpp", (DL_FUNC) &_bedrock_is_prime_cpp, 1},
     {"_bedrock_primes_upto_cpp", (DL_FUNC) &_bedrock_primes_upto_cpp, 1},
     {"_bedrock_factor_u64_cpp", (DL_FUNC) &_bedrock_factor_u64_cpp, 1},
-    {"_bedrock_lcm_cpp", (DL_FUNC) &_bedrock_lcm_cpp, 2},
-    {"_bedrock_gcd_cpp", (DL_FUNC) &_bedrock_gcd_cpp, 2},
+    {"_bedrock_gcd_vec_cpp", (DL_FUNC) &_bedrock_gcd_vec_cpp, 1},
+    {"_bedrock_lcm_vec_cpp", (DL_FUNC) &_bedrock_lcm_vec_cpp, 1},
     {"_bedrock_divs_cpp", (DL_FUNC) &_bedrock_divs_cpp, 1},
     {"_bedrock_is_low_cardinality_cpp", (DL_FUNC) &_bedrock_is_low_cardinality_cpp, 2},
     {"_bedrock_pip_cpp", (DL_FUNC) &_bedrock_pip_cpp, 4},

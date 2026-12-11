@@ -31,7 +31,7 @@ written, so that subset keeps its base R semantics (see Details)."><meta propert
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -230,8 +230,13 @@ and <code>"numeric-numeric"</code>, <code>y ~ x</code> is therefore <code>numeri
 </ol><p><strong>Cells of several grouping variables</strong></p>
 <p>A right-hand side consisting of a single interaction term, <code>y ~ a:b</code> (or
 <code>y ~ a:b:c</code>), is the explicit request for the cells of these variables.
-They are combined into one grouping factor via <code><a href="https://rdrr.io/r/base/interaction.html" class="external-link">interaction()</a></code>, with
-levels such as <code>"OJ:0.5"</code>; numeric components are treated as categorical.
+They are combined into one grouping factor, with levels such as
+<code>"OJ:0.5"</code>; numeric components are treated as categorical. The cells are
+formed from the level codes, not from the labels, so that combinations
+whose labels happen to read the same (<code>"a:b"</code> and <code>"c"</code> vs. <code>"a"</code> and
+<code>"b:c"</code>) remain different cells; their labels are then made unique with
+<code><a href="https://rdrr.io/r/base/make.unique.html" class="external-link">make.unique()</a></code>. The levels are ordered as by <code><a href="https://rdrr.io/r/base/interaction.html" class="external-link">interaction()</a></code>, the first
+variable varying fastest.
 The design is then classified like <code>y ~ g</code>, by the number of non-empty
 cells.</p>
 <p>Unlike <code><a href="https://rdrr.io/r/graphics/boxplot.html" class="external-link">boxplot()</a></code>, <code>y ~ a + b</code> is <em>not</em> read as cells: additive terms are

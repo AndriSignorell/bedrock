@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -46,6 +46,28 @@
       <small>Source: <a href="https://github.com/AndriSignorell/bedrock/blob/HEAD/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.1.29" id="bedrock-0129">bedrock 0.1.29<a class="anchor" aria-label="anchor" href="#bedrock-0129"></a></h2>
+<p><strong>Bug fixes</strong> (from an external review of 0.1.28)</p>
+<ul><li>
+<code><a href="../reference/groupApply.html">groupApply()</a></code> and <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> form the cells of several grouping variables from the level codes instead of the labels, via a common internal helper. Combinations whose labels concatenate to the same text, such as (<code>"a.b"</code>, <code>"c"</code>) and (<code>"a"</code>, <code>"b.c"</code>), were merged into one cell: <code><a href="../reference/groupApply.html">groupApply()</a></code> then returned wrong sums through recycling, and <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> could pick the wrong design. With <code>drop = TRUE</code> only the observed combinations are coded, so the cost no longer grows with the product of the numbers of levels. Colliding cell labels in <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> are made unique.</li>
+<li>
+<code><a href="../reference/groupApply.html">groupApply()</a></code> matches named results by name: the same names in another order are rearranged, other names are an error.</li>
+<li>
+<code><a href="../reference/long-wide-reshape.html">toWide()</a></code> is rebuilt without <code><a href="https://rdrr.io/r/base/merge.html" class="external-link">merge()</a></code>. With a single group it returned key and values swapped (with <code>by</code>) or failed (without). Names of <code>x</code> no longer act as keys. Duplicate values of <code>by</code> within a group are an error.</li>
+<li>
+<code><a href="../reference/recodeX.html">recodeX()</a></code> assigns an explicit NA rule only to the originally missing values, not to those set to <code>NA</code> by <code>elseLevel = NA</code>, and keeps a level that receives the NAs alone.</li>
+<li>
+<code><a href="../reference/collapseTable.html">collapseTable()</a></code> aggregates on integer dimension codes and no longer loses cells whose label is <code>NA</code> (<code>useNA = "ifany"</code>), also in untouched dimensions. Totals and the margins of untouched dimensions are kept.</li>
+<li>
+<code><a href="../reference/moveAvg.html">moveAvg()</a></code> recovers after a missing value: only windows containing it are <code>NA</code>. <code>Inf</code>/<code>-Inf</code> follow <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean()</a></code>. Integer input no longer overflows.</li>
+<li>
+<code>combN(ordered = TRUE)</code> computes the falling factorial directly and is exact up to <code>2^53</code> (<code>combN(1e9, 1, ordered = TRUE)</code> gave 1000000765).</li>
+<li>
+<code><a href="../reference/GCD-LCM.html">GCD()</a></code> and <code><a href="../reference/GCD-LCM.html">LCM()</a></code> reduce the whole vector in 64-bit integers. Arguments beyond <code>2^53</code> and least common multiples beyond <code>2^53</code> are an error; before, intermediates were rounded in R and the result depended on the order of the arguments.</li>
+<li>
+<code><a href="../reference/untable.html">untable()</a></code> keeps the labels of every dimension with <code>type = "as.numeric"</code> (a 2x2 table failed) and rejects fractional, negative or infinite frequencies instead of truncating them.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.24" id="bedrock-0124">bedrock 0.1.24<a class="anchor" aria-label="anchor" href="#bedrock-0124"></a></h2><p class="text-muted">CRAN release: 2026-11-25</p>
 <p><strong>New functions</strong></p>

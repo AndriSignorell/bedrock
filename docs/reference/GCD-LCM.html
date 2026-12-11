@@ -15,7 +15,7 @@ of all the values present in its arguments."><meta property="og:image" content="
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -91,6 +91,17 @@ to integer.</p>
 <p><code>n * m = GCD(n, m) * LCM(n, m)</code></p>
 <p>It also holds when one of the values is zero, and that is the shortest way
 to see why <code>LCM(0, 6)</code> has to be 0 rather than 6.</p>
+    </div>
+    <div class="section level2">
+    <h2 id="range">Range<a class="anchor" aria-label="anchor" href="#range"></a></h2>
+
+
+<p>The arguments must not exceed <code>2^53</code> (<code>9007199254740992</code>) in absolute
+value, the largest integer up to which every integer can be represented
+exactly in a double, as in <code><a href="factorize.html">factorize()</a></code>. The computation runs entirely
+in 64-bit integers; a least common multiple beyond <code>2^53</code> is an error,
+not a rounded value, so the result never depends on the order of the
+arguments.</p>
     </div>
     <div class="section level2">
     <h2 id="zero">Zero<a class="anchor" aria-label="anchor" href="#zero"></a></h2>

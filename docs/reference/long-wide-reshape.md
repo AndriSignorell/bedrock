@@ -34,7 +34,9 @@ toWide(x, groups, by = NULL, varNames = NULL)
 
   optional vector used to align values row-wise when reshaping to wide
   format. If `NULL`, values are aligned by their order within each
-  group.
+  group; names of `x` are ignored. Otherwise the rows are the sorted
+  unique values of `by`, returned as first column `by`; a value of `by`
+  must not occur twice within the same group.
 
 ## Value
 

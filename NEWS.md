@@ -1,3 +1,41 @@
+# bedrock 0.1.29
+
+**Bug fixes** (from an external review of 0.1.28)
+
+* `groupApply()` and `resolveFormula()` form the cells of several grouping
+  variables from the level codes instead of the labels, via a common
+  internal helper. Combinations whose labels concatenate to the same text,
+  such as (`"a.b"`, `"c"`) and (`"a"`, `"b.c"`), were merged into one
+  cell: `groupApply()` then returned wrong sums through recycling, and
+  `resolveFormula()` could pick the wrong design. With `drop = TRUE` only
+  the observed combinations are coded, so the cost no longer grows with
+  the product of the numbers of levels. Colliding cell labels in
+  `resolveFormula()` are made unique.
+* `groupApply()` matches named results by name: the same names in another
+  order are rearranged, other names are an error.
+* `toWide()` is rebuilt without `merge()`. With a single group it returned
+  key and values swapped (with `by`) or failed (without). Names of `x` no
+  longer act as keys. Duplicate values of `by` within a group are an error.
+* `recodeX()` assigns an explicit NA rule only to the originally missing
+  values, not to those set to `NA` by `elseLevel = NA`, and keeps a level
+  that receives the NAs alone.
+* `collapseTable()` aggregates on integer dimension codes and no longer
+  loses cells whose label is `NA` (`useNA = "ifany"`), also in untouched
+  dimensions. Totals and the margins of untouched dimensions are kept.
+* `moveAvg()` recovers after a missing value: only windows containing it
+  are `NA`. `Inf`/`-Inf` follow `mean()`. Integer input no longer
+  overflows.
+* `combN(ordered = TRUE)` computes the falling factorial directly and is
+  exact up to `2^53` (`combN(1e9, 1, ordered = TRUE)` gave 1000000765).
+* `GCD()` and `LCM()` reduce the whole vector in 64-bit integers. Arguments
+  beyond `2^53` and least common multiples beyond `2^53` are an error;
+  before, intermediates were rounded in R and the result depended on the
+  order of the arguments.
+* `untable()` keeps the labels of every dimension with
+  `type = "as.numeric"` (a 2x2 table failed) and rejects fractional,
+  negative or infinite frequencies instead of truncating them.
+
+
 
 # bedrock 0.1.24
 

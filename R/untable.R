@@ -5,7 +5,14 @@
 #' 
 #' For x being a vector this reduces to `rep(..., n)` with n as vector
 #' (which is not supported by `rep()`). `NA`s in the table will be
-#' treated as 0 without raising an error.
+#' treated as 0, with a warning. All other frequencies must be finite,
+#' non-negative whole numbers; fractional counts are an error, rather than
+#' being truncated by `rep()`.
+#'
+#' With `type = "as.numeric"`, a one-dimensional `x` without labels is
+#' expanded to the positions `1, 2, ...` (a weight vector). Explicit labels,
+#' and the labels of every dimension of a table with more than one, are
+#' kept and converted column by column.
 #' 
 #' @name untable
 #' @aliases untable untable.default untable.data.frame
@@ -90,7 +97,9 @@ untable.data.frame <- function(x, freq = "Freq", rowNames = NULL, ...){
   if(all(is.na(match(freq, names(x)))))
     stop(gettextf("Frequency column %s does not exist!", freq))
   
-  res <- x[untable(x[,freq], type="as.numeric")[,], -match(freq, names(x)), drop=FALSE]
+  # the rows of x, each repeated by its frequency
+  res <- x[rep(seq_len(nrow(x)), .checkFreq(x[[freq]])),
+           -match(freq, names(x)), drop=FALSE]
   rownames(res) <- rowNames
   
   return(res)
@@ -104,14 +113,19 @@ untable.default <- function(x, dimnames=NULL, type = NULL, rowNames = NULL, colN
   
   # recreates the data.frame out of a contingency table
   # check fo NAs
-  if(anyNA(x))
-    warning("Provided object to untable contains NAs.")
-  
+  # a one-dimensional object without labels: as.table() would invent the
+  # labels A, B, C, ..., which as.numeric cannot convert. Its positions are
+  # used instead. Explicit labels, and the dimensions of a table with more
+  # than one, are left alone.
+  unlabelled <- is.null(dimnames(x)) && is.null(names(x)) &&
+                length(dim(x)) <= 1L
+
   # coerce to table, such as also be able to handle vectors
-  x <- as.table(naReplace(x, 0))
+  x <- as.table(.checkFreq(x))
   
   if(!is.null(dimnames)) dimnames(x) <- dimnames
-  if(is.null(dimnames) && identical(type, "as.numeric")) dimnames(x) <- list(seq_along(x))
+  if(is.null(dimnames) && unlabelled && identical(type, "as.numeric"))
+    dimnames(x) <- list(seq_along(x))
   
   # name unnamed dimensions Var1, Var2, ...
   # (the old loop modified a copy via names(dimnames(x)[i]) <- and was a no-op)
@@ -122,7 +136,7 @@ untable.default <- function(x, dimnames=NULL, type = NULL, rowNames = NULL, colN
   names(dn)[empty] <- paste0("Var", which(empty))
   dimnames(x) <- dn
   
-  res <- expand.grid(dimnames(x))[rep(1:prod(dim(x)), as.vector(x)), , drop = FALSE]
+  res <- expand.grid(dimnames(x), KEEP.OUT.ATTRS = FALSE)[rep(1:prod(dim(x)), as.vector(x)), , drop = FALSE]
   rownames(res) <- NULL
   colnames(res) <- names(dimnames(x))
   
@@ -148,3 +162,17 @@ untable.default <- function(x, dimnames=NULL, type = NULL, rowNames = NULL, colN
 }
 
 
+# Frequencies must be finite, non-negative whole numbers: rep() silently
+# truncates 1.9 to 1, and stops on a negative count with an unhelpful
+# message. NAs are counted as 0, with a warning.
+#' @noRd
+.checkFreq <- function(f) {
+  if (anyNA(f)) {
+    warning("Provided object to untable contains NAs.")
+    f[is.na(f)] <- 0
+  }
+  if (!is.numeric(f) || any(!is.finite(f) | f < 0 | f %% 1 != 0))
+    stop("frequencies must be finite, non-negative whole numbers",
+         call. = FALSE)
+  f
+}

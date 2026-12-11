@@ -24,12 +24,15 @@
 #' the boundary window width at position \eqn{i} is
 #' \eqn{i + \lfloor order/2 \rfloor}.
 #'
-#' **Missing values**
+#' **Missing and non-finite values**
 #'
-#' `NA` in `x` propagates through `cumsum()` and will
-#' produce `NA` in all moving-average values whose window contains
-#' that observation.  There is no `na.rm` option; pre-filter with
-#' `x[!is.na(x)]` if needed (note this changes index positions).
+#' A moving-average value is `NA` exactly when its window contains a
+#' missing value (`NA` or `NaN`); the windows before and after are not
+#' affected. A window containing `Inf` yields `Inf`, one containing `-Inf`
+#' yields `-Inf`, and one containing both yields `NaN`, as [mean()] would.
+#' The sums are accumulated in double precision, so integer input cannot
+#' overflow. There is no `na.rm` option; pre-filter with `x[!is.na(x)]` if
+#' needed (note this changes index positions).
 #'
 #' @param x       a univariate numeric vector or `ts` object.
 #'   Matrices and multi-column objects are not supported.
@@ -105,8 +108,7 @@ moveAvg <- function(x,
   # cs[i+1] - cs[j] = sum(x[j:i]), so a window of width `order` ending
   # at position i is cs[i+1] - cs[i - order + 1].
   # `ma` contains right-aligned running means for positions order..n.
-  cs <- c(0, cumsum(x))
-  ma <- (cs[(order + 1L):(n + 1L)] - cs[1L:(n - order + 1L)]) / order
+  ma <- .winMean(x, order)
   
   # --- align running means into output --------------------------------
   z <- rep(NA_real_, n)
@@ -176,3 +178,38 @@ moveAvg <- function(x,
   z
 }
 
+
+# Right-aligned means of all complete windows of width `order`, i.e. for
+# the positions order..n, in O(n).
+#
+# The cumulative sums run over the finite values only, with every
+# non-finite value replaced by 0, and the missing and infinite values are
+# counted separately. A plain cumsum(x) would carry a single NA, or an Inf
+# (Inf - Inf = NaN), to the end of the series, and an integer cumsum
+# overflows past .Machine$integer.max. A window is then masked by the
+# number of special values it contains, which is the difference of the
+# counters at its ends.
+#' @noRd
+.winMean <- function(x, order) {
+
+  x   <- as.double(x)
+  n   <- length(x)
+  lo  <- 1L:(n - order + 1L)
+  hi  <- (order + 1L):(n + 1L)
+  win <- function(v) { cs <- c(0, cumsum(v)); cs[hi] - cs[lo] }
+
+  fin <- is.finite(x)
+  ma  <- win(ifelse(fin, x, 0)) / order
+
+  if (!all(fin)) {
+    nNA  <- win(is.na(x))
+    nPos <- win(!is.na(x) & x ==  Inf)
+    nNeg <- win(!is.na(x) & x == -Inf)
+    ma[nPos > 0 & nNeg == 0] <-  Inf
+    ma[nNeg > 0 & nPos == 0] <- -Inf
+    ma[nPos > 0 & nNeg >  0] <- NaN
+    ma[nNA > 0]              <- NA_real_
+  }
+
+  ma
+}

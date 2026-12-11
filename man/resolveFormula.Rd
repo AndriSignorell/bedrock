@@ -126,8 +126,13 @@ and \code{"numeric-numeric"}, \code{y ~ x} is therefore \code{numeric-numeric} w
 
 A right-hand side consisting of a single interaction term, \code{y ~ a:b} (or
 \code{y ~ a:b:c}), is the explicit request for the cells of these variables.
-They are combined into one grouping factor via \code{\link[=interaction]{interaction()}}, with
-levels such as \code{"OJ:0.5"}; numeric components are treated as categorical.
+They are combined into one grouping factor, with levels such as
+\code{"OJ:0.5"}; numeric components are treated as categorical. The cells are
+formed from the level codes, not from the labels, so that combinations
+whose labels happen to read the same (\code{"a:b"} and \code{"c"} vs. \code{"a"} and
+\code{"b:c"}) remain different cells; their labels are then made unique with
+\code{\link[=make.unique]{make.unique()}}. The levels are ordered as by \code{\link[=interaction]{interaction()}}, the first
+variable varying fastest.
 The design is then classified like \code{y ~ g}, by the number of non-empty
 cells.
 

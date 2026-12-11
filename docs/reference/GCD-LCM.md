@@ -42,6 +42,15 @@ The following relation is always true:
 It also holds when one of the values is zero, and that is the shortest
 way to see why `LCM(0, 6)` has to be 0 rather than 6.
 
+## Range
+
+The arguments must not exceed `2^53` (`9007199254740992`) in absolute
+value, the largest integer up to which every integer can be represented
+exactly in a double, as in [`factorize()`](factorize.md). The
+computation runs entirely in 64-bit integers; a least common multiple
+beyond `2^53` is an error, not a rounded value, so the result never
+depends on the order of the arguments.
+
 ## Zero
 
 Zero behaves differently in the two functions, which is why they do not

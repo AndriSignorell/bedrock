@@ -191,11 +191,16 @@ knowing.
 
 A right-hand side consisting of a single interaction term, `y ~ a:b` (or
 `y ~ a:b:c`), is the explicit request for the cells of these variables.
-They are combined into one grouping factor via
-[`interaction()`](https://rdrr.io/r/base/interaction.html), with levels
-such as `"OJ:0.5"`; numeric components are treated as categorical. The
-design is then classified like `y ~ g`, by the number of non-empty
-cells.
+They are combined into one grouping factor, with levels such as
+`"OJ:0.5"`; numeric components are treated as categorical. The cells are
+formed from the level codes, not from the labels, so that combinations
+whose labels happen to read the same (`"a:b"` and `"c"` vs. `"a"` and
+`"b:c"`) remain different cells; their labels are then made unique with
+[`make.unique()`](https://rdrr.io/r/base/make.unique.html). The levels
+are ordered as by
+[`interaction()`](https://rdrr.io/r/base/interaction.html), the first
+variable varying fastest. The design is then classified like `y ~ g`, by
+the number of non-empty cells.
 
 Unlike [`boxplot()`](https://rdrr.io/r/graphics/boxplot.html),
 `y ~ a + b` is *not* read as cells: additive terms are not an

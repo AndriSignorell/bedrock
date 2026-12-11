@@ -22,7 +22,10 @@ names of \code{x} when reshaping to long format.}
 \item{groups}{grouping vector used to define the columns in the wide result.}
 
 \item{by}{optional vector used to align values row-wise when reshaping to
-wide format. If \code{NULL}, values are aligned by their order within each group.}
+wide format. If \code{NULL}, values are aligned by their order within each
+group; names of \code{x} are ignored. Otherwise the rows are the sorted
+unique values of \code{by}, returned as first column \code{by}; a value of \code{by}
+must not occur twice within the same group.}
 }
 \value{
 a reshaped object of class \code{data.frame}.

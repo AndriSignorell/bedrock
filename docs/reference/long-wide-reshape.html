@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -82,7 +82,10 @@ names of <code>x</code> when reshaping to long format.</p></dd>
 
 <dt id="arg-by">by<a class="anchor" aria-label="anchor" href="#arg-by"></a></dt>
 <dd><p>optional vector used to align values row-wise when reshaping to
-wide format. If <code>NULL</code>, values are aligned by their order within each group.</p></dd>
+wide format. If <code>NULL</code>, values are aligned by their order within each
+group; names of <code>x</code> are ignored. Otherwise the rows are the sorted
+unique values of <code>by</code>, returned as first column <code>by</code>; a value of <code>by</code>
+must not occur twice within the same group.</p></dd>
 
 </dl></div>
     <div class="section level2">

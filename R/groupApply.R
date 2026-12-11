@@ -19,7 +19,9 @@
 #'   \item{a one-row data frame}{its columns}
 #' }
 #' `FUN` must return results of the same length for all groups; anything
-#' else is an error.
+#' else is an error. Named results are matched by their names: the same
+#' names in another order are rearranged to the order of the first group,
+#' other names are an error. Unnamed results are taken by position.
 #'
 #' @param x a vector to be split into groups.
 #' @param by a factor, or a list or data frame of factors, defining the
@@ -131,22 +133,12 @@ groupApply.default <- function(x, by, FUN, ..., drop = TRUE, name = "x") {
 
   by <- lapply(by, as.factor)
 
-  # all level combinations, the first factor varying fastest: the same
-  # order as the levels of interaction(lex.order = FALSE)
-  keys <- expand.grid(lapply(by, levels), KEEP.OUT.ATTRS = FALSE,
-                      stringsAsFactors = FALSE)
-  idx  <- split(seq_along(x), interaction(by, lex.order = FALSE))
-
-  if (drop) {
-    keep <- lengths(idx) > 0L
-    keys <- keys[keep, , drop = FALSE]
-    idx  <- idx[keep]
-  }
-
-  # back to factors with the levels and the ordering of the input
-  for (j in seq_along(keys))
-    keys[[j]] <- factor(keys[[j]], levels = levels(by[[j]]),
-                        ordered = is.ordered(by[[j]]))
+  # cells from the integer codes of the factors, the first one varying
+  # fastest as in aggregate(); the keys keep the levels and the ordering
+  # of the input
+  cells <- .cells(by, drop = drop)
+  keys  <- .cellKeys(by, cells)
+  idx   <- split(seq_along(x), factor(cells$id, levels = seq_len(cells$n)))
 
   if (!length(idx)) {
     rownames(keys) <- NULL
@@ -170,10 +162,25 @@ groupApply.default <- function(x, by, FUN, ..., drop = TRUE, name = "x") {
       stop("'FUN' must return results of the same length for all groups",
            call. = FALSE)
 
+    # named results are matched by name, not by position: a result with
+    # the same unique names in another order is rearranged, one with other
+    # names is an error. Unnamed results are taken by position.
+    resNames <- names(res[[1L]])
+    if (!is.null(resNames) && !anyDuplicated(resNames) && all(nzchar(resNames))) {
+      res <- lapply(res, function(r) {
+        nr <- names(r)
+        if (is.null(nr) || identical(nr, resNames))
+          return(r)
+        if (anyDuplicated(nr) || !setequal(nr, resNames))
+          stop("'FUN' must return results with the same names for all groups",
+               call. = FALSE)
+        r[resNames]
+      })
+    }
+
     m <- do.call(rbind, lapply(unname(res), unclass))
     out <- as.data.frame(m, stringsAsFactors = FALSE)
 
-    resNames <- names(res[[1L]])
     names(out) <- if (!is.null(resNames)) resNames
                   else if (ncol(m) == 1L) name
                   else paste0("V", seq_len(ncol(m)))

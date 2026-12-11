@@ -87,8 +87,13 @@
 #'
 #' A right-hand side consisting of a single interaction term, `y ~ a:b` (or
 #' `y ~ a:b:c`), is the explicit request for the cells of these variables.
-#' They are combined into one grouping factor via [interaction()], with
-#' levels such as `"OJ:0.5"`; numeric components are treated as categorical.
+#' They are combined into one grouping factor, with levels such as
+#' `"OJ:0.5"`; numeric components are treated as categorical. The cells are
+#' formed from the level codes, not from the labels, so that combinations
+#' whose labels happen to read the same (`"a:b"` and `"c"` vs. `"a"` and
+#' `"b:c"`) remain different cells; their labels are then made unique with
+#' [make.unique()]. The levels are ordered as by [interaction()], the first
+#' variable varying fastest.
 #' The design is then classified like `y ~ g`, by the number of non-empty
 #' cells.
 #'
@@ -457,7 +462,7 @@ resolveFormula <- function(
   # exactly the right-hand side columns of the model frame
   gCells <- if (ncol(mf) > 2L && length(attr(tt, "term.labels")) == 1L &&
                 attr(tt, "order") > 1L)
-    interaction(mf[-1L], drop = TRUE, sep = ":")
+    .cellFactor(mf[-1L], drop = TRUE, sep = ":")
 
   if (ncol(mf) > 2L && is.null(gCells))
     stop("'formula' should be of the form response ~ group; ",
@@ -502,8 +507,8 @@ resolveFormula <- function(
   }
 
   # ── 2d. Grouped: two-sample or n-sample independent ──────────────────────
-  # interaction() yields NA as soon as one component is missing, so a cell
-  # with a missing component is excluded like a missing group
+  # a cell with a missing component is NA, so it is excluded like a
+  # missing group
   g <- droplevels(factor(if (is.null(gCells)) mf[[2L]] else gCells,
                          exclude = NA))
   k <- nlevels(g)

@@ -65,7 +65,15 @@ table).
 
 For x being a vector this reduces to `rep(..., n)` with n as vector
 (which is not supported by [`rep()`](https://rdrr.io/r/base/rep.html)).
-`NA`s in the table will be treated as 0 without raising an error.
+`NA`s in the table will be treated as 0, with a warning. All other
+frequencies must be finite, non-negative whole numbers; fractional
+counts are an error, rather than being truncated by
+[`rep()`](https://rdrr.io/r/base/rep.html).
+
+With `type = "as.numeric"`, a one-dimensional `x` without labels is
+expanded to the positions `1, 2, ...` (a weight vector). Explicit
+labels, and the labels of every dimension of a table with more than one,
+are kept and converted column by column.
 
 ## See also
 
@@ -89,14 +97,6 @@ str(d.titanic)
 #>  $ Sex     : Factor w/ 2 levels "Male","Female": 1 1 1 1 1 1 1 1 1 1 ...
 #>  $ Age     : Factor w/ 2 levels "Child","Adult": 1 1 1 1 1 1 1 1 1 1 ...
 #>  $ Survived: Factor w/ 2 levels "No","Yes": 1 1 1 1 1 1 1 1 1 1 ...
-#>  - attr(*, "out.attrs")=List of 2
-#>   ..$ dim     : Named int [1:4] 4 2 2 2
-#>   .. ..- attr(*, "names")= chr [1:4] "Class" "Sex" "Age" "Survived"
-#>   ..$ dimnames:List of 4
-#>   .. ..$ Class   : chr [1:4] "Class=1st" "Class=2nd" "Class=3rd" "Class=Crew"
-#>   .. ..$ Sex     : chr [1:2] "Sex=Male" "Sex=Female"
-#>   .. ..$ Age     : chr [1:2] "Age=Child" "Age=Adult"
-#>   .. ..$ Survived: chr [1:2] "Survived=No" "Survived=Yes"
 
 # ... not the same as:
 data.frame(Titanic)

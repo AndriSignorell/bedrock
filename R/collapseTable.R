@@ -117,98 +117,61 @@ collapseTable <- function(x, ..., strict = TRUE) {
     }
   }
   
-  # --- 3. Convert table to long data.frame ---
-  df <- as.data.frame.table(x, responseName = "Freq", stringsAsFactors = TRUE)
-  
-  # as.data.frame.table() sanitizes column names via make.names()
-  # (e.g. "age group" -> "age.group"). We keep a mapping so all subsequent
-  # df operations use the sanitized names, while tvars retains the originals
-  # for the final dimnames restoration.
-  df_tvars <- make.names(tvars)                          # sanitized names in df
-  tvar_to_df <- setNamesX(df_tvars, tvars)                # original -> sanitized
-  
-  # Snapshot original levels BEFORE any modifications (keyed by original name)
-  orig_levels <- setNamesX(
-    lapply(df_tvars, function(v) levels(df[[v]])),
-    tvars
-  )
-  
-  # --- 4. Apply level remapping ---
-  level_map <- list()   # keyed by original (tvars) name
-  
+  # --- 3. Map the level codes of each dimension ---
+  # Everything works on integer codes and the original dimnames. The former
+  # route via as.data.frame.table(), aggregate() and xtabs() went through
+  # factors and a formula, and lost the cells of a dimension whose label is
+  # NA (table(..., useNA = "ifany")) - in an untouched dimension, too.
+  d     <- dim(x)
+  dn    <- dimnames(x)
+  map   <- lapply(d, seq_len)         # old code -> new code, per dimension
+  newDn <- dn
+
   for (i in seq_len(n_args)) {
-    
+
     var  <- names(args)[i]    # original dimension name
     vals <- args[[i]]
-    
+
     if (!(var %in% tvars)) {
       msg <- sprintf("Dimension '%s' not found in table", var)
       if (strict) stop(msg) else { warning(msg); next }
     }
-    
-    dvar <- tvar_to_df[[var]] # sanitized column name in df (safe after check)
-    
-    f <- df[[dvar]]
-    
-    if (!is.factor(f)) {
-      stop(sprintf("Column '%s' is unexpectedly not a factor", dvar))
-    }
-    
-    nlev <- nlevels(f)
-    
+
+    k    <- match(var, tvars)
+    nlev <- d[k]
+
     if (length(vals) != nlev) {
       stop(sprintf(
         "Mapping for '%s' has length %d but dimension has %d level(s)",
         var, length(vals), nlev
       ))
     }
-    
+
     if (anyNA(vals)) {
       stop(sprintf("NA values in mapping for '%s' are not allowed", var))
     }
-    
-    # Map old levels -> new labels (explicit integer index, no match() ambiguity)
-    new_vals   <- vals[as.integer(f)]
+
+    vals       <- as.character(vals)
     new_levels <- vals[!duplicated(vals)]   # first-occurrence order
-    
-    df[[dvar]]       <- factor(new_vals, levels = new_levels)
-    level_map[[var]] <- new_levels
+    map[[k]]   <- match(vals, new_levels)
+    newDn[[k]] <- new_levels
   }
-  
-  # --- 5. Aggregate ---
-  res_df <- aggregate(
-    Freq ~ .,
-    data = df[, c(df_tvars, "Freq"), drop = FALSE],
-    FUN  = sum
-  )
-  
-  # --- 6. Restore correct level ordering ---
-  # aggregate() drops factor information; re-apply from level_map (collapsed
-  # dims) or orig_levels (untouched dims), both keyed by original name.
-  for (i in seq_along(tvars)) {
-    v    <- tvars[i]
-    dv   <- df_tvars[i]
-    lvls <- if (!is.null(level_map[[v]])) level_map[[v]] else orig_levels[[v]]
-    res_df[[dv]] <- factor(res_df[[dv]], levels = lvls)
+
+  # --- 4. Aggregate the cells by their new linear index ---
+  newD <- lengths(newDn, use.names = FALSE)
+  old  <- arrayInd(seq_along(x), d)
+  lin  <- 1
+  mult <- 1
+  for (k in seq_along(d)) {
+    lin  <- lin + (map[[k]][old[, k]] - 1L) * mult
+    mult <- mult * newD[k]
   }
-  
-  # --- 7. Reconstruct table via xtabs ---
-  # Use sanitized names for the formula (they are valid R names), then restore
-  # the original dimension names via names(dimnames()).
-  safe_vars <- paste0("`", df_tvars, "`")
-  fml       <- as.formula(paste("Freq ~", paste(safe_vars, collapse = "+")))
-  
-  res <- xtabs(fml, data = res_df, drop.unused.levels = FALSE)
-  
-  # Guard against NA cells for zero-count combinations absent from res_df
-  res[is.na(res)] <- 0
-  
-  # Remove xtabs-specific attributes so result is a plain table
-  class(res)      <- setdiff(class(res), "xtabs")
-  attr(res, "call") <- NULL
-  
-  # Restore original dimension names (undoes make.names() sanitization)
-  names(dimnames(res)) <- tvars
-  
+
+  s   <- rowsum(as.vector(x), lin, reorder = TRUE)
+  res <- array(vector(typeof(s), prod(newD)), dim = newD, dimnames = newDn)
+  res[as.numeric(rownames(s))] <- s[, 1L]
+
+  class(res) <- "table"
+
   res
 }

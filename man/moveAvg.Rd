@@ -72,12 +72,15 @@ available observations.  For center alignment with even \code{order},
 the boundary window width at position \eqn{i} is
 \eqn{i + \lfloor order/2 \rfloor}.
 
-\strong{Missing values}
+\strong{Missing and non-finite values}
 
-\code{NA} in \code{x} propagates through \code{cumsum()} and will
-produce \code{NA} in all moving-average values whose window contains
-that observation.  There is no \code{na.rm} option; pre-filter with
-\code{x[!is.na(x)]} if needed (note this changes index positions).
+A moving-average value is \code{NA} exactly when its window contains a
+missing value (\code{NA} or \code{NaN}); the windows before and after are not
+affected. A window containing \code{Inf} yields \code{Inf}, one containing \code{-Inf}
+yields \code{-Inf}, and one containing both yields \code{NaN}, as \code{\link[=mean]{mean()}} would.
+The sums are accumulated in double precision, so integer input cannot
+overflow. There is no \code{na.rm} option; pre-filter with \code{x[!is.na(x)]} if
+needed (note this changes index positions).
 }
 \examples{
 moveAvg(AirPassengers, order = 5)

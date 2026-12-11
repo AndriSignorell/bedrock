@@ -14,7 +14,10 @@
 #'   list. For `toWide()`, a vector.
 #' @param groups grouping vector used to define the columns in the wide result.
 #' @param by optional vector used to align values row-wise when reshaping to
-#'   wide format. If `NULL`, values are aligned by their order within each group.
+#'   wide format. If `NULL`, values are aligned by their order within each
+#'   group; names of `x` are ignored. Otherwise the rows are the sorted
+#'   unique values of `by`, returned as first column `by`; a value of `by`
+#'   must not occur twice within the same group.
 #' @param varNames optional character vector of column names for the result.
 #' @param includeRowNames logical. If `TRUE`, append a column containing the row
 #'   names of `x` when reshaping to long format.
@@ -108,52 +111,46 @@ toLong <- function(x, varNames = NULL, includeRowNames = FALSE) {
 #' @concept table
 #' @export
 toWide <- function(x, groups, by = NULL, varNames = NULL) {
+
+  if (length(groups) != length(x))
+    stop("'groups' must have the same length as 'x'", call. = FALSE)
+  if (!is.null(by) && length(by) != length(x))
+    stop("'by' must have the same length as 'x'", call. = FALSE)
+
   groups <- factor(groups)
-  
-  if (is.null(varNames)) {
-    varNames <- levels(groups)
-  }
-  
+  lev    <- levels(groups)
+  ok     <- !is.na(groups)
+
+  # names of x play no part: the values are aligned by their position
+  # within the group, or by 'by'
+  x <- unname(x)
+
   if (is.null(by)) {
-    by <- "row.names"
+    # running number within the group
+    row <- integer(length(x))
+    row[ok] <- stats::ave(seq_len(sum(ok)), groups[ok], FUN = seq_along)
+    nr  <- max(0L, row[ok])
   } else {
-    x <- data.frame(x = x, idx = by)
-    by <- "idx"
-    varNames <- c("by", varNames)
+    if (anyDuplicated(data.frame(by = by, g = groups)[ok, , drop = FALSE]))
+      stop("'by' must not contain duplicate values within a group",
+           call. = FALSE)
+    keys <- sort(unique(by[ok]), na.last = TRUE)
+    row  <- match(by, keys)
+    nr   <- length(keys)
   }
-  
-  s <- split(x, groups)
-  
-  if (by != "row.names") {
-    for (i in seq_along(s)) {
-      colnames(s[[i]])[1] <- names(s)[i]
-    }
-  }
-  
-  res <- Reduce(function(x, y) {
-    if (inherits(x, "data.frame")) {
-      if (colnames(x)[ncol(x)] != "idx") {
-        colnames(x)[ncol(x)] <- paste0(colnames(x)[ncol(x) - 1L], "y")
-      }
-    }
 
-    z <- merge(x, y, by = by, all.x = TRUE, all.y = TRUE)
+  # one column per group, built directly in its final position; x[NA]
+  # yields a missing value of the type and class of x
+  cols <- lapply(lev, function(l) {
+    i <- which(ok & groups == l)
+    v <- x[rep(NA_integer_, nr)]
+    v[row[i]] <- x[i]
+    v
+  })
+  names(cols) <- varNames %||% lev
 
-    if (by == "row.names") {
-      # keep the keys as rownames: merge() sorts them as character
-      # ("1", "10", "2", ...) and dropping them would re-key the rows
-      # 1:n in that order, misaligning every subsequent merge
-      rownames(z) <- z[["Row.names"]]
-      z <- z[, -grep("Row.names", names(z)), drop = FALSE]
-    }
+  if (!is.null(by))
+    cols <- c(list(by = keys), cols)
 
-    z
-  }, s)
-
-  if (by == "row.names")
-    res <- res[order(as.integer(rownames(res))), , drop = FALSE]
-
-  colnames(res) <- varNames
-  res
+  as.data.frame(cols, optional = TRUE, stringsAsFactors = FALSE)
 }
-

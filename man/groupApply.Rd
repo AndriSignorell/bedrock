@@ -65,7 +65,9 @@ after the value's name if it has one}
 \item{a one-row data frame}{its columns}
 }
 \code{FUN} must return results of the same length for all groups; anything
-else is an error.
+else is an error. Named results are matched by their names: the same
+names in another order are rearranged to the order of the first group,
+other names are an error. Unnamed results are taken by position.
 
 Observations with a missing value in a grouping variable are
 left out, as in \code{\link[=tapply]{tapply()}}. Missing values in \code{x} are passed on to

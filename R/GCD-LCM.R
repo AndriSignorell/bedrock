@@ -14,6 +14,13 @@
 #' @param ... integer or logical vectors.
 #' @param na.rm logical; whether missing values (including NaN) are removed.
 #' @return a numeric (integer) value.
+#' @section Range:
+#' The arguments must not exceed `2^53` (`9007199254740992`) in absolute
+#' value, the largest integer up to which every integer can be represented
+#' exactly in a double, as in [factorize()]. The computation runs entirely
+#' in 64-bit integers; a least common multiple beyond `2^53` is an error,
+#' not a rounded value, so the result never depends on the order of the
+#' arguments.
 #' @section Zero:
 #' Zero behaves differently in the two functions, which is why they do not
 #' treat it the same way. For the greatest common divisor it is
@@ -75,25 +82,12 @@ GCD <- function(..., na.rm = FALSE) {
   if (any(floor(x) != ceiling(x)) || length(x) < 2L)
     stop("Arguments must contain at least 2 whole numbers.")
 
-  # GCD is defined via absolute values, and zero is NEUTRAL here: every
-  # number divides 0, so gcd(0, a) = abs(a) and the zeros can be dropped.
-  # This is the opposite of LCM(), where zero is absorbing - see there.
-  x <- abs(x[x != 0])
-  n <- length(x)
+  .checkExact(x)
 
-  if (n == 0L) {
-    g <- 0
-  } else if (n == 1L) {
-    g <- x
-  } else {
-    g <- gcd_cpp(x[1L], x[2L])
-    if (n > 2L) {
-      for (i in 3L:n) {
-        g <- gcd_cpp(g, x[i])
-        if (g == 1) break
-      }
-    }
-  }
+  # GCD is defined via absolute values, and zero is NEUTRAL here: every
+  # number divides 0, so gcd(0, a) = abs(a); only zeros give 0. This is
+  # the opposite of LCM(), where zero is absorbing - see there.
+  g <- gcd_vec_cpp(abs(as.double(x)))
   return(g)
 }
 
@@ -124,25 +118,27 @@ LCM <- function(..., na.rm = FALSE) {
   if (any(floor(x) != ceiling(x)) || length(x) < 2L)
     stop("Arguments must contain at least 2 whole numbers.")
 
-  x <- abs(x)
+  .checkExact(x)
 
   # Zero is ABSORBING for the least common multiple, not neutral: 0 is a
   # multiple of every number and the smallest non-negative one, so
   # lcm(0, a) = 0. GCD() may drop its zeros because they are neutral there;
   # copying that line into LCM() made LCM(0, 6) return 6, and broke the
   # relation n * m = GCD(n, m) * LCM(n, m) documented above.
-  if (any(x == 0))
-    return(0)
-
-  n <- length(x)
-
-  l <- lcm_cpp(x[1L], x[2L])
-
-  if (n > 2L) {
-    for (i in 3L:n) {
-      l <- lcm_cpp(l, x[i])
-    }
-  }
-
+  # The C++ reduction returns 0 as soon as it meets a zero, and stops with
+  # an error once the result would exceed 2^53.
+  l <- lcm_vec_cpp(abs(as.double(x)))
   return(l)
+}
+
+
+# Whole numbers are exact in a double only up to 2^53; beyond, the input
+# itself may already be a different number than the one typed. The same
+# bound as in factorize().
+#' @noRd
+.checkExact <- function(x) {
+  if (any(abs(x) > 2^53))
+    stop("Arguments must not exceed 2^53 in absolute value; above this ",
+         "bound, not every integer can be represented exactly.",
+         call. = FALSE)
 }

@@ -15,7 +15,7 @@ or time series."><meta property="og:image" content="/logo.png"></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -141,11 +141,14 @@ which is the convention used by <code><a href="https://pkg.robjhyndman.com/forec
 available observations.  For center alignment with even <code>order</code>,
 the boundary window width at position \(i\) is
 \(i + \lfloor order/2 \rfloor\).</p>
-<p><strong>Missing values</strong></p>
-<p><code>NA</code> in <code>x</code> propagates through <code><a href="https://rdrr.io/r/base/cumsum.html" class="external-link">cumsum()</a></code> and will
-produce <code>NA</code> in all moving-average values whose window contains
-that observation.  There is no <code>na.rm</code> option; pre-filter with
-<code>x[!is.na(x)]</code> if needed (note this changes index positions).</p>
+<p><strong>Missing and non-finite values</strong></p>
+<p>A moving-average value is <code>NA</code> exactly when its window contains a
+missing value (<code>NA</code> or <code>NaN</code>); the windows before and after are not
+affected. A window containing <code>Inf</code> yields <code>Inf</code>, one containing <code>-Inf</code>
+yields <code>-Inf</code>, and one containing both yields <code>NaN</code>, as <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean()</a></code> would.
+The sums are accumulated in double precision, so integer input cannot
+overflow. There is no <code>na.rm</code> option; pre-filter with <code>x[!is.na(x)]</code> if
+needed (note this changes index positions).</p>
     </div>
     <div class="section level2">
     <h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a></h2>
