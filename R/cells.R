@@ -26,7 +26,10 @@
 .cells <- function(fl, drop = TRUE) {
 
   fl    <- lapply(fl, as.factor)
-  codes <- lapply(fl, as.integer)
+  # unnamed: in do.call(paste, ...) and do.call(order, ...) below, the
+  # names of the grouping variables would otherwise be taken as arguments
+  # (a variable called 'sep', 'collapse' or 'method')
+  codes <- unname(lapply(fl, as.integer))
   ok    <- !Reduce(`|`, lapply(codes, is.na), FALSE)
 
   # integer codes joined by a non-digit cannot collide
@@ -74,7 +77,7 @@
 .cellFactor <- function(fl, drop = TRUE, sep = ":") {
   cells <- .cells(fl, drop = drop)
   fl    <- lapply(fl, as.factor)
-  lab   <- do.call(paste, c(Map(function(f, cd) levels(f)[cd], fl, cells$codes),
+  lab   <- do.call(paste, c(Map(function(f, cd) levels(f)[cd], unname(fl), cells$codes),
                             sep = sep))
   structure(cells$id, levels = make.unique(lab), class = "factor")
 }

@@ -1,6 +1,6 @@
 Package: bedrock
 Title: Base Functions for the 'DescToolsX' Ecosystem
-Version: 0.1.29
+Version: 0.1.30
 Authors@R: c(
   person(given="Andri", family="Signorell",  
          email = "andri@signorell.net", 
@@ -51,7 +51,7 @@ URL: https://andrisignorell.github.io/bedrock/,
 BugReports: https://github.com/AndriSignorell/bedrock/issues
 Config/roxygen2/version: 8.1.2
 NeedsCompilation: yes
-Packaged: 2026-12-11 17:27:24 UTC; root
+Packaged: 2026-12-11 18:57:26 UTC; root
 Author: Andri Signorell [aut, cre] (ORCID:
     <https://orcid.org/0000-0003-4311-1969>),
   R Core Team [ctb],

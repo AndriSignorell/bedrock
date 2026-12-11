@@ -120,6 +120,10 @@ LCM <- function(..., na.rm = FALSE) {
 
   .checkExact(x)
 
+  # a zero anywhere gives 0, before any overflow check can see the other
+  # values (LCM(2^53, 3, 0) must not depend on where the zero stands)
+  if (any(x == 0)) return(0)
+
   # Zero is ABSORBING for the least common multiple, not neutral: 0 is a
   # multiple of every number and the smallest non-negative one, so
   # lcm(0, a) = 0. GCD() may drop its zeros because they are neutral there;

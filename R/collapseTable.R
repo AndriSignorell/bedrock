@@ -167,9 +167,13 @@ collapseTable <- function(x, ..., strict = TRUE) {
     mult <- mult * newD[k]
   }
 
-  s   <- rowsum(as.vector(x), lin, reorder = TRUE)
-  res <- array(vector(typeof(s), prod(newD)), dim = newD, dimnames = newDn)
+  # summed in double precision, as rowsum() overflows on integers; integer
+  # counts are returned as integers again as long as the sums fit
+  s   <- rowsum(as.double(x), lin, reorder = TRUE)
+  res <- array(0, dim = newD, dimnames = newDn)
   res[as.numeric(rownames(s))] <- s[, 1L]
+  if (is.integer(x) && all(abs(res) <= .Machine$integer.max, na.rm = TRUE))
+    storage.mode(res) <- "integer"
 
   class(res) <- "table"
 

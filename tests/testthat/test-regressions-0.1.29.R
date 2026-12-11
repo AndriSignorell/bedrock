@@ -133,3 +133,28 @@ test_that("untable keeps explicit labels of a one-dimensional table", {
   expect_equal(untable(c(2,0,1), type="as.numeric")[[1]], c(1,1,3))
   expect_error(untable(data.frame(f=1:2, Freq=c(1.5,1))), "whole numbers")
 })
+
+
+# ── regressions of 0.1.29 found in the second review ─────────────────────────
+
+test_that("grouping variables named like arguments of paste()/order()", {
+  for (nm in c("method", "sep", "collapse", "decreasing", "na.last")) {
+    r <- groupApply(1:3, setNames(list(c("a","b","a")), nm), sum)
+    expect_equal(r$x, c(4L, 2L), info = nm)
+  }
+  d <- data.frame(y = 1:4, sep = c("a","b","a","b"), method = c("u","u","v","v"))
+  r <- resolveFormula(y ~ sep:method, d, allowed = "n-sample-independent")
+  expect_equal(nlevels(r$group), 4L)
+})
+
+test_that("LCM gives 0 for a zero anywhere", {
+  expect_equal(LCM(2^53, 3, 0), 0)
+  expect_equal(LCM(0, 2^53, 3), 0)
+})
+
+test_that("collapseTable does not overflow on integer counts", {
+  t <- as.table(array(c(2000000000L, 1000000000L), dim = 2,
+                      dimnames = list(g = c("a", "b"))))
+  expect_equal(c(collapseTable(t, g = c("x", "x"))), c(x = 3e9))
+  expect_type(collapseTable(table(g = c("a","b","b")), g = c("x","x")), "integer")
+})
