@@ -1,7 +1,8 @@
 # Extract Dichotomous (Binary) Variables
 
 Identify and extract dichotomous (binary) variables from a data frame or
-matrix using [`isDichotomous()`](isDichotomous.md).
+matrix using
+[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md).
 
 ## Usage
 
@@ -59,16 +60,21 @@ When `na.rm = TRUE`, such variables are treated as empty vectors and are
 considered dichotomous only if `strict = FALSE`.
 
 Internally, variables with indeterminate dichotomous status (i.e. `NA`
-returned by [`isDichotomous()`](isDichotomous.md)) are treated as
-non-dichotomous for filtering purposes.
+returned by
+[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md))
+are treated as non-dichotomous for filtering purposes.
 
 ## See also
 
-Other data.predicate: [`isDichotomous()`](isDichotomous.md),
-[`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
-[`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
-[`isZero()`](isZero.md), [`nUnique()`](nunique.md)
+Other data.predicate:
+[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md),
+[`isEuclid()`](https://andrisignorell.github.io/pharos/reference/isEuclid.md),
+[`isLowCardinality()`](https://andrisignorell.github.io/pharos/reference/isLowCardinality.md),
+[`isNone()`](https://andrisignorell.github.io/pharos/reference/isNone.md),
+[`isNumeric()`](https://andrisignorell.github.io/pharos/reference/isNumeric.md),
+[`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md),
+[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
+[`nUnique()`](https://andrisignorell.github.io/pharos/reference/nunique.md)
 
 ## Examples
 

@@ -62,8 +62,9 @@ Intervals are treated as closed, i.e., \\\[a, b\]\\. Consequently:
 
 ## See also
 
-Other data.interval: [`between-operators`](between-operators.md),
-[`range-operators`](range-operators.md)
+Other data.interval:
+[`between-operators`](https://andrisignorell.github.io/pharos/reference/between-operators.md),
+[`range-operators`](https://andrisignorell.github.io/pharos/reference/range-operators.md)
 
 ## Examples
 

@@ -44,9 +44,12 @@ function returns `FALSE` and stores the error message as an attribute.
 
 ## See also
 
-Other file.path: [`buildPath()`](buildPath.md),
-[`findDownload()`](findDownload.md), [`isFilePath()`](isFilePath.md),
-[`isUrl()`](isURL.md), [`splitPath()`](splitPath.md)
+Other file.path:
+[`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
+[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md)
 
 ## Examples
 

@@ -48,8 +48,10 @@ This function is basically an excerpt from the base function
 
 ## See also
 
-Other vector.reshape: [`setLength()`](setLength.md),
-[`vRot()`](vRot.md), [`vShift()`](vShift.md)
+Other vector.reshape:
+[`setLength()`](https://andrisignorell.github.io/pharos/reference/setLength.md),
+[`vRot()`](https://andrisignorell.github.io/pharos/reference/vRot.md),
+[`vShift()`](https://andrisignorell.github.io/pharos/reference/vShift.md)
 
 ## Examples
 

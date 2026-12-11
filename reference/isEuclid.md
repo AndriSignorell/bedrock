@@ -49,11 +49,15 @@ attributes:
 
 ## See also
 
-Other data.predicate: [`flags()`](flags.md),
-[`isDichotomous()`](isDichotomous.md),
-[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
-[`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
-[`isZero()`](isZero.md), [`nUnique()`](nunique.md)
+Other data.predicate:
+[`flags()`](https://andrisignorell.github.io/pharos/reference/flags.md),
+[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md),
+[`isLowCardinality()`](https://andrisignorell.github.io/pharos/reference/isLowCardinality.md),
+[`isNone()`](https://andrisignorell.github.io/pharos/reference/isNone.md),
+[`isNumeric()`](https://andrisignorell.github.io/pharos/reference/isNumeric.md),
+[`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md),
+[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
+[`nUnique()`](https://andrisignorell.github.io/pharos/reference/nunique.md)
 
 ## Examples
 

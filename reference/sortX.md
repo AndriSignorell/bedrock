@@ -125,7 +125,9 @@ unintuitive for unordered ones.
 [`sort()`](https://rdrr.io/r/base/sort.html),
 [`order()`](https://rdrr.io/r/base/order.html)
 
-Other data.order: [`binaryTree()`](binaryTree.md), [`revX()`](revX.md)
+Other data.order:
+[`binaryTree()`](https://andrisignorell.github.io/pharos/reference/binaryTree.md),
+[`revX()`](https://andrisignorell.github.io/pharos/reference/revX.md)
 
 ## Examples
 

@@ -1,32 +1,88 @@
 # Changelog
 
+## bedrock 0.1.29
+
+**Bug fixes** (from an external review of 0.1.28)
+
+- [`groupApply()`](https://andrisignorell.github.io/pharos/reference/groupApply.md)
+  and
+  [`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md)
+  form the cells of several grouping variables from the level codes
+  instead of the labels, via a common internal helper. Combinations
+  whose labels concatenate to the same text, such as (`"a.b"`, `"c"`)
+  and (`"a"`, `"b.c"`), were merged into one cell:
+  [`groupApply()`](https://andrisignorell.github.io/pharos/reference/groupApply.md)
+  then returned wrong sums through recycling, and
+  [`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md)
+  could pick the wrong design. With `drop = TRUE` only the observed
+  combinations are coded, so the cost no longer grows with the product
+  of the numbers of levels. Colliding cell labels in
+  [`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md)
+  are made unique.
+- [`groupApply()`](https://andrisignorell.github.io/pharos/reference/groupApply.md)
+  matches named results by name: the same names in another order are
+  rearranged, other names are an error.
+- [`toWide()`](https://andrisignorell.github.io/pharos/reference/long-wide-reshape.md)
+  is rebuilt without [`merge()`](https://rdrr.io/r/base/merge.html).
+  With a single group it returned key and values swapped (with `by`) or
+  failed (without). Names of `x` no longer act as keys. Duplicate values
+  of `by` within a group are an error.
+- [`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md)
+  assigns an explicit NA rule only to the originally missing values, not
+  to those set to `NA` by `elseLevel = NA`, and keeps a level that
+  receives the NAs alone.
+- [`collapseTable()`](https://andrisignorell.github.io/pharos/reference/collapseTable.md)
+  aggregates on integer dimension codes and no longer loses cells whose
+  label is `NA` (`useNA = "ifany"`), also in untouched dimensions.
+  Totals and the margins of untouched dimensions are kept.
+- [`moveAvg()`](https://andrisignorell.github.io/pharos/reference/moveAvg.md)
+  recovers after a missing value: only windows containing it are `NA`.
+  `Inf`/`-Inf` follow [`mean()`](https://rdrr.io/r/base/mean.html).
+  Integer input no longer overflows.
+- `combN(ordered = TRUE)` computes the falling factorial directly and is
+  exact up to `2^53` (`combN(1e9, 1, ordered = TRUE)` gave 1000000765).
+- [`GCD()`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md)
+  and
+  [`LCM()`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md)
+  reduce the whole vector in 64-bit integers. Arguments beyond `2^53`
+  and least common multiples beyond `2^53` are an error; before,
+  intermediates were rounded in R and the result depended on the order
+  of the arguments.
+- [`untable()`](https://andrisignorell.github.io/pharos/reference/untable.md)
+  keeps the labels of every dimension with `type = "as.numeric"` (a 2x2
+  table failed) and rejects fractional, negative or infinite frequencies
+  instead of truncating them.
+
 ## bedrock 0.1.24
 
 CRAN release: 2026-11-25
 
 **New functions**
 
-- New [`caseWhen()`](../reference/caseWhen.md) recodes vectors using
-  ordered `condition ~ value` rules. The first match wins. A missing
-  condition yields `NA` for elements still awaiting a match. Use
-  `na = "skip"` to continue to the next rule.
-- [`groupApply()`](../reference/groupApply.md) applies a function to a
-  vector by groups and returns a plain data frame with one row per
-  group: the grouping variables first, then one column per element of
-  the result. A single value gives one column, a named vector one column
-  per element (e.g. `est`, `lci`, `uci`), a one-row data frame its
-  columns. Unlike [`tapply()`](https://rdrr.io/r/base/tapply.html) there
-  is no list matrix, and unlike
+- New
+  [`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md)
+  recodes vectors using ordered `condition ~ value` rules. The first
+  match wins. A missing condition yields `NA` for elements still
+  awaiting a match. Use `na = "skip"` to continue to the next rule.
+- [`groupApply()`](https://andrisignorell.github.io/pharos/reference/groupApply.md)
+  applies a function to a vector by groups and returns a plain data
+  frame with one row per group: the grouping variables first, then one
+  column per element of the result. A single value gives one column, a
+  named vector one column per element (e.g. `est`, `lci`, `uci`), a
+  one-row data frame its columns. Unlike
+  [`tapply()`](https://rdrr.io/r/base/tapply.html) there is no list
+  matrix, and unlike
   [`aggregate()`](https://rdrr.io/r/stats/aggregate.html) no matrix
   column. Methods for vectors (`by =`) and for formulas (`y ~ g1 + g2`).
-- New function [`parseTable()`](../reference/parseTable.md) converts a
-  whitespace-separated text table into a `table` object, detecting row
-  and column names automatically.
+- New function
+  [`parseTable()`](https://andrisignorell.github.io/pharos/reference/parseTable.md)
+  converts a whitespace-separated text table into a `table` object,
+  detecting row and column names automatically.
 
 **Updates**
 
-- [`resolveContingency()`](../reference/resolveContingency.md) with
-  `square = TRUE` now accepts paired ratings when at least two
+- [`resolveContingency()`](https://andrisignorell.github.io/pharos/reference/resolveContingency.md)
+  with `square = TRUE` now accepts paired ratings when at least two
   categories occur across the two raters, even if one rater always
   assigns the same category.
 
@@ -34,30 +90,33 @@ CRAN release: 2026-11-25
 
 CRAN release: 2026-10-16
 
-- [`toBaseR()`](../reference/toBaseR.md) gains a method for
-  `data.table`: key, secondary indices and the internal self-reference
-  are dropped, and a deep copy is returned. `haven_labelled` columns are
-  converted to factors, as for tibbles.
-- [`toBaseR()`](../reference/toBaseR.md) on tibbles no longer breaks up
-  list and matrix columns.
+- [`toBaseR()`](https://andrisignorell.github.io/pharos/reference/toBaseR.md)
+  gains a method for `data.table`: key, secondary indices and the
+  internal self-reference are dropped, and a deep copy is returned.
+  `haven_labelled` columns are converted to factors, as for tibbles.
+- [`toBaseR()`](https://andrisignorell.github.io/pharos/reference/toBaseR.md)
+  on tibbles no longer breaks up list and matrix columns.
 
 ## bedrock 0.1.17
 
 - `courseData()` has been renamed to
-  [`readCourseData()`](../reference/readCourseData.md), which describes
-  the function better.
+  [`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md),
+  which describes the function better.
 
 ## bedrock 0.1.15
 
-- [`resolveFormula()`](../reference/resolveFormula.md): `subset` now
-  follows base R semantics (evaluated in `data`, as in
+- [`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md):
+  `subset` now follows base R semantics (evaluated in `data`, as in
   [`lm()`](https://rdrr.io/r/stats/lm.html)); new
-  [`resolveFormulaFromCall()`](../reference/resolveFormula.md) for
-  formula methods. `y ~ a:b` is accepted as the cells of several
+  [`resolveFormulaFromCall()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md)
+  for formula methods. `y ~ a:b` is accepted as the cells of several
   grouping variables.
-- New [`conceptMap()`](../reference/concepts.md) and
-  [`conceptAudit()`](../reference/concepts.md);
-  [`getConcepts()`](../reference/concepts.md) is now exported.
+- New
+  [`conceptMap()`](https://andrisignorell.github.io/pharos/reference/concepts.md)
+  and
+  [`conceptAudit()`](https://andrisignorell.github.io/pharos/reference/concepts.md);
+  [`getConcepts()`](https://andrisignorell.github.io/pharos/reference/concepts.md)
+  is now exported.
 - Fixed a test failing on macOS arm64 (CRAN M1mac).
 
 ## bedrock 0.1.9

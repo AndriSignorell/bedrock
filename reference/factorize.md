@@ -41,10 +41,14 @@ integers exactly (e.g. via `gmp::as.bigz()` or a string).
 
 ## See also
 
-Other number.theory: [`GCD-LCM`](GCD-LCM.md),
-[`digitSum()`](digitSum.md), [`divisors()`](divisors.md),
-[`fibonacci()`](fibonacci.md), [`isOdd()`](isOdd.md),
-[`isPrime()`](isPrime.md), [`primes()`](primes.md)
+Other number.theory:
+[`GCD-LCM`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md),
+[`digitSum()`](https://andrisignorell.github.io/pharos/reference/digitSum.md),
+[`divisors()`](https://andrisignorell.github.io/pharos/reference/divisors.md),
+[`fibonacci()`](https://andrisignorell.github.io/pharos/reference/fibonacci.md),
+[`isOdd()`](https://andrisignorell.github.io/pharos/reference/isOdd.md),
+[`isPrime()`](https://andrisignorell.github.io/pharos/reference/isPrime.md),
+[`primes()`](https://andrisignorell.github.io/pharos/reference/primes.md)
 
 ## Examples
 

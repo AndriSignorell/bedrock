@@ -42,10 +42,15 @@ The order of levels follows their first occurrence unless
 
 ## See also
 
-Other data.recode: [`asBinary()`](asBinary.md),
-[`caseWhen()`](caseWhen.md), [`dummy()`](dummy.md),
-[`mReplace()`](mReplace.md), [`nf()`](nf.md), [`recodeX()`](recodeX.md),
-[`revCode()`](revCode.md), [`stringsAsFactors()`](stringsAsFactors.md)
+Other data.recode:
+[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
+[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
+[`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md),
+[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md),
+[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
+[`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
+[`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md),
+[`stringsAsFactors()`](https://andrisignorell.github.io/pharos/reference/stringsAsFactors.md)
 
 ## Examples
 

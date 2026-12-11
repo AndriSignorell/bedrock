@@ -93,9 +93,12 @@ despite finite function values being present.
 [`stats::uniroot()`](https://rdrr.io/r/stats/uniroot.html) for the
 underlying single-root solver.
 
-Other math.basic: [`closest()`](closest.md),
-[`crossProd()`](crossProd.md), [`crossProdN()`](crossProdN.md),
-[`dotProd()`](dotProd.md), [`roundTo()`](roundTo.md)
+Other math.basic:
+[`closest()`](https://andrisignorell.github.io/pharos/reference/closest.md),
+[`crossProd()`](https://andrisignorell.github.io/pharos/reference/crossProd.md),
+[`crossProdN()`](https://andrisignorell.github.io/pharos/reference/crossProdN.md),
+[`dotProd()`](https://andrisignorell.github.io/pharos/reference/dotProd.md),
+[`roundTo()`](https://andrisignorell.github.io/pharos/reference/roundTo.md)
 
 ## Examples
 

@@ -47,9 +47,12 @@ function in the `swissValet` package is useful for this purpose.
 
 ## See also
 
-Other file.path: [`findDownload()`](findDownload.md),
-[`isFilePath()`](isFilePath.md), [`isUrl()`](isURL.md),
-[`splitPath()`](splitPath.md), [`urlExists()`](urlExists.md)
+Other file.path:
+[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
+[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md)
 
 ## Examples
 

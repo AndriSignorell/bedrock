@@ -48,10 +48,13 @@ frame containing the sampled rows.
 
 [`sample()`](https://rdrr.io/r/base/sample.html)
 
-Other combinatorics: [`combN()`](combN.md),
-[`combPairs()`](combPairs.md), [`combSet()`](combSet.md),
-[`pairApply()`](pairApply.md), [`permn()`](permn.md),
-[`randGroupSplit()`](randGroupSplit.md)
+Other combinatorics:
+[`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md),
+[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
+[`combSet()`](https://andrisignorell.github.io/pharos/reference/combSet.md),
+[`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md),
+[`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md),
+[`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md)
 
 ## Examples
 

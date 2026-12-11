@@ -33,8 +33,9 @@ elements of a list.
 
 [`identical()`](https://rdrr.io/r/base/identical.html)
 
-Other data.equal: [`allDuplicated()`](allDuplicated.md),
-[`compareDataFrames()`](compareDataFrames.md)
+Other data.equal:
+[`allDuplicated()`](https://andrisignorell.github.io/pharos/reference/allDuplicated.md),
+[`compareDataFrames()`](https://andrisignorell.github.io/pharos/reference/compareDataFrames.md)
 
 ## Examples
 

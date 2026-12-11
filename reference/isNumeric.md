@@ -24,7 +24,8 @@ isNumeric(
 - isIntegerValued:
 
   logical. If `TRUE`, values must be whole-like (within tolerance). Uses
-  [`isWholeLike()`](isWholeLike.md) internally.
+  [`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md)
+  internally.
 
 - isPositive:
 
@@ -53,7 +54,7 @@ The function checks:
 - Whether all values are finite.
 
 - Optional integer-like constraint via
-  [`isWholeLike()`](isWholeLike.md).
+  [`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md).
 
 - Optional positivity constraint.
 
@@ -64,11 +65,15 @@ should be performed separately with an explicit
 
 ## See also
 
-Other data.predicate: [`flags()`](flags.md),
-[`isDichotomous()`](isDichotomous.md), [`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md), [`isNone()`](isNone.md),
-[`isWholeLike()`](isWholeLike.md), [`isZero()`](isZero.md),
-[`nUnique()`](nunique.md)
+Other data.predicate:
+[`flags()`](https://andrisignorell.github.io/pharos/reference/flags.md),
+[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md),
+[`isEuclid()`](https://andrisignorell.github.io/pharos/reference/isEuclid.md),
+[`isLowCardinality()`](https://andrisignorell.github.io/pharos/reference/isLowCardinality.md),
+[`isNone()`](https://andrisignorell.github.io/pharos/reference/isNone.md),
+[`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md),
+[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
+[`nUnique()`](https://andrisignorell.github.io/pharos/reference/nunique.md)
 
 ## Examples
 

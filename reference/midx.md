@@ -41,7 +41,9 @@ When `inclZero = TRUE`, the computation is performed on `c(0, x)`.
 
 ## See also
 
-Other vector.window: [`moveAvg()`](moveAvg.md), [`quot()`](quot.md)
+Other vector.window:
+[`moveAvg()`](https://andrisignorell.github.io/pharos/reference/moveAvg.md),
+[`quot()`](https://andrisignorell.github.io/pharos/reference/quot.md)
 
 ## Examples
 

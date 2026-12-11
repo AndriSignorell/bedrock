@@ -32,10 +32,13 @@ trailing whitespace. Stops with an error if `topic` is not found.
 
 [`tools::parse_Rd()`](https://rdrr.io/r/tools/parse_Rd.html)
 
-Other pkg.funinfo: [`auditNames()`](auditNames.md),
-[`funArgs()`](funArgs.md), [`funCalls()`](funCalls.md),
-[`funKeywords()`](funKeywords.md), [`funList()`](funList.md),
-[`rdLabels()`](rdLabels.md)
+Other pkg.funinfo:
+[`auditNames()`](https://andrisignorell.github.io/pharos/reference/auditNames.md),
+[`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
+[`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
+[`funKeywords()`](https://andrisignorell.github.io/pharos/reference/funKeywords.md),
+[`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md),
+[`rdLabels()`](https://andrisignorell.github.io/pharos/reference/rdLabels.md)
 
 ## Examples
 
@@ -50,13 +53,13 @@ writeLines(c("\\\\name{foo}", "\\\\alias{foo}", "\\\\alias{bar}",
            file.path(man, "foo.Rd"))
 
 rdTitle("foo", man = man)
-#> Warning: /tmp/RtmpJs2M6Q/man/foo.Rd:1: unexpected '{'
+#> Warning: /tmp/Rtmp9C1IU7/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 rdTitle("bar", man = man)          # aliases are matched as well
-#> Warning: /tmp/RtmpJs2M6Q/man/foo.Rd:1: unexpected '{'
+#> Warning: /tmp/Rtmp9C1IU7/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 rdTitle("nothing", man = man)      # NA
-#> Warning: /tmp/RtmpJs2M6Q/man/foo.Rd:1: unexpected '{'
+#> Warning: /tmp/Rtmp9C1IU7/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 
 unlink(man, recursive = TRUE)

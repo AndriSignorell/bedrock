@@ -39,8 +39,10 @@ modified object.
 [`setNames()`](https://rdrr.io/r/stats/setNames.html),
 [`unname()`](https://rdrr.io/r/base/unname.html)
 
-Other label.attrs: [`label()`](Label.md), [`renameX()`](renameX.md),
-[`setNamesX()`](setNamesX.md)
+Other label.attrs:
+[`label()`](https://andrisignorell.github.io/pharos/reference/Label.md),
+[`renameX()`](https://andrisignorell.github.io/pharos/reference/renameX.md),
+[`setNamesX()`](https://andrisignorell.github.io/pharos/reference/setNamesX.md)
 
 ## Examples
 

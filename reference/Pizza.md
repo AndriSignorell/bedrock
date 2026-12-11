@@ -156,8 +156,11 @@ zur deskriptiven und induktiven Statistik* Springer, Berlin Heidelberg.
 
 ## See also
 
-Other datasets: [`Cards`](cards.md), [`Roulette`](roulette.md),
-[`Tarot`](tarot.md), [`readCourseData()`](readCourseData.md)
+Other datasets:
+[`Cards`](https://andrisignorell.github.io/pharos/reference/cards.md),
+[`Roulette`](https://andrisignorell.github.io/pharos/reference/roulette.md),
+[`Tarot`](https://andrisignorell.github.io/pharos/reference/tarot.md),
+[`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md)
 
 ## Examples
 

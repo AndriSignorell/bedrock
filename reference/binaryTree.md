@@ -40,7 +40,9 @@ improvements by the package author.
 
 `pharos::plotBinaryTree`
 
-Other data.order: [`revX()`](revX.md), [`sortX()`](sortX.md)
+Other data.order:
+[`revX()`](https://andrisignorell.github.io/pharos/reference/revX.md),
+[`sortX()`](https://andrisignorell.github.io/pharos/reference/sortX.md)
 
 ## Examples
 

@@ -97,7 +97,9 @@ The result of `FUN` determines the columns:
   its columns
 
 `FUN` must return results of the same length for all groups; anything
-else is an error.
+else is an error. Named results are matched by their names: the same
+names in another order are rearranged to the order of the first group,
+other names are an error. Unnamed results are taken by position.
 
 Observations with a missing value in a grouping variable are left out,
 as in [`tapply()`](https://rdrr.io/r/base/tapply.html). Missing values

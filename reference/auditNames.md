@@ -57,8 +57,9 @@ The rules checked, with the label used in the column `rule`:
   or `dplyr` carries the suffix `X`. A name counts as taken if it exists
   there, or if it differs from one only in the case of the whole word
   (`iqr` against [`IQR()`](https://rdrr.io/r/stats/IQR.html)). An
-  internal capital makes a name of its own: [`combN()`](combN.md) is not
-  [`combn()`](https://rdrr.io/r/utils/combn.html).
+  internal capital makes a name of its own:
+  [`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md)
+  is not [`combn()`](https://rdrr.io/r/utils/combn.html).
 
 - `suffixX`:
 
@@ -106,12 +107,16 @@ found by reading, not by this function.
 
 ## See also
 
-[`funArgs()`](funArgs.md), [`funList()`](funList.md)
+[`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
+[`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md)
 
-Other pkg.funinfo: [`funArgs()`](funArgs.md),
-[`funCalls()`](funCalls.md), [`funKeywords()`](funKeywords.md),
-[`funList()`](funList.md), [`rdLabels()`](rdLabels.md),
-[`rdTitle()`](rdTitle.md)
+Other pkg.funinfo:
+[`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
+[`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
+[`funKeywords()`](https://andrisignorell.github.io/pharos/reference/funKeywords.md),
+[`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md),
+[`rdLabels()`](https://andrisignorell.github.io/pharos/reference/rdLabels.md),
+[`rdTitle()`](https://andrisignorell.github.io/pharos/reference/rdTitle.md)
 
 ## Examples
 

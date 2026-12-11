@@ -38,14 +38,18 @@ missing-value policy.
 
 ## See also
 
-[`callIf()`](callIf.md), which applies the same pattern when calling a
-drawing function.
+[`callIf()`](https://andrisignorell.github.io/pharos/reference/callIf.md),
+which applies the same pattern when calling a drawing function.
 
-Other data.predicate: [`flags()`](flags.md),
-[`isDichotomous()`](isDichotomous.md), [`isEuclid()`](isEuclid.md),
-[`isLowCardinality()`](isLowCardinality.md),
-[`isNumeric()`](isNumeric.md), [`isWholeLike()`](isWholeLike.md),
-[`isZero()`](isZero.md), [`nUnique()`](nunique.md)
+Other data.predicate:
+[`flags()`](https://andrisignorell.github.io/pharos/reference/flags.md),
+[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md),
+[`isEuclid()`](https://andrisignorell.github.io/pharos/reference/isEuclid.md),
+[`isLowCardinality()`](https://andrisignorell.github.io/pharos/reference/isLowCardinality.md),
+[`isNumeric()`](https://andrisignorell.github.io/pharos/reference/isNumeric.md),
+[`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md),
+[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
+[`nUnique()`](https://andrisignorell.github.io/pharos/reference/nunique.md)
 
 ## Examples
 

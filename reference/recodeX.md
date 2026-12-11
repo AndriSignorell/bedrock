@@ -74,10 +74,15 @@ if `x` was a `character` vector, the result will also be `character`.
 [`reorder()`](https://rdrr.io/r/stats/reorder.factor.html)  
 There's another solution for this problem in the package **car**.
 
-Other data.recode: [`asBinary()`](asBinary.md),
-[`caseWhen()`](caseWhen.md), [`combLevels()`](combLevels.md),
-[`dummy()`](dummy.md), [`mReplace()`](mReplace.md), [`nf()`](nf.md),
-[`revCode()`](revCode.md), [`stringsAsFactors()`](stringsAsFactors.md)
+Other data.recode:
+[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
+[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
+[`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
+[`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md),
+[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md),
+[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
+[`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md),
+[`stringsAsFactors()`](https://andrisignorell.github.io/pharos/reference/stringsAsFactors.md)
 
 ## Examples
 

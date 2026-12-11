@@ -17,7 +17,7 @@ grouping variables first, then one column per element of the result.
 This is the task tapply() and aggregate() cover with less handy
 return values: tapply() returns a list matrix as soon as the function
 yields more than one value, aggregate() a data frame with a matrix
-column that looks like separate columns but cannot be addressed as such."><meta property="og:image" content="/logo.png"></head><body>
+column that looks like separate columns but cannot be addressed as such."><meta property="og:image" content="https://andrisignorell.github.io/pharos/logo.png"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
@@ -25,7 +25,7 @@ column that looks like separate columns but cannot be addressed as such."><meta 
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -149,7 +149,9 @@ after the value's name if it has one</p></dd>
 
 
 </dl><p><code>FUN</code> must return results of the same length for all groups; anything
-else is an error.</p>
+else is an error. Named results are matched by their names: the same
+names in another order are rearranged to the order of the first group,
+other names are an error. Unnamed results are taken by position.</p>
 <p>Observations with a missing value in a grouping variable are
 left out, as in <code><a href="https://rdrr.io/r/base/tapply.html" class="external-link">tapply()</a></code>. Missing values in <code>x</code> are passed on to
 <code>FUN</code> unchanged (the formula method uses <code>na.action = na.pass</code>), so

@@ -56,10 +56,15 @@ value is coded as 1. The same `pos` logic applies.
 
 ## See also
 
-Other data.recode: [`caseWhen()`](caseWhen.md),
-[`combLevels()`](combLevels.md), [`dummy()`](dummy.md),
-[`mReplace()`](mReplace.md), [`nf()`](nf.md), [`recodeX()`](recodeX.md),
-[`revCode()`](revCode.md), [`stringsAsFactors()`](stringsAsFactors.md)
+Other data.recode:
+[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
+[`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
+[`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md),
+[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md),
+[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
+[`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
+[`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md),
+[`stringsAsFactors()`](https://andrisignorell.github.io/pharos/reference/stringsAsFactors.md)
 
 ## Examples
 

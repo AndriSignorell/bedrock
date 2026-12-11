@@ -25,18 +25,21 @@ bin(x, ..., warn = FALSE)
 
 - x:
 
-  a vector. For `bin()`, any input [`asBinary()`](asBinary.md) accepts.
+  a vector. For `bin()`, any input
+  [`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md)
+  accepts.
 
 - ...:
 
   further arguments passed to the underlying base function
   (`as.numeric`, `as.integer`, `as.character`, or
-  [`asBinary()`](asBinary.md)).
+  [`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md)).
 
 - warn:
 
-  logical, passed to [`asBinary()`](asBinary.md). `FALSE` (default)
-  suppresses its warning.
+  logical, passed to
+  [`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md).
+  `FALSE` (default) suppresses its warning.
 
 ## Value
 
@@ -81,18 +84,22 @@ on unchanged.
 
   `as.logical(asBinary(x))`: 1 becomes `TRUE`, 0 `FALSE`. Which input is
   accepted and which value is coded as 1 is decided by
-  [`asBinary()`](asBinary.md), see there. To reverse, name the value
-  that becomes `TRUE` with `pos` (passed to
-  [`asBinary()`](asBinary.md)): `bin(x, pos = "no")` turns the values
-  and the `"coding"` attribute together. `!bin(x)` would turn the values
-  only and leave `coding` describing the opposite mapping.
+  [`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
+  see there. To reverse, name the value that becomes `TRUE` with `pos`
+  (passed to
+  [`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md)):
+  `bin(x, pos = "no")` turns the values and the `"coding"` attribute
+  together. `!bin(x)` would turn the values only and leave `coding`
+  describing the opposite mapping.
 
 ## See also
 
-[`nf()`](nf.md), [`asBinary()`](asBinary.md)
+[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
+[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md)
 
-Other data.coerce: [`as.array.xtabs()`](as.array.xtabs.md),
-[`toBaseR()`](toBaseR.md)
+Other data.coerce:
+[`as.array.xtabs()`](https://andrisignorell.github.io/pharos/reference/as.array.xtabs.md),
+[`toBaseR()`](https://andrisignorell.github.io/pharos/reference/toBaseR.md)
 
 ## Examples
 

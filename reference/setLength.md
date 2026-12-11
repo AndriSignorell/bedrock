@@ -31,8 +31,10 @@ setLength(x, n, fill = NA)
 
 ## See also
 
-Other vector.reshape: [`trim()`](trim.md), [`vRot()`](vRot.md),
-[`vShift()`](vShift.md)
+Other vector.reshape:
+[`trim()`](https://andrisignorell.github.io/pharos/reference/trim.md),
+[`vRot()`](https://andrisignorell.github.io/pharos/reference/vRot.md),
+[`vShift()`](https://andrisignorell.github.io/pharos/reference/vShift.md)
 
 ## Examples
 

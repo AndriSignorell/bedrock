@@ -41,8 +41,11 @@ categorical data.
 
 ## See also
 
-Other datasets: [`Pizza`](Pizza.md), [`Roulette`](roulette.md),
-[`Tarot`](tarot.md), [`readCourseData()`](readCourseData.md)
+Other datasets:
+[`Pizza`](https://andrisignorell.github.io/pharos/reference/Pizza.md),
+[`Roulette`](https://andrisignorell.github.io/pharos/reference/roulette.md),
+[`Tarot`](https://andrisignorell.github.io/pharos/reference/tarot.md),
+[`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md)
 
 ## Examples
 

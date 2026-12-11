@@ -37,8 +37,11 @@ in that it:
 
 ## See also
 
-Other vector.na: [`coalesceX()`](coalesceX.md), [`locf()`](locf.md),
-[`naIf()`](naIf.md), [`naReplace()`](naReplace.md)
+Other vector.na:
+[`coalesceX()`](https://andrisignorell.github.io/pharos/reference/coalesceX.md),
+[`locf()`](https://andrisignorell.github.io/pharos/reference/locf.md),
+[`naIf()`](https://andrisignorell.github.io/pharos/reference/naIf.md),
+[`naReplace()`](https://andrisignorell.github.io/pharos/reference/naReplace.md)
 
 ## Examples
 

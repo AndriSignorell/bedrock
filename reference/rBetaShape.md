@@ -72,14 +72,17 @@ The values are drawn with [`rbeta()`](https://rdrr.io/r/stats/Beta.html)
 and therefore depend on the state of R's global random number generator.
 No seed is set internally; call
 [`set.seed()`](https://rdrr.io/r/base/Random.html) beforehand, or wrap
-the call in [`withSeed()`](withSeed.md), for reproducible results.
+the call in
+[`withSeed()`](https://andrisignorell.github.io/pharos/reference/withSeed.md),
+for reproducible results.
 
 ## See also
 
 [`rbeta()`](https://rdrr.io/r/stats/Beta.html),
 [`runif()`](https://rdrr.io/r/stats/Uniform.html)
 
-Other random.numbers: [`rSum21()`](rSum21.md)
+Other random.numbers:
+[`rSum21()`](https://andrisignorell.github.io/pharos/reference/rSum21.md)
 
 ## Examples
 

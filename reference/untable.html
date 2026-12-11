@@ -5,7 +5,7 @@
       fontURL: "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2"
     }
   };
-</script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet"><script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"><script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Recover Original Data From Contingency Table — untable"><meta name="description" content="Recreates the data.frame out of a contingency table x."><meta property="og:description" content="Recreates the data.frame out of a contingency table x."><meta property="og:image" content="/logo.png"></head><body>
+</script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet"><script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"><script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Recover Original Data From Contingency Table — untable"><meta name="description" content="Recreates the data.frame out of a contingency table x."><meta property="og:description" content="Recreates the data.frame out of a contingency table x."><meta property="og:image" content="https://andrisignorell.github.io/pharos/logo.png"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -115,7 +115,13 @@ table).</p>
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
     <p>For x being a vector this reduces to <code>rep(..., n)</code> with n as vector
 (which is not supported by <code><a href="https://rdrr.io/r/base/rep.html" class="external-link">rep()</a></code>). <code>NA</code>s in the table will be
-treated as 0 without raising an error.</p>
+treated as 0, with a warning. All other frequencies must be finite,
+non-negative whole numbers; fractional counts are an error, rather than
+being truncated by <code><a href="https://rdrr.io/r/base/rep.html" class="external-link">rep()</a></code>.</p>
+<p>With <code>type = "as.numeric"</code>, a one-dimensional <code>x</code> without labels is
+expanded to the positions <code>1, 2, ...</code> (a weight vector). Explicit labels,
+and the labels of every dimension of a table with more than one, are
+kept and converted column by column.</p>
     </div>
     <div class="section level2">
     <h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a></h2>
@@ -138,14 +144,6 @@ treated as 0 without raising an error.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  $ Sex     : Factor w/ 2 levels "Male","Female": 1 1 1 1 1 1 1 1 1 1 ...</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  $ Age     : Factor w/ 2 levels "Child","Adult": 1 1 1 1 1 1 1 1 1 1 ...</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  $ Survived: Factor w/ 2 levels "No","Yes": 1 1 1 1 1 1 1 1 1 1 ...</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  - attr(*, "out.attrs")=List of 2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   ..$ dim     : Named int [1:4] 4 2 2 2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   .. ..- attr(*, "names")= chr [1:4] "Class" "Sex" "Age" "Survived"</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   ..$ dimnames:List of 4</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   .. ..$ Class   : chr [1:4] "Class=1st" "Class=2nd" "Class=3rd" "Class=Crew"</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   .. ..$ Sex     : chr [1:2] "Sex=Male" "Sex=Female"</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   .. ..$ Age     : chr [1:2] "Age=Child" "Age=Adult"</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   .. ..$ Survived: chr [1:2] "Survived=No" "Survived=Yes"</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># ... not the same as:</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span><span class="va">Titanic</span><span class="op">)</span></span></span>

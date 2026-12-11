@@ -38,8 +38,9 @@ that needs a non-empty one says so itself.
 
 ## See also
 
-[`checkConfLevel()`](checkConfLevel.md), [`checkFlag()`](checkFlag.md),
-[`checkCount()`](checkCount.md)
+[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
+[`checkFlag()`](https://andrisignorell.github.io/pharos/reference/checkFlag.md),
+[`checkCount()`](https://andrisignorell.github.io/pharos/reference/checkCount.md)
 
 ## Examples
 

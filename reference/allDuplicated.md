@@ -47,8 +47,9 @@ values.
 values.  
 [`table()`](https://rdrr.io/r/base/table.html) for counting frequencies.
 
-Other data.equal: [`allIdentical()`](allIdentical.md),
-[`compareDataFrames()`](compareDataFrames.md)
+Other data.equal:
+[`allIdentical()`](https://andrisignorell.github.io/pharos/reference/allIdentical.md),
+[`compareDataFrames()`](https://andrisignorell.github.io/pharos/reference/compareDataFrames.md)
 
 ## Examples
 

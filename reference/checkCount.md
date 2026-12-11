@@ -42,14 +42,15 @@ arithmetic on integers produces and what a user typing `2` supplies.
 reaches a count argument is a mistake, not a shorthand for one.
 
 The order of the tests is the same as in
-[`checkConfLevel()`](checkConfLevel.md), length first, then type, then
-value, so that the message names the argument rather than the condition
-that failed.
+[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
+length first, then type, then value, so that the message names the
+argument rather than the condition that failed.
 
 ## See also
 
-[`checkConfLevel()`](checkConfLevel.md), [`checkFlag()`](checkFlag.md),
-[`checkString()`](checkString.md)
+[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
+[`checkFlag()`](https://andrisignorell.github.io/pharos/reference/checkFlag.md),
+[`checkString()`](https://andrisignorell.github.io/pharos/reference/checkString.md)
 
 ## Examples
 

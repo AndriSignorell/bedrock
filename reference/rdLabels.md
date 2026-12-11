@@ -48,10 +48,13 @@ installed Rd database rather than from the sources.
 
 [`tools::Rd_db()`](https://rdrr.io/r/tools/Rdutils.html)
 
-Other pkg.funinfo: [`auditNames()`](auditNames.md),
-[`funArgs()`](funArgs.md), [`funCalls()`](funCalls.md),
-[`funKeywords()`](funKeywords.md), [`funList()`](funList.md),
-[`rdTitle()`](rdTitle.md)
+Other pkg.funinfo:
+[`auditNames()`](https://andrisignorell.github.io/pharos/reference/auditNames.md),
+[`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
+[`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
+[`funKeywords()`](https://andrisignorell.github.io/pharos/reference/funKeywords.md),
+[`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md),
+[`rdTitle()`](https://andrisignorell.github.io/pharos/reference/rdTitle.md)
 
 ## Examples
 

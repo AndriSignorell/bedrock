@@ -41,7 +41,8 @@ a `data.frame` containing the imported data. If metadata is available:
 
 - factor levels are labeled using provided codes.
 
-- variable labels are assigned using [`label()`](Label.md).
+- variable labels are assigned using
+  [`label()`](https://andrisignorell.github.io/pharos/reference/Label.md).
 
 ## Details
 
@@ -65,7 +66,8 @@ factors. Data values without a matching entry in the codes column become
 
 ## See also
 
-Other label.import: [`dataDescription()`](dataDescription.md)
+Other label.import:
+[`dataDescription()`](https://andrisignorell.github.io/pharos/reference/dataDescription.md)
 
 ## Examples
 

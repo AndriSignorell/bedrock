@@ -41,10 +41,14 @@ segmented sieve rather than for a larger allocation.
 
 ## See also
 
-Other number.theory: [`GCD-LCM`](GCD-LCM.md),
-[`digitSum()`](digitSum.md), [`divisors()`](divisors.md),
-[`factorize()`](factorize.md), [`fibonacci()`](fibonacci.md),
-[`isOdd()`](isOdd.md), [`isPrime()`](isPrime.md)
+Other number.theory:
+[`GCD-LCM`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md),
+[`digitSum()`](https://andrisignorell.github.io/pharos/reference/digitSum.md),
+[`divisors()`](https://andrisignorell.github.io/pharos/reference/divisors.md),
+[`factorize()`](https://andrisignorell.github.io/pharos/reference/factorize.md),
+[`fibonacci()`](https://andrisignorell.github.io/pharos/reference/fibonacci.md),
+[`isOdd()`](https://andrisignorell.github.io/pharos/reference/isOdd.md),
+[`isPrime()`](https://andrisignorell.github.io/pharos/reference/isPrime.md)
 
 ## Examples
 

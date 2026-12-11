@@ -77,7 +77,9 @@ dropped silently although it was meant to change the result.
 [`sort()`](https://rdrr.io/r/base/sort.html),
 [`seq()`](https://rdrr.io/r/base/seq.html)
 
-Other data.order: [`binaryTree()`](binaryTree.md), [`sortX()`](sortX.md)
+Other data.order:
+[`binaryTree()`](https://andrisignorell.github.io/pharos/reference/binaryTree.md),
+[`sortX()`](https://andrisignorell.github.io/pharos/reference/sortX.md)
 
 ## Examples
 

@@ -37,10 +37,13 @@ by Gregory R. Warnes, with minor adaptations by the package author.
 
 [`help()`](https://rdrr.io/r/utils/help.html)
 
-Other pkg.funinfo: [`auditNames()`](auditNames.md),
-[`funArgs()`](funArgs.md), [`funCalls()`](funCalls.md),
-[`funList()`](funList.md), [`rdLabels()`](rdLabels.md),
-[`rdTitle()`](rdTitle.md)
+Other pkg.funinfo:
+[`auditNames()`](https://andrisignorell.github.io/pharos/reference/auditNames.md),
+[`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
+[`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
+[`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md),
+[`rdLabels()`](https://andrisignorell.github.io/pharos/reference/rdLabels.md),
+[`rdTitle()`](https://andrisignorell.github.io/pharos/reference/rdTitle.md)
 
 ## Examples
 

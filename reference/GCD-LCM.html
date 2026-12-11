@@ -7,7 +7,7 @@
   };
 </script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet"><script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"><script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Greatest Common Divisor and Least Common Multiple — GCD-LCM"><meta name="description" content="Calculates the greatest common divisor (GCD) and least common multiple (LCM)
 of all the values present in its arguments."><meta property="og:description" content="Calculates the greatest common divisor (GCD) and least common multiple (LCM)
-of all the values present in its arguments."><meta property="og:image" content="/logo.png"></head><body>
+of all the values present in its arguments."><meta property="og:image" content="https://andrisignorell.github.io/pharos/logo.png"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
@@ -15,7 +15,7 @@ of all the values present in its arguments."><meta property="og:image" content="
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.28</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.29</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -91,6 +91,17 @@ to integer.</p>
 <p><code>n * m = GCD(n, m) * LCM(n, m)</code></p>
 <p>It also holds when one of the values is zero, and that is the shortest way
 to see why <code>LCM(0, 6)</code> has to be 0 rather than 6.</p>
+    </div>
+    <div class="section level2">
+    <h2 id="range">Range<a class="anchor" aria-label="anchor" href="#range"></a></h2>
+
+
+<p>The arguments must not exceed <code>2^53</code> (<code>9007199254740992</code>) in absolute
+value, the largest integer up to which every integer can be represented
+exactly in a double, as in <code><a href="factorize.html">factorize()</a></code>. The computation runs entirely
+in 64-bit integers; a least common multiple beyond <code>2^53</code> is an error,
+not a rounded value, so the result never depends on the order of the
+arguments.</p>
     </div>
     <div class="section level2">
     <h2 id="zero">Zero<a class="anchor" aria-label="anchor" href="#zero"></a></h2>

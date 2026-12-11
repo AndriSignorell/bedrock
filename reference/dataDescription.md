@@ -49,7 +49,8 @@ function returns `NULL`.
 
 ## See also
 
-Other label.import: [`openDataObject()`](openDataObject.md)
+Other label.import:
+[`openDataObject()`](https://andrisignorell.github.io/pharos/reference/openDataObject.md)
 
 ## Examples
 

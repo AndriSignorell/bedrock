@@ -118,11 +118,12 @@ responsibility of the caller.
 ## See also
 
 [`table()`](https://rdrr.io/r/base/table.html),
-[`resolveGroups()`](resolveGroups.md),
-[`resolveFormula()`](resolveFormula.md)
+[`resolveGroups()`](https://andrisignorell.github.io/pharos/reference/resolveGroups.md),
+[`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md)
 
-Other data.resolve: [`resolveFormula()`](resolveFormula.md),
-[`resolveGroups()`](resolveGroups.md)
+Other data.resolve:
+[`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md),
+[`resolveGroups()`](https://andrisignorell.github.io/pharos/reference/resolveGroups.md)
 
 ## Examples
 

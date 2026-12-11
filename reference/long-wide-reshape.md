@@ -34,7 +34,9 @@ toWide(x, groups, by = NULL, varNames = NULL)
 
   optional vector used to align values row-wise when reshaping to wide
   format. If `NULL`, values are aligned by their order within each
-  group.
+  group; names of `x` are ignored. Otherwise the rows are the sorted
+  unique values of `by`, returned as first column `by`; a value of `by`
+  must not occur twice within the same group.
 
 ## Value
 
@@ -53,9 +55,11 @@ one column per group.
 [`stack()`](https://rdrr.io/r/utils/stack.html),
 [`unstack()`](https://rdrr.io/r/utils/stack.html)
 
-Other data.reshape: [`collapseTable()`](collapseTable.md),
-[`splitAt()`](splitAt.md), [`splitX()`](splitX.md),
-[`untable()`](untable.md)
+Other data.reshape:
+[`collapseTable()`](https://andrisignorell.github.io/pharos/reference/collapseTable.md),
+[`splitAt()`](https://andrisignorell.github.io/pharos/reference/splitAt.md),
+[`splitX()`](https://andrisignorell.github.io/pharos/reference/splitX.md),
+[`untable()`](https://andrisignorell.github.io/pharos/reference/untable.md)
 
 ## Examples
 

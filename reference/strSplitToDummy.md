@@ -67,8 +67,9 @@ and may not be syntactically valid R identifiers. The attribute
 [`na.omit()`](https://rdrr.io/r/stats/na.fail.html)
 
 Other string.transform:
-[`char-ascii-conversion`](char-ascii-conversion.md),
-[`mGsub()`](mGsub.md), [`strSplitToCol()`](strSplitToCol.md)
+[`char-ascii-conversion`](https://andrisignorell.github.io/pharos/reference/char-ascii-conversion.md),
+[`mGsub()`](https://andrisignorell.github.io/pharos/reference/mGsub.md),
+[`strSplitToCol()`](https://andrisignorell.github.io/pharos/reference/strSplitToCol.md)
 
 ## Examples
 

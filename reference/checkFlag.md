@@ -38,8 +38,9 @@ down rather than here.
 
 ## See also
 
-[`checkConfLevel()`](checkConfLevel.md),
-[`checkCount()`](checkCount.md), [`checkString()`](checkString.md)
+[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
+[`checkCount()`](https://andrisignorell.github.io/pharos/reference/checkCount.md),
+[`checkString()`](https://andrisignorell.github.io/pharos/reference/checkString.md)
 
 ## Examples
 

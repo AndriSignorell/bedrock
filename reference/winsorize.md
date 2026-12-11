@@ -61,9 +61,11 @@ winsorization.
 
 `DescToolsX::scaleX()`, `robustHD::winsorize()`
 
-Other math.transform: [`linScale()`](linScale.md),
-[`logit()`](logit.md), [`percentRank()`](percentRank.md),
-[`rankX()`](rankX.md)
+Other math.transform:
+[`linScale()`](https://andrisignorell.github.io/pharos/reference/linScale.md),
+[`logit()`](https://andrisignorell.github.io/pharos/reference/logit.md),
+[`percentRank()`](https://andrisignorell.github.io/pharos/reference/percentRank.md),
+[`rankX()`](https://andrisignorell.github.io/pharos/reference/rankX.md)
 
 ## Examples
 

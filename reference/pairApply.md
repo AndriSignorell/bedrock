@@ -50,10 +50,13 @@ to the row variable and the second to the column variable.
 [`outer()`](https://rdrr.io/r/base/outer.html),
 [`pairwise.table()`](https://rdrr.io/r/stats/pairwise.table.html)
 
-Other combinatorics: [`combN()`](combN.md),
-[`combPairs()`](combPairs.md), [`combSet()`](combSet.md),
-[`permn()`](permn.md), [`randGroupSplit()`](randGroupSplit.md),
-[`sampleX()`](sampleX.md)
+Other combinatorics:
+[`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md),
+[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
+[`combSet()`](https://andrisignorell.github.io/pharos/reference/combSet.md),
+[`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md),
+[`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md),
+[`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md)
 
 ## Examples
 

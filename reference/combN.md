@@ -40,10 +40,13 @@ a numeric value.
 [`factorial()`](https://rdrr.io/r/base/Special.html),
 `vignette("Combinatorics", package = "bedrock")`
 
-Other combinatorics: [`combPairs()`](combPairs.md),
-[`combSet()`](combSet.md), [`pairApply()`](pairApply.md),
-[`permn()`](permn.md), [`randGroupSplit()`](randGroupSplit.md),
-[`sampleX()`](sampleX.md)
+Other combinatorics:
+[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
+[`combSet()`](https://andrisignorell.github.io/pharos/reference/combSet.md),
+[`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md),
+[`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md),
+[`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md),
+[`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md)
 
 ## Examples
 

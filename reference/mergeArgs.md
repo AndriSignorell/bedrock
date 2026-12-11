@@ -44,9 +44,11 @@ on as an argument value instead of silently deleting the entry).
 
 [`modifyList()`](https://rdrr.io/r/utils/modifyList.html)
 
-Other pkg.args: [`callIf()`](callIf.md),
-[`extractArgs()`](extractArgs.md), [`getDotsArg()`](getDotsArg.md),
-[`recycle()`](recycle.md)
+Other pkg.args:
+[`callIf()`](https://andrisignorell.github.io/pharos/reference/callIf.md),
+[`extractArgs()`](https://andrisignorell.github.io/pharos/reference/extractArgs.md),
+[`getDotsArg()`](https://andrisignorell.github.io/pharos/reference/getDotsArg.md),
+[`recycle()`](https://andrisignorell.github.io/pharos/reference/recycle.md)
 
 ## Examples
 

@@ -29,9 +29,12 @@ If the file does not exist, an error is thrown.
 
 ## See also
 
-Other file.path: [`buildPath()`](buildPath.md),
-[`isFilePath()`](isFilePath.md), [`isUrl()`](isURL.md),
-[`splitPath()`](splitPath.md), [`urlExists()`](urlExists.md)
+Other file.path:
+[`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
+[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
+[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md)
 
 ## Examples
 

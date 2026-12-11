@@ -29,10 +29,15 @@ the given data.frame including the converted factors.
 
 ## See also
 
-Other data.recode: [`asBinary()`](asBinary.md),
-[`caseWhen()`](caseWhen.md), [`combLevels()`](combLevels.md),
-[`dummy()`](dummy.md), [`mReplace()`](mReplace.md), [`nf()`](nf.md),
-[`recodeX()`](recodeX.md), [`revCode()`](revCode.md)
+Other data.recode:
+[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
+[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
+[`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
+[`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md),
+[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md),
+[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
+[`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
+[`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md)
 
 ## Examples
 

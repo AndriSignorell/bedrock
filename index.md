@@ -43,158 +43,179 @@ remotes::install_github("AndriSignorell/bedrock")
 Appending, recoding, renaming, sorting, and reshaping of vectors,
 factors, matrices, and data frames.
 
-- [`appendX()`](reference/appendX.md),
-  [`appendRowNames()`](reference/appendRowNames.md),
-  [`appendEnum()`](reference/appendEnum.md)
-- [`recodeX()`](reference/recodeX.md),
-  [`revCode()`](reference/revCode.md),
-  [`combLevels()`](reference/combLevels.md),
-  [`dummy()`](reference/dummy.md)
-- [`sortX()`](reference/sortX.md), [`revX()`](reference/revX.md),
-  [`renameX()`](reference/renameX.md),
-  [`setNamesX()`](reference/setNamesX.md)
-- [`splitX()`](reference/splitX.md),
-  [`splitAt()`](reference/splitAt.md),
-  [`toLong()`](reference/long-wide-reshape.md) /
-  [`toWide()`](reference/long-wide-reshape.md)
-- [`recycle()`](reference/recycle.md),
-  [`columnWrap()`](reference/columnWrap.md),
-  [`compareDataFrames()`](reference/compareDataFrames.md)
-- [`toBaseR()`](reference/toBaseR.md),
-  [`stringsAsFactors()`](reference/stringsAsFactors.md)
-- Type coercion shortcuts: [`num()`](reference/type-aliases.md),
-  [`int()`](reference/type-aliases.md),
-  [`chr()`](reference/type-aliases.md),
-  [`nchr()`](reference/type-aliases.md),
-  [`bin()`](reference/type-aliases.md)
+- [`appendX()`](https://andrisignorell.github.io/pharos/reference/appendX.md),
+  [`appendRowNames()`](https://andrisignorell.github.io/pharos/reference/appendRowNames.md),
+  [`appendEnum()`](https://andrisignorell.github.io/pharos/reference/appendEnum.md)
+- [`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
+  [`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md),
+  [`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
+  [`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md)
+- [`sortX()`](https://andrisignorell.github.io/pharos/reference/sortX.md),
+  [`revX()`](https://andrisignorell.github.io/pharos/reference/revX.md),
+  [`renameX()`](https://andrisignorell.github.io/pharos/reference/renameX.md),
+  [`setNamesX()`](https://andrisignorell.github.io/pharos/reference/setNamesX.md)
+- [`splitX()`](https://andrisignorell.github.io/pharos/reference/splitX.md),
+  [`splitAt()`](https://andrisignorell.github.io/pharos/reference/splitAt.md),
+  [`toLong()`](https://andrisignorell.github.io/pharos/reference/long-wide-reshape.md)
+  /
+  [`toWide()`](https://andrisignorell.github.io/pharos/reference/long-wide-reshape.md)
+- [`recycle()`](https://andrisignorell.github.io/pharos/reference/recycle.md),
+  [`columnWrap()`](https://andrisignorell.github.io/pharos/reference/columnWrap.md),
+  [`compareDataFrames()`](https://andrisignorell.github.io/pharos/reference/compareDataFrames.md)
+- [`toBaseR()`](https://andrisignorell.github.io/pharos/reference/toBaseR.md),
+  [`stringsAsFactors()`](https://andrisignorell.github.io/pharos/reference/stringsAsFactors.md)
+- Type coercion shortcuts:
+  [`num()`](https://andrisignorell.github.io/pharos/reference/type-aliases.md),
+  [`int()`](https://andrisignorell.github.io/pharos/reference/type-aliases.md),
+  [`chr()`](https://andrisignorell.github.io/pharos/reference/type-aliases.md),
+  [`nchr()`](https://andrisignorell.github.io/pharos/reference/type-aliases.md),
+  [`bin()`](https://andrisignorell.github.io/pharos/reference/type-aliases.md)
 
 ### 🔹 Data Inspection & Validation
 
 Predicates and checks for data quality and structure.
 
-- [`isNumeric()`](reference/isNumeric.md),
-  [`isDichotomous()`](reference/isDichotomous.md),
-  [`isLowCardinality()`](reference/isLowCardinality.md),
-  [`isWholeLike()`](reference/isWholeLike.md),
-  [`isZero()`](reference/isZero.md), [`isNA()`](reference/isNA.md)
-- [`allDuplicated()`](reference/allDuplicated.md),
-  [`allIdentical()`](reference/allIdentical.md),
-  [`completeColumns()`](reference/completeColumns.md),
-  [`countCompCases()`](reference/countCompCases.md),
-  [`flags()`](reference/flags.md)
+- [`isNumeric()`](https://andrisignorell.github.io/pharos/reference/isNumeric.md),
+  [`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md),
+  [`isLowCardinality()`](https://andrisignorell.github.io/pharos/reference/isLowCardinality.md),
+  [`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md),
+  [`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
+  [`isNA()`](https://andrisignorell.github.io/pharos/reference/isNA.md)
+- [`allDuplicated()`](https://andrisignorell.github.io/pharos/reference/allDuplicated.md),
+  [`allIdentical()`](https://andrisignorell.github.io/pharos/reference/allIdentical.md),
+  [`completeColumns()`](https://andrisignorell.github.io/pharos/reference/completeColumns.md),
+  [`countCompCases()`](https://andrisignorell.github.io/pharos/reference/countCompCases.md),
+  [`flags()`](https://andrisignorell.github.io/pharos/reference/flags.md)
 - Between operators: `%[]%`, `%()%`, `%[)%`, `%(]%`
-- [`isFilePath()`](reference/isFilePath.md),
-  [`isUrl()`](reference/isURL.md), [`isEuclid()`](reference/isEuclid.md)
+- [`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
+  [`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
+  [`isEuclid()`](https://andrisignorell.github.io/pharos/reference/isEuclid.md)
 
 ### 🔹 Vector Operations
 
-- [`coalesceX()`](reference/coalesceX.md),
-  [`closest()`](reference/closest.md), [`locf()`](reference/locf.md)
-- [`naIf()`](reference/naIf.md),
-  [`naReplace()`](reference/naReplace.md), [`nz()`](reference/nz.md)
-- [`trim()`](reference/trim.md),
-  [`winsorize()`](reference/winsorize.md),
-  [`setLength()`](reference/setLength.md)
-- [`moveAvg()`](reference/moveAvg.md), [`midx()`](reference/midx.md),
-  [`vRot()`](reference/vRot.md), [`vShift()`](reference/vShift.md),
-  [`pairApply()`](reference/pairApply.md)
+- [`coalesceX()`](https://andrisignorell.github.io/pharos/reference/coalesceX.md),
+  [`closest()`](https://andrisignorell.github.io/pharos/reference/closest.md),
+  [`locf()`](https://andrisignorell.github.io/pharos/reference/locf.md)
+- [`naIf()`](https://andrisignorell.github.io/pharos/reference/naIf.md),
+  [`naReplace()`](https://andrisignorell.github.io/pharos/reference/naReplace.md),
+  [`nz()`](https://andrisignorell.github.io/pharos/reference/nz.md)
+- [`trim()`](https://andrisignorell.github.io/pharos/reference/trim.md),
+  [`winsorize()`](https://andrisignorell.github.io/pharos/reference/winsorize.md),
+  [`setLength()`](https://andrisignorell.github.io/pharos/reference/setLength.md)
+- [`moveAvg()`](https://andrisignorell.github.io/pharos/reference/moveAvg.md),
+  [`midx()`](https://andrisignorell.github.io/pharos/reference/midx.md),
+  [`vRot()`](https://andrisignorell.github.io/pharos/reference/vRot.md),
+  [`vShift()`](https://andrisignorell.github.io/pharos/reference/vShift.md),
+  [`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md)
 
 ### 🔹 String Utilities
 
-- [`mGsub()`](reference/mGsub.md), [`mReplace()`](reference/mReplace.md)
-- [`strSplitToCol()`](reference/strSplitToCol.md),
-  [`strSplitToDummy()`](reference/strSplitToDummy.md)
-- [`charToAscii()`](reference/char-ascii-conversion.md) /
-  [`asciiToChar()`](reference/char-ascii-conversion.md),
-  [`asCDateFmt()`](reference/asCDateFmt.md)
+- [`mGsub()`](https://andrisignorell.github.io/pharos/reference/mGsub.md),
+  [`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md)
+- [`strSplitToCol()`](https://andrisignorell.github.io/pharos/reference/strSplitToCol.md),
+  [`strSplitToDummy()`](https://andrisignorell.github.io/pharos/reference/strSplitToDummy.md)
+- [`charToAscii()`](https://andrisignorell.github.io/pharos/reference/char-ascii-conversion.md)
+  /
+  [`asciiToChar()`](https://andrisignorell.github.io/pharos/reference/char-ascii-conversion.md),
+  [`asCDateFmt()`](https://andrisignorell.github.io/pharos/reference/asCDateFmt.md)
 
 ### 🔹 Mathematical Functions
 
-- [`roundTo()`](reference/roundTo.md),
-  [`linScale()`](reference/linScale.md), [`logit()`](reference/logit.md)
-- [`nDec()`](reference/precision.md),
-  [`prec()`](reference/precision.md),
-  [`frac()`](reference/precision.md), `maxDigits()`
-- [`rankX()`](reference/rankX.md),
-  [`percentRank()`](reference/percentRank.md),
-  [`nUnique()`](reference/nunique.md)
-- [`dotProd()`](reference/dotProd.md),
-  [`crossProd()`](reference/crossProd.md),
-  [`crossProdN()`](reference/crossProdN.md)
-- [`unirootAll()`](reference/unirootAll.md),
-  [`untable()`](reference/untable.md)
+- [`roundTo()`](https://andrisignorell.github.io/pharos/reference/roundTo.md),
+  [`linScale()`](https://andrisignorell.github.io/pharos/reference/linScale.md),
+  [`logit()`](https://andrisignorell.github.io/pharos/reference/logit.md)
+- [`nDec()`](https://andrisignorell.github.io/pharos/reference/precision.md),
+  [`prec()`](https://andrisignorell.github.io/pharos/reference/precision.md),
+  [`frac()`](https://andrisignorell.github.io/pharos/reference/precision.md),
+  `maxDigits()`
+- [`rankX()`](https://andrisignorell.github.io/pharos/reference/rankX.md),
+  [`percentRank()`](https://andrisignorell.github.io/pharos/reference/percentRank.md),
+  [`nUnique()`](https://andrisignorell.github.io/pharos/reference/nunique.md)
+- [`dotProd()`](https://andrisignorell.github.io/pharos/reference/dotProd.md),
+  [`crossProd()`](https://andrisignorell.github.io/pharos/reference/crossProd.md),
+  [`crossProdN()`](https://andrisignorell.github.io/pharos/reference/crossProdN.md)
+- [`unirootAll()`](https://andrisignorell.github.io/pharos/reference/unirootAll.md),
+  [`untable()`](https://andrisignorell.github.io/pharos/reference/untable.md)
 
 ### 🔹 Number Theory & Combinatorics
 
-- [`primes()`](reference/primes.md),
-  [`isPrime()`](reference/isPrime.md),
-  [`factorize()`](reference/factorize.md),
-  [`divisors()`](reference/divisors.md)
-- [`GCD()`](reference/GCD-LCM.md) / [`LCM()`](reference/GCD-LCM.md),
-  [`fibonacci()`](reference/fibonacci.md),
-  [`digitSum()`](reference/digitSum.md), [`isOdd()`](reference/isOdd.md)
-- Base conversions: [`decToBin()`](reference/numeric-conversions.md),
-  [`decToHex()`](reference/numeric-conversions.md),
-  [`decToOct()`](reference/numeric-conversions.md),
-  [`baseToBase()`](reference/numeric-conversions.md),
-  [`romanToInt()`](reference/numeric-conversions.md)
-- [`combN()`](reference/combN.md), [`combSet()`](reference/combSet.md),
-  [`combPairs()`](reference/combPairs.md),
-  [`permn()`](reference/permn.md)
-- [`sampleX()`](reference/sampleX.md),
-  [`randGroupSplit()`](reference/randGroupSplit.md),
-  [`unwhich()`](reference/unwhich.md)
+- [`primes()`](https://andrisignorell.github.io/pharos/reference/primes.md),
+  [`isPrime()`](https://andrisignorell.github.io/pharos/reference/isPrime.md),
+  [`factorize()`](https://andrisignorell.github.io/pharos/reference/factorize.md),
+  [`divisors()`](https://andrisignorell.github.io/pharos/reference/divisors.md)
+- [`GCD()`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md)
+  /
+  [`LCM()`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md),
+  [`fibonacci()`](https://andrisignorell.github.io/pharos/reference/fibonacci.md),
+  [`digitSum()`](https://andrisignorell.github.io/pharos/reference/digitSum.md),
+  [`isOdd()`](https://andrisignorell.github.io/pharos/reference/isOdd.md)
+- Base conversions:
+  [`decToBin()`](https://andrisignorell.github.io/pharos/reference/numeric-conversions.md),
+  [`decToHex()`](https://andrisignorell.github.io/pharos/reference/numeric-conversions.md),
+  [`decToOct()`](https://andrisignorell.github.io/pharos/reference/numeric-conversions.md),
+  [`baseToBase()`](https://andrisignorell.github.io/pharos/reference/numeric-conversions.md),
+  [`romanToInt()`](https://andrisignorell.github.io/pharos/reference/numeric-conversions.md)
+- [`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md),
+  [`combSet()`](https://andrisignorell.github.io/pharos/reference/combSet.md),
+  [`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
+  [`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md)
+- [`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md),
+  [`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md),
+  [`unwhich()`](https://andrisignorell.github.io/pharos/reference/unwhich.md)
 
 ### 🔹 Tables & Merging
 
-- [`collapseTable()`](reference/collapseTable.md),
-  [`multMerge()`](reference/multMerge.md),
-  [`printCharMatrix()`](reference/printCharMatrix.md)
+- [`collapseTable()`](https://andrisignorell.github.io/pharos/reference/collapseTable.md),
+  [`multMerge()`](https://andrisignorell.github.io/pharos/reference/multMerge.md),
+  [`printCharMatrix()`](https://andrisignorell.github.io/pharos/reference/printCharMatrix.md)
 
 ### 🔹 Labels & Metadata
 
-- [`label()`](reference/Label.md) — get or set variable labels
-- [`setAttr()`](reference/setAttr-removeAttr-keepAttr.md),
-  [`removeAttr()`](reference/setAttr-removeAttr-keepAttr.md),
-  [`keepAttr()`](reference/setAttr-removeAttr-keepAttr.md)
-- [`openDataObject()`](reference/openDataObject.md),
-  [`dataDescription()`](reference/dataDescription.md) — Excel data with
-  codes and labels
+- [`label()`](https://andrisignorell.github.io/pharos/reference/Label.md)
+  — get or set variable labels
+- [`setAttr()`](https://andrisignorell.github.io/pharos/reference/setAttr-removeAttr-keepAttr.md),
+  [`removeAttr()`](https://andrisignorell.github.io/pharos/reference/setAttr-removeAttr-keepAttr.md),
+  [`keepAttr()`](https://andrisignorell.github.io/pharos/reference/setAttr-removeAttr-keepAttr.md)
+- [`openDataObject()`](https://andrisignorell.github.io/pharos/reference/openDataObject.md),
+  [`dataDescription()`](https://andrisignorell.github.io/pharos/reference/dataDescription.md)
+  — Excel data with codes and labels
 
 ### 🔹 File Utilities
 
-- [`buildPath()`](reference/buildPath.md),
-  [`splitPath()`](reference/splitPath.md)
-- [`findDownload()`](reference/findDownload.md),
-  [`readDownload()`](reference/readDownload.md),
-  [`peekFile()`](reference/peekFile.md)
-- [`urlExists()`](reference/urlExists.md),
-  [`pdfManual()`](reference/pdfManual.md)
-- [`parseSasDatalines()`](reference/parseSASDatalines.md) — parse SAS
-  DATALINES blocks into a data.frame
+- [`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
+  [`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md)
+- [`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
+  [`readDownload()`](https://andrisignorell.github.io/pharos/reference/readDownload.md),
+  [`peekFile()`](https://andrisignorell.github.io/pharos/reference/peekFile.md)
+- [`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md),
+  [`pdfManual()`](https://andrisignorell.github.io/pharos/reference/pdfManual.md)
+- [`parseSasDatalines()`](https://andrisignorell.github.io/pharos/reference/parseSASDatalines.md)
+  — parse SAS DATALINES blocks into a data.frame
 
 ### 🔹 Programming & Introspection
 
-- [`callIf()`](reference/callIf.md),
-  [`mergeArgs()`](reference/mergeArgs.md),
-  [`extractArgs()`](reference/extractArgs.md),
-  [`getDotsArg()`](reference/getDotsArg.md),
-  [`quot()`](reference/quot.md)
-- [`resolveFormula()`](reference/resolveFormula.md),
-  [`resolveGroups()`](reference/resolveGroups.md),
-  [`resolveContingency()`](reference/resolveContingency.md)
-- [`funArgs()`](reference/funArgs.md),
-  [`funCalls()`](reference/funCalls.md),
-  [`funList()`](reference/funList.md),
-  [`funKeywords()`](reference/funKeywords.md)
-- [`rdTitle()`](reference/rdTitle.md),
-  [`rdLabels()`](reference/rdLabels.md), [`strX()`](reference/strX.md)
+- [`callIf()`](https://andrisignorell.github.io/pharos/reference/callIf.md),
+  [`mergeArgs()`](https://andrisignorell.github.io/pharos/reference/mergeArgs.md),
+  [`extractArgs()`](https://andrisignorell.github.io/pharos/reference/extractArgs.md),
+  [`getDotsArg()`](https://andrisignorell.github.io/pharos/reference/getDotsArg.md),
+  [`quot()`](https://andrisignorell.github.io/pharos/reference/quot.md)
+- [`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md),
+  [`resolveGroups()`](https://andrisignorell.github.io/pharos/reference/resolveGroups.md),
+  [`resolveContingency()`](https://andrisignorell.github.io/pharos/reference/resolveContingency.md)
+- [`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
+  [`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
+  [`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md),
+  [`funKeywords()`](https://andrisignorell.github.io/pharos/reference/funKeywords.md)
+- [`rdTitle()`](https://andrisignorell.github.io/pharos/reference/rdTitle.md),
+  [`rdLabels()`](https://andrisignorell.github.io/pharos/reference/rdLabels.md),
+  [`strX()`](https://andrisignorell.github.io/pharos/reference/strX.md)
 
 ### 🔹 Datasets
 
 Teaching and example datasets: `Cards`, `Pizza`, `Roulette`, `Tarot`,
-plus [`readCourseData()`](reference/readCourseData.md) for loading
-course material.
+plus
+[`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md)
+for loading course material.
 
 ## 🚀 Design Principles
 

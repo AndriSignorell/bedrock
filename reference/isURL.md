@@ -23,11 +23,14 @@ isUrl(x)
 ## See also
 
 For the complementary check on an existing path, see
-[`isFilePath()`](isFilePath.md).
+[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md).
 
-Other file.path: [`buildPath()`](buildPath.md),
-[`findDownload()`](findDownload.md), [`isFilePath()`](isFilePath.md),
-[`splitPath()`](splitPath.md), [`urlExists()`](urlExists.md)
+Other file.path:
+[`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
+[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md)
 
 ## Examples
 

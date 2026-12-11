@@ -62,8 +62,11 @@ applications.
 
 ## See also
 
-Other datasets: [`Cards`](cards.md), [`Pizza`](Pizza.md),
-[`Roulette`](roulette.md), [`readCourseData()`](readCourseData.md)
+Other datasets:
+[`Cards`](https://andrisignorell.github.io/pharos/reference/cards.md),
+[`Pizza`](https://andrisignorell.github.io/pharos/reference/Pizza.md),
+[`Roulette`](https://andrisignorell.github.io/pharos/reference/roulette.md),
+[`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md)
 
 ## Examples
 

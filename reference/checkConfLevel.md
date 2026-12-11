@@ -43,8 +43,9 @@ test a `NaN` would be silently accepted as "no interval wanted".
 
 ## See also
 
-[`checkFlag()`](checkFlag.md), [`checkCount()`](checkCount.md),
-[`checkString()`](checkString.md)
+[`checkFlag()`](https://andrisignorell.github.io/pharos/reference/checkFlag.md),
+[`checkCount()`](https://andrisignorell.github.io/pharos/reference/checkCount.md),
+[`checkString()`](https://andrisignorell.github.io/pharos/reference/checkString.md)
 
 ## Examples
 

@@ -22,11 +22,15 @@ isFilePath(x)
 
 ## See also
 
-[`isUrl()`](isURL.md) for the complementary URL check.
+[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md)
+for the complementary URL check.
 
-Other file.path: [`buildPath()`](buildPath.md),
-[`findDownload()`](findDownload.md), [`isUrl()`](isURL.md),
-[`splitPath()`](splitPath.md), [`urlExists()`](urlExists.md)
+Other file.path:
+[`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
+[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
+[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md)
 
 ## Examples
 

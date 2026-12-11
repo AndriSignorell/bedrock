@@ -64,10 +64,13 @@ independently for each value of `m`.
 [`factorial()`](https://rdrr.io/r/base/Special.html),
 `vignette("Combinatorics")`
 
-Other combinatorics: [`combN()`](combN.md),
-[`combPairs()`](combPairs.md), [`pairApply()`](pairApply.md),
-[`permn()`](permn.md), [`randGroupSplit()`](randGroupSplit.md),
-[`sampleX()`](sampleX.md)
+Other combinatorics:
+[`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md),
+[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
+[`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md),
+[`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md),
+[`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md),
+[`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md)
 
 ## Examples
 

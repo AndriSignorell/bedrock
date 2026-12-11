@@ -67,7 +67,8 @@ interval can never claim a value the statistic cannot take.
 
 ## See also
 
-[`checkConfLevel()`](checkConfLevel.md), [`checkFlag()`](checkFlag.md)
+[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
+[`checkFlag()`](https://andrisignorell.github.io/pharos/reference/checkFlag.md)
 
 ## Examples
 
