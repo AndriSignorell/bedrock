@@ -53,13 +53,13 @@ writeLines(c("\\\\name{foo}", "\\\\alias{foo}", "\\\\alias{bar}",
            file.path(man, "foo.Rd"))
 
 rdTitle("foo", man = man)
-#> Warning: /tmp/RtmpQVPOWk/man/foo.Rd:1: unexpected '{'
+#> Warning: /tmp/RtmpeKSw9j/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 rdTitle("bar", man = man)          # aliases are matched as well
-#> Warning: /tmp/RtmpQVPOWk/man/foo.Rd:1: unexpected '{'
+#> Warning: /tmp/RtmpeKSw9j/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 rdTitle("nothing", man = man)      # NA
-#> Warning: /tmp/RtmpQVPOWk/man/foo.Rd:1: unexpected '{'
+#> Warning: /tmp/RtmpeKSw9j/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 
 unlink(man, recursive = TRUE)

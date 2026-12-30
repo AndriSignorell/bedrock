@@ -29,5 +29,5 @@ if (requireNamespace("openssl", quietly = TRUE)) {
   generatePassword()
   generatePassword(24)
 }
-#> [1] "1uVO9hlOCvJsaPF8hYf0xCiN"
+#> [1] "BoEwU6SZ6Y2oNpGA8H8iXWI6"
 ```

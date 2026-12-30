@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.31</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.32</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -40,6 +40,31 @@
       <small>Source: <a href="https://github.com/AndriSignorell/bedrock/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.1.32" id="bedrock-0132">bedrock 0.1.32<a class="anchor" aria-label="anchor" href="#bedrock-0132"></a></h2>
+<p><strong>New</strong></p>
+<ul><li>
+<code><a href="../reference/generatePassword.html">generatePassword()</a></code> creates a cryptographically secure alphanumeric password (since 0.1.31, needs ‘openssl’).</li>
+</ul><p><strong>Bug fixes</strong></p>
+<ul><li>
+<code><a href="../reference/locf.html">locf()</a></code> keeps the class of dates and date-times, also in the columns of a data frame; they were returned as numbers.</li>
+<li>
+<code><a href="../reference/mGsub.html">mGsub()</a></code> returned garbled text when a pattern contained a digit that also occurs in the internal tokens.</li>
+<li>
+<code><a href="../reference/ptInPoly.html">ptInPoly()</a></code> returns <code>NA</code> for points with a missing coordinate instead of reporting them as inside. Non-finite polygon vertices are an error.</li>
+<li>
+<code><a href="../reference/flags.html">flags()</a></code> and <code><a href="../reference/sortX.html">sortX()</a></code> work on tibbles; <code><a href="../reference/flags.html">flags()</a></code> returned every column.</li>
+<li>
+<code>sortX(method = "mixed")</code> compares numbers numerically when other elements have text in the same position (“9” &lt; “10” &lt; “a”).</li>
+<li>
+<code><a href="../reference/combSet.html">combSet()</a></code> treats a single number as one element, not as <code>1:x</code>, and returns the right shape for a single element with <code>replace = TRUE</code>.</li>
+<li>
+<code><a href="../reference/setLength.html">setLength()</a></code> keeps the class of factors when extending them.</li>
+<li>
+<code><a href="../reference/appendX.html">appendX()</a></code> and <code><a href="../reference/multMerge.html">multMerge()</a></code> keep non-syntactic column names; appending a row to a data frame with such names failed.</li>
+<li>
+<code><a href="../reference/quot.html">quot()</a></code> returns a valid series for <code>ts</code> input.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.29" id="bedrock-0129">bedrock 0.1.29<a class="anchor" aria-label="anchor" href="#bedrock-0129"></a></h2>
 <p><strong>Bug fixes</strong> (from an external review of 0.1.28)</p>

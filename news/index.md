@@ -1,5 +1,45 @@
 # Changelog
 
+## bedrock 0.1.32
+
+**New**
+
+- [`generatePassword()`](https://andrisignorell.github.io/bedrock/reference/generatePassword.md)
+  creates a cryptographically secure alphanumeric password (since
+  0.1.31, needs ‘openssl’).
+
+**Bug fixes**
+
+- [`locf()`](https://andrisignorell.github.io/bedrock/reference/locf.md)
+  keeps the class of dates and date-times, also in the columns of a data
+  frame; they were returned as numbers.
+- [`mGsub()`](https://andrisignorell.github.io/bedrock/reference/mGsub.md)
+  returned garbled text when a pattern contained a digit that also
+  occurs in the internal tokens.
+- [`ptInPoly()`](https://andrisignorell.github.io/bedrock/reference/ptInPoly.md)
+  returns `NA` for points with a missing coordinate instead of reporting
+  them as inside. Non-finite polygon vertices are an error.
+- [`flags()`](https://andrisignorell.github.io/bedrock/reference/flags.md)
+  and
+  [`sortX()`](https://andrisignorell.github.io/bedrock/reference/sortX.md)
+  work on tibbles;
+  [`flags()`](https://andrisignorell.github.io/bedrock/reference/flags.md)
+  returned every column.
+- `sortX(method = "mixed")` compares numbers numerically when other
+  elements have text in the same position (“9” \< “10” \< “a”).
+- [`combSet()`](https://andrisignorell.github.io/bedrock/reference/combSet.md)
+  treats a single number as one element, not as `1:x`, and returns the
+  right shape for a single element with `replace = TRUE`.
+- [`setLength()`](https://andrisignorell.github.io/bedrock/reference/setLength.md)
+  keeps the class of factors when extending them.
+- [`appendX()`](https://andrisignorell.github.io/bedrock/reference/appendX.md)
+  and
+  [`multMerge()`](https://andrisignorell.github.io/bedrock/reference/multMerge.md)
+  keep non-syntactic column names; appending a row to a data frame with
+  such names failed.
+- [`quot()`](https://andrisignorell.github.io/bedrock/reference/quot.md)
+  returns a valid series for `ts` input.
+
 ## bedrock 0.1.29
 
 **Bug fixes** (from an external review of 0.1.28)
