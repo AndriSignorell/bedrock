@@ -39,6 +39,8 @@ an integer vector of length `length(x)`:
 
   point is inside the polygon or on its boundary.
 
+Points with a missing coordinate yield `NA`.
+
 ## Details
 
 The function uses a numerically stable angle summation algorithm

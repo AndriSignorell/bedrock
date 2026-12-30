@@ -40,22 +40,19 @@ permn <- function(x, sorted = FALSE) {
   if (anyNA(x))
     stop("missing values are not supported")
   
-  tbl  <- table(x)
-  cnts <- as.integer(tbl)
-  n    <- sum(cnts)
+  # permute integer codes: going through as.character() would merge doubles
+  # that differ beyond the 15th digit
+  vals <- sort(unique(x))
+  cnts <- tabulate(match(x, vals), nbins = length(vals))
+  n    <- length(x)
   
   log_nperm <- lfactorial(n) - sum(lfactorial(cnts))
   if (log_nperm > log(.Machine$integer.max))
     stop(sprintf("too many permutations (%s); reduce input size",
                  format(round(exp(log_nperm)), big.mark = "'")))
   
-  vals <- names(tbl)
-
-  res <- .permnInner(vals, cnts)
-  
-  # map character keys back to original type via first occurrence in x
-  lookup <- x[match(vals, as.character(x))]
-  res    <- matrix(lookup[match(res, vals)], nrow = nrow(res))
+  res <- .permnInner(as.character(seq_along(vals)), cnts)
+  res <- matrix(vals[as.integer(res)], nrow = nrow(res))
 
   if (sorted) res <- sortX(res)
   

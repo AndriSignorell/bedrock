@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.31</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.34</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -41,38 +41,86 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.1.29" id="bedrock-0129">bedrock 0.1.29<a class="anchor" aria-label="anchor" href="#bedrock-0129"></a></h2>
-<p><strong>Bug fixes</strong> (from an external review of 0.1.28)</p>
+<h2 class="pkg-version" data-toc-text="0.1.34" id="bedrock-0134">bedrock 0.1.34<a class="anchor" aria-label="anchor" href="#bedrock-0134"></a></h2>
+<div class="section level3">
+<h3 id="new-functions-0-1-34">New functions<a class="anchor" aria-label="anchor" href="#new-functions-0-1-34"></a></h3>
 <ul><li>
-<code><a href="../reference/groupApply.html">groupApply()</a></code> and <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> form the cells of several grouping variables from the level codes instead of the labels, via a common internal helper. Combinations whose labels concatenate to the same text, such as (<code>"a.b"</code>, <code>"c"</code>) and (<code>"a"</code>, <code>"b.c"</code>), were merged into one cell: <code><a href="../reference/groupApply.html">groupApply()</a></code> then returned wrong sums through recycling, and <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> could pick the wrong design. With <code>drop = TRUE</code> only the observed combinations are coded, so the cost no longer grows with the product of the numbers of levels. Colliding cell labels in <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> are made unique.</li>
+<code><a href="../reference/generatePassword.html">generatePassword()</a></code> creates a cryptographically secure alphanumeric password (needs the package ‘openssl’).</li>
+</ul></div>
+<div class="section level3">
+<h3 id="changes-in-behaviour-0-1-34">Changes in behaviour<a class="anchor" aria-label="anchor" href="#changes-in-behaviour-0-1-34"></a></h3>
+<ul><li>
+<code><a href="../reference/combSet.html">combSet()</a></code> treats a single number as one element, not as <code>1:x</code>, so that <code>combSet(5, 2)</code> is now an error.</li>
+<li>
+<code><a href="../reference/GCD-LCM.html">GCD()</a></code> and <code><a href="../reference/GCD-LCM.html">LCM()</a></code> reduce the whole vector in 64-bit integers. Arguments and least common multiples beyond <code>2^53</code> are an error; before, intermediates were rounded and the result depended on the order of the arguments.</li>
 <li>
 <code><a href="../reference/groupApply.html">groupApply()</a></code> matches named results by name: the same names in another order are rearranged, other names are an error.</li>
 <li>
-<code><a href="../reference/long-wide-reshape.html">toWide()</a></code> is rebuilt without <code><a href="https://rdrr.io/r/base/merge.html" class="external-link">merge()</a></code>. With a single group it returned key and values swapped (with <code>by</code>) or failed (without). Names of <code>x</code> no longer act as keys. Duplicate values of <code>by</code> within a group are an error.</li>
+<code><a href="../reference/ptInPoly.html">ptInPoly()</a></code> returns <code>NA</code> for points with a missing coordinate, which were reported as inside. Non-finite polygon vertices are an error.</li>
 <li>
-<code><a href="../reference/recodeX.html">recodeX()</a></code> assigns an explicit NA rule only to the originally missing values, not to those set to <code>NA</code> by <code>elseLevel = NA</code>, and keeps a level that receives the NAs alone.</li>
+<code><a href="../reference/long-wide-reshape.html">toWide()</a></code>: names of <code>x</code> no longer act as keys, and duplicate values of <code>by</code> within a group are an error.</li>
+<li>
+<code><a href="../reference/untable.html">untable()</a></code> rejects fractional, negative or infinite frequencies instead of truncating them.</li>
+</ul></div>
+<div class="section level3">
+<h3 id="bug-fixes-0-1-34">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-0-1-34"></a></h3>
+<ul><li>
+<code><a href="../reference/appendX.html">appendX()</a></code> and <code><a href="../reference/multMerge.html">multMerge()</a></code> keep non-syntactic column names. Appending a row to a data frame with such names failed.</li>
 <li>
 <code><a href="../reference/collapseTable.html">collapseTable()</a></code> aggregates on integer dimension codes and no longer loses cells whose label is <code>NA</code> (<code>useNA = "ifany"</code>), also in untouched dimensions. Totals and the margins of untouched dimensions are kept.</li>
 <li>
-<code><a href="../reference/moveAvg.html">moveAvg()</a></code> recovers after a missing value: only windows containing it are <code>NA</code>. <code>Inf</code>/<code>-Inf</code> follow <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean()</a></code>. Integer input no longer overflows.</li>
-<li>
 <code>combN(ordered = TRUE)</code> computes the falling factorial directly and is exact up to <code>2^53</code> (<code>combN(1e9, 1, ordered = TRUE)</code> gave 1000000765).</li>
 <li>
-<code><a href="../reference/GCD-LCM.html">GCD()</a></code> and <code><a href="../reference/GCD-LCM.html">LCM()</a></code> reduce the whole vector in 64-bit integers. Arguments beyond <code>2^53</code> and least common multiples beyond <code>2^53</code> are an error; before, intermediates were rounded in R and the result depended on the order of the arguments.</li>
+<code>combSet(replace = TRUE)</code> handles missing values in <code>x</code> and returns the right shape for a single element.</li>
 <li>
-<code><a href="../reference/untable.html">untable()</a></code> keeps the labels of every dimension with <code>type = "as.numeric"</code> (a 2x2 table failed) and rejects fractional, negative or infinite frequencies instead of truncating them.</li>
+<code><a href="../reference/flags.html">flags()</a></code> and <code><a href="../reference/sortX.html">sortX()</a></code> work on tibbles: <code><a href="../reference/flags.html">flags()</a></code> returned every column, <code><a href="../reference/sortX.html">sortX()</a></code> failed.</li>
+<li>
+<code><a href="../reference/groupApply.html">groupApply()</a></code> and <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> form the cells of several grouping variables from the level codes instead of the labels. Combinations whose labels concatenate to the same text, such as (<code>"a.b"</code>, <code>"c"</code>) and (<code>"a"</code>, <code>"b.c"</code>), were merged into one cell: <code><a href="../reference/groupApply.html">groupApply()</a></code> then returned wrong sums through recycling, and <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> could pick the wrong design. Colliding cell labels in <code><a href="../reference/resolveFormula.html">resolveFormula()</a></code> are made unique. With <code>drop = TRUE</code> the cost no longer grows with the product of the numbers of levels.</li>
+<li>
+<code><a href="../reference/groupApply.html">groupApply()</a></code> keeps the class of the results (factors, dates, date-times); factors were reduced to their codes. <code>POSIXlt</code> results become <code>POSIXct</code>.</li>
+<li>
+<code><a href="../reference/locf.html">locf()</a></code> keeps the class of dates and date-times, also in the columns of a data frame; they were returned as numbers.</li>
+<li>
+<code><a href="../reference/mGsub.html">mGsub()</a></code> no longer returns garbled text if a pattern contains digits.</li>
+<li>
+<code><a href="../reference/moveAvg.html">moveAvg()</a></code> recovers after a missing value: only windows containing it are <code>NA</code>. <code>Inf</code> and <code>-Inf</code> follow <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean()</a></code>, integer input no longer overflows, and small values next to very large ones keep their precision.</li>
+<li>
+<code><a href="../reference/permn.html">permn()</a></code> distinguishes numbers that differ beyond the 15th digit and returns them unchanged.</li>
+<li>
+<code><a href="../reference/ptInPoly.html">ptInPoly()</a></code> accepts explicitly closed polygons and repeated vertices, with which every point was reported as inside. The boundary tolerance is relative to the length of the edge, so that very small polygons are classified correctly.</li>
+<li>
+<code><a href="../reference/quot.html">quot()</a></code> returns a valid series for <code>ts</code> input.</li>
+<li>
+<code><a href="../reference/recodeX.html">recodeX()</a></code> assigns an explicit NA rule only to the originally missing values, not to those set to <code>NA</code> by <code>elseLevel = NA</code>, and keeps a level that receives the NAs alone.</li>
+<li>
+<code><a href="../reference/setLength.html">setLength()</a></code> keeps the class of factors when extending them.</li>
+<li>
+<code>sortX(method = "mixed")</code> compares numbers numerically even if other elements have text in the same position (<code>"9"</code>, <code>"10"</code>, <code>"a"</code>), no longer drops all rows if the key consists of empty strings only, and removes a single <code>NA</code> with <code>na.last = NA</code>.</li>
+<li>
+<code><a href="../reference/long-wide-reshape.html">toLong()</a></code> no longer fails if composed row names coincide.</li>
+<li>
+<code><a href="../reference/long-wide-reshape.html">toWide()</a></code> is rebuilt without <code><a href="https://rdrr.io/r/base/merge.html" class="external-link">merge()</a></code>. With a single group it returned key and values swapped (with <code>by</code>) or failed (without).</li>
+<li>
+<code><a href="../reference/untable.html">untable()</a></code> keeps the labels of every dimension with <code>type = "as.numeric"</code>; a 2x2 table failed.</li>
 </ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.24" id="bedrock-0124">bedrock 0.1.24<a class="anchor" aria-label="anchor" href="#bedrock-0124"></a></h2><p class="text-muted">CRAN release: 2026-11-25</p>
-<p><strong>New functions</strong></p>
-<ul><li>New <code><a href="../reference/caseWhen.html">caseWhen()</a></code> recodes vectors using ordered <code>condition ~ value</code> rules. The first match wins. A missing condition yields <code>NA</code> for elements still awaiting a match. Use <code>na = "skip"</code> to continue to the next rule.</li>
+<div class="section level3">
+<h3 id="new-functions-0-1-24">New functions<a class="anchor" aria-label="anchor" href="#new-functions-0-1-24"></a></h3>
+<ul><li>
+<code><a href="../reference/caseWhen.html">caseWhen()</a></code> recodes vectors using ordered <code>condition ~ value</code> rules. The first match wins. A missing condition yields <code>NA</code> for elements still awaiting a match. Use <code>na = "skip"</code> to continue to the next rule.</li>
 <li>
 <code><a href="../reference/groupApply.html">groupApply()</a></code> applies a function to a vector by groups and returns a plain data frame with one row per group: the grouping variables first, then one column per element of the result. A single value gives one column, a named vector one column per element (e.g. <code>est</code>, <code>lci</code>, <code>uci</code>), a one-row data frame its columns. Unlike <code><a href="https://rdrr.io/r/base/tapply.html" class="external-link">tapply()</a></code> there is no list matrix, and unlike <code><a href="https://rdrr.io/r/stats/aggregate.html" class="external-link">aggregate()</a></code> no matrix column. Methods for vectors (<code>by =</code>) and for formulas (<code>y ~ g1 + g2</code>).</li>
-<li>New function <code><a href="../reference/parseTable.html">parseTable()</a></code> converts a whitespace-separated text table into a <code>table</code> object, detecting row and column names automatically.</li>
-</ul><p><strong>Updates</strong></p>
+<li>
+<code><a href="../reference/parseTable.html">parseTable()</a></code> converts a whitespace-separated text table into a <code>table</code> object, detecting row and column names automatically.</li>
+</ul></div>
+<div class="section level3">
+<h3 id="updates-0-1-24">Updates<a class="anchor" aria-label="anchor" href="#updates-0-1-24"></a></h3>
 <ul><li>
 <code><a href="../reference/resolveContingency.html">resolveContingency()</a></code> with <code>square = TRUE</code> now accepts paired ratings when at least two categories occur across the two raters, even if one rater always assigns the same category.</li>
 </ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.20" id="bedrock-0120">bedrock 0.1.20<a class="anchor" aria-label="anchor" href="#bedrock-0120"></a></h2><p class="text-muted">CRAN release: 2026-10-16</p>
 <ul><li>

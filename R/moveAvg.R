@@ -5,7 +5,9 @@
 #' or time series.
 #'
 #' @details
-#' The core computation uses cumulative sums for O(n) efficiency:
+#' The core computation uses block-wise partial sums for O(n) efficiency.
+#' No differences are taken, so that small values next to very large ones keep
+#' their precision:
 #' \deqn{
 #'   \bar x_i = \frac{1}{k}\sum_{j} x_{i+j}
 #' }
@@ -182,21 +184,29 @@ moveAvg <- function(x,
 # Right-aligned means of all complete windows of width `order`, i.e. for
 # the positions order..n, in O(n).
 #
-# The cumulative sums run over the finite values only, with every
-# non-finite value replaced by 0, and the missing and infinite values are
-# counted separately. A plain cumsum(x) would carry a single NA, or an Inf
-# (Inf - Inf = NaN), to the end of the series, and an integer cumsum
-# overflows past .Machine$integer.max. A window is then masked by the
-# number of special values it contains, which is the difference of the
-# counters at its ends.
+# The window sums are built without any subtraction: the series is cut into
+# blocks of length 'order', and a window is the tail of one block plus the
+# head of the next. The difference of two cumulative sums would also be O(n),
+# but loses small values next to large ones (1e18, 1, 1). Non-finite values
+# are replaced by 0 and counted separately; a window is then masked by the
+# number of special values it contains.
 #' @noRd
 .winMean <- function(x, order) {
 
   x   <- as.double(x)
   n   <- length(x)
   lo  <- 1L:(n - order + 1L)
-  hi  <- (order + 1L):(n + 1L)
-  win <- function(v) { cs <- c(0, cumsum(v)); cs[hi] - cs[lo] }
+  hi  <- order:n
+  mid <- (lo - 1L) %% order != 0L    # window spans two blocks
+  win <- function(v) {
+    m    <- matrix(c(v, numeric(-n %% order)), nrow = order)
+    head <- tail <- m
+    for (i in seq_len(order)[-1L])
+      head[i, ] <- head[i - 1L, ] + m[i, ]
+    for (i in rev(seq_len(order - 1L)))
+      tail[i, ] <- tail[i + 1L, ] + m[i, ]
+    tail[lo] + ifelse(mid, head[hi], 0)
+  }
 
   fin <- is.finite(x)
   ma  <- win(ifelse(fin, x, 0)) / order

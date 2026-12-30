@@ -43,7 +43,7 @@
 #' @concept type-test
 #' @concept geometry
 #' @export
-isEuclid <- function(x, tol = 1e-07) {
+isEuclid <- function(x, tol = 10^-7) {
   if (!inherits(x, "dist"))
     stop("Object of class 'dist' expected")
 

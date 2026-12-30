@@ -218,7 +218,7 @@ sortX.data.frame <- function(x,
                         na.last    = TRUE) {
 
   n <- length(x)
-  if (n <= 1L) return(seq_len(n))
+  if (n == 0L) return(integer())   # n = 1 may still be an NA to remove
 
   # Non-character: delegate to base order()
   if (!is.character(x)) {
@@ -246,7 +246,7 @@ sortX.data.frame <- function(x,
     }
 
     parsed  <- lapply(xs, split_fun)
-    max_len <- max(lengths(parsed))
+    max_len <- max(1L, lengths(parsed))   # "" has no token at all
 
     # Pad all token lists to the same length (missing slots become NULL)
     parsed <- lapply(parsed, function(p) {

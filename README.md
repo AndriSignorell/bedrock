@@ -8,8 +8,7 @@
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 <!-- badges: end -->
 
-**Title:** Base Functions for the DescToolsX Ecosystem\
-**License:** GPL (≥ 2)
+**Base Functions for the DescToolsX Ecosystem**
 
 ## 🧩 Overview
 
@@ -19,8 +18,8 @@ manipulation, inspection, vector operations, string handling, math and
 combinatorics — that serve as building blocks for the higher-level
 statistical, graphics, and modelling packages of the suite.
 
-The package is self-contained. It has no dependency on any other package
-of the suite and is equally useful on its own.
+It does not depend on any other package of the suite and is equally
+useful on its own.
 
 It follows the DescToolsX design rules: a consistent lowerCamelCase API,
 generic functions with S3 methods, predictable argument names and
@@ -44,16 +43,21 @@ remotes::install_github("AndriSignorell/bedrock")
 
 ## 📚 Core Features
 
+A selection; the [reference](https://andrisignorell.github.io/bedrock/reference/)
+lists all functions.
+
 ### 🔹 Data Manipulation
 
 Appending, recoding, renaming, sorting, and reshaping of vectors,
 factors, matrices, and data frames.
 
 -   `appendX()`, `appendRowNames()`, `appendEnum()`
--   `recodeX()`, `revCode()`, `combLevels()`, `dummy()`
+-   `caseWhen()`, `recodeX()`, `revCode()`, `combLevels()`, `dummy()`
 -   `sortX()`, `revX()`, `renameX()`, `setNamesX()`
 -   `splitX()`, `splitAt()`, `toLong()` / `toWide()`
--   `recycle()`, `columnWrap()`, `compareDataFrames()`
+-   `groupApply()` — apply a function by groups, returning a plain data
+    frame
+-   `multMerge()`, `compareDataFrames()`
 -   `toBaseR()`, `stringsAsFactors()`
 -   Type coercion shortcuts: `num()`, `int()`, `chr()`, `nchr()`, `bin()`
 
@@ -63,31 +67,40 @@ Predicates and checks for data quality and structure.
 
 -   `isNumeric()`, `isDichotomous()`, `isLowCardinality()`,
     `isWholeLike()`, `isZero()`, `isNA()`
--   `allDuplicated()`, `allIdentical()`, `completeColumns()`,
-    `countCompCases()`, `flags()`
--   Between operators: `%[]%`, `%()%`, `%[)%`, `%(]%`
+-   `allDuplicated()`, `allIdentical()`, `nUnique()`, `flags()`
+-   `completeColumns()`, `countCompCases()`
 -   `isFilePath()`, `isUrl()`, `isEuclid()`
+-   Argument checks: `checkFlag()`, `checkCount()`, `checkString()`,
+    `checkConfLevel()`
+
+### 🔹 Ranges & Intervals
+
+-   Between operators: `%[]%`, `%()%`, `%[)%`, `%(]%`
+-   Outside operators: `%][%`, `%)(%`, `%](%`, `%)[%`
+-   `overlaps()`, `overlapSize()`, `distance()`
 
 ### 🔹 Vector Operations
 
 -   `coalesceX()`, `closest()`, `locf()`
 -   `naIf()`, `naReplace()`, `nz()`
--   `trim()`, `winsorize()`, `setLength()`
--   `moveAvg()`, `midx()`, `vRot()`, `vShift()`, `pairApply()`
+-   `trim()`, `winsorize()`, `setLength()`, `recycle()`
+-   `moveAvg()`, `quot()`, `midx()`, `vRot()`, `vShift()`
+-   `pairApply()`, `unwhich()`
 
 ### 🔹 String Utilities
 
 -   `mGsub()`, `mReplace()`
 -   `strSplitToCol()`, `strSplitToDummy()`
 -   `charToAscii()` / `asciiToChar()`, `asCDateFmt()`
+-   `columnWrap()`, `generatePassword()`
 
 ### 🔹 Mathematical Functions
 
--   `roundTo()`, `linScale()`, `logit()`
--   `nDec()`, `prec()`, `frac()`, `maxDigits()`
--   `rankX()`, `percentRank()`, `nUnique()`
+-   `roundTo()`, `linScale()`, `logit()` / `logitInv()`
+-   `nDec()`, `maxDec()`, `prec()`, `frac()`
+-   `rankX()`, `percentRank()`
 -   `dotProd()`, `crossProd()`, `crossProdN()`
--   `unirootAll()`, `untable()`
+-   `unirootAll()`, `ptInPoly()`
 
 ### 🔹 Number Theory & Combinatorics
 
@@ -96,11 +109,11 @@ Predicates and checks for data quality and structure.
 -   Base conversions: `decToBin()`, `decToHex()`, `decToOct()`,
     `baseToBase()`, `romanToInt()`
 -   `combN()`, `combSet()`, `combPairs()`, `permn()`
--   `sampleX()`, `randGroupSplit()`, `unwhich()`
+-   `sampleX()`, `randGroupSplit()`, `withSeed()`
 
-### 🔹 Tables & Merging
+### 🔹 Tables
 
--   `collapseTable()`, `multMerge()`, `printCharMatrix()`
+-   `parseTable()`, `collapseTable()`, `untable()`, `printCharMatrix()`
 
 ### 🔹 Labels & Metadata
 
@@ -115,11 +128,11 @@ Predicates and checks for data quality and structure.
 -   `findDownload()`, `readDownload()`, `peekFile()`
 -   `urlExists()`, `pdfManual()`
 -   `parseSasDatalines()` — parse SAS DATALINES blocks into a
-    data.frame
+    data frame
 
 ### 🔹 Programming & Introspection
 
--   `callIf()`, `mergeArgs()`, `extractArgs()`, `getDotsArg()`, `quot()`
+-   `callIf()`, `mergeArgs()`, `extractArgs()`, `getDotsArg()`
 -   `resolveFormula()`, `resolveGroups()`, `resolveContingency()`
 -   `funArgs()`, `funCalls()`, `funList()`, `funKeywords()`
 -   `rdTitle()`, `rdLabels()`, `strX()`
@@ -150,9 +163,11 @@ x %[]% c(3, 6)
 
 # first non-missing value
 coalesceX(c(NA, NA, 5, 3))
+#> [1] 5
 
 # round to arbitrary multiples
 roundTo(c(1.23, 4.56), 0.25)
+#> [1] 1.25 4.50
 
 # all 2-element subsets
 combSet(letters[1:4], 2)
@@ -167,6 +182,9 @@ sas <- "
   ;
 "
 parseSasDatalines(sas)
+#>    name age score
+#> 1 Alice  30  95.5
+#> 2   Bob  25  88.0
 ```
 
 ## 🙏 Acknowledgements

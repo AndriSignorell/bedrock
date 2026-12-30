@@ -110,7 +110,7 @@ combSet <- function(x,
 
       if (!ordered) {
         if (m > 1L) {
-          res <- unique(t(apply(res, 1L, sort)))
+          res <- unique(t(apply(res, 1L, sort, na.last = TRUE)))
         } else {
           # apply() would drop the dimension for m = 1 and t() would
           # flip the result into a single row

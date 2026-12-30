@@ -81,10 +81,11 @@ toLong <- function(x, varNames = NULL, includeRowNames = FALSE) {
   rownames(res) <- NULL
   
   if (!is.null(rownames(x))) {
-    rownames(res) <- do.call(
+    # "a.b" + "c" and "a" + "b.c" give the same label
+    rownames(res) <- make.unique(do.call(
       paste,
       c(expand.grid(rownames(x), groupNames), sep = ".")
-    )
+    ))
   }
   
   if (includeRowNames && !is.null(rownames(x))) {

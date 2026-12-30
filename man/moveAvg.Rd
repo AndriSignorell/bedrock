@@ -53,7 +53,9 @@ Computes a simple moving average (running mean) of a numeric vector
 or time series.
 }
 \details{
-The core computation uses cumulative sums for O(n) efficiency:
+The core computation uses block-wise partial sums for O(n) efficiency.
+No differences are taken, so that small values next to very large ones keep
+their precision:
 \deqn{
   \bar x_i = \frac{1}{k}\sum_{j} x_{i+j}
 }

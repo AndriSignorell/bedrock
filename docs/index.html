@@ -34,7 +34,7 @@
 
     <a class="navbar-brand me-2" href="index.html">bedrock</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.31</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.1.34</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -69,12 +69,12 @@
 </div>
 <!-- badges: start -->
 
-<p><strong>Title:</strong> Base Functions for the DescToolsX Ecosystem<br><strong>License:</strong> GPL (≥ 2)</p>
+<p><strong>Base Functions for the DescToolsX Ecosystem</strong></p>
 <div class="section level2">
 <h2 id="jigsaw-overview">🧩 Overview<a class="anchor" aria-label="anchor" href="#jigsaw-overview"></a>
 </h2>
 <p><code>bedrock</code> is the foundation layer of the <strong>DescToolsX ecosystem</strong>. It provides low-level, generic utilities and basic routines — data manipulation, inspection, vector operations, string handling, math and combinatorics — that serve as building blocks for the higher-level statistical, graphics, and modelling packages of the suite.</p>
-<p>The package is self-contained. It has no dependency on any other package of the suite and is equally useful on its own.</p>
+<p>It does not depend on any other package of the suite and is equally useful on its own.</p>
 <p>It follows the DescToolsX design rules: a consistent lowerCamelCase API, generic functions with S3 methods, predictable argument names and ordering, and performance-critical routines implemented in Rcpp.</p>
 <p>📖 <strong>Documentation:</strong> <a href="https://andrisignorell.github.io/bedrock/" class="uri">https://andrisignorell.github.io/bedrock/</a></p>
 </div>
@@ -91,6 +91,7 @@
 <div class="section level2">
 <h2 id="books-core-features">📚 Core Features<a class="anchor" aria-label="anchor" href="#books-core-features"></a>
 </h2>
+<p>A selection; the <a href="https://andrisignorell.github.io/bedrock/reference/">reference</a> lists all functions.</p>
 <div class="section level3">
 <h3 id="small_blue_diamond-data-manipulation">🔹 Data Manipulation<a class="anchor" aria-label="anchor" href="#small_blue_diamond-data-manipulation"></a>
 </h3>
@@ -100,7 +101,7 @@
 <code><a href="reference/appendX.html">appendX()</a></code>, <code><a href="reference/appendRowNames.html">appendRowNames()</a></code>, <code><a href="reference/appendEnum.html">appendEnum()</a></code>
 </li>
 <li>
-<code><a href="reference/recodeX.html">recodeX()</a></code>, <code><a href="reference/revCode.html">revCode()</a></code>, <code><a href="reference/combLevels.html">combLevels()</a></code>, <code><a href="reference/dummy.html">dummy()</a></code>
+<code><a href="reference/caseWhen.html">caseWhen()</a></code>, <code><a href="reference/recodeX.html">recodeX()</a></code>, <code><a href="reference/revCode.html">revCode()</a></code>, <code><a href="reference/combLevels.html">combLevels()</a></code>, <code><a href="reference/dummy.html">dummy()</a></code>
 </li>
 <li>
 <code><a href="reference/sortX.html">sortX()</a></code>, <code><a href="reference/revX.html">revX()</a></code>, <code><a href="reference/renameX.html">renameX()</a></code>, <code><a href="reference/setNamesX.html">setNamesX()</a></code>
@@ -109,7 +110,9 @@
 <code><a href="reference/splitX.html">splitX()</a></code>, <code><a href="reference/splitAt.html">splitAt()</a></code>, <code><a href="reference/long-wide-reshape.html">toLong()</a></code> / <code><a href="reference/long-wide-reshape.html">toWide()</a></code>
 </li>
 <li>
-<code><a href="reference/recycle.html">recycle()</a></code>, <code><a href="reference/columnWrap.html">columnWrap()</a></code>, <code><a href="reference/compareDataFrames.html">compareDataFrames()</a></code>
+<code><a href="reference/groupApply.html">groupApply()</a></code> — apply a function by groups, returning a plain data frame</li>
+<li>
+<code><a href="reference/multMerge.html">multMerge()</a></code>, <code><a href="reference/compareDataFrames.html">compareDataFrames()</a></code>
 </li>
 <li>
 <code><a href="reference/toBaseR.html">toBaseR()</a></code>, <code><a href="reference/stringsAsFactors.html">stringsAsFactors()</a></code>
@@ -127,12 +130,28 @@
 <code><a href="reference/isNumeric.html">isNumeric()</a></code>, <code><a href="reference/isDichotomous.html">isDichotomous()</a></code>, <code><a href="reference/isLowCardinality.html">isLowCardinality()</a></code>, <code><a href="reference/isWholeLike.html">isWholeLike()</a></code>, <code><a href="reference/isZero.html">isZero()</a></code>, <code><a href="reference/isNA.html">isNA()</a></code>
 </li>
 <li>
-<code><a href="reference/allDuplicated.html">allDuplicated()</a></code>, <code><a href="reference/allIdentical.html">allIdentical()</a></code>, <code><a href="reference/completeColumns.html">completeColumns()</a></code>, <code><a href="reference/countCompCases.html">countCompCases()</a></code>, <code><a href="reference/flags.html">flags()</a></code>
+<code><a href="reference/allDuplicated.html">allDuplicated()</a></code>, <code><a href="reference/allIdentical.html">allIdentical()</a></code>, <code><a href="reference/nUnique.html">nUnique()</a></code>, <code><a href="reference/flags.html">flags()</a></code>
 </li>
-<li>Between operators: <code>%[]%</code>, <code>%()%</code>, <code>%[)%</code>, <code>%(]%</code>
+<li>
+<code><a href="reference/completeColumns.html">completeColumns()</a></code>, <code><a href="reference/countCompCases.html">countCompCases()</a></code>
 </li>
 <li>
 <code><a href="reference/isFilePath.html">isFilePath()</a></code>, <code><a href="reference/isUrl.html">isUrl()</a></code>, <code><a href="reference/isEuclid.html">isEuclid()</a></code>
+</li>
+<li>Argument checks: <code><a href="reference/checkFlag.html">checkFlag()</a></code>, <code><a href="reference/checkCount.html">checkCount()</a></code>, <code><a href="reference/checkString.html">checkString()</a></code>, <code><a href="reference/checkConfLevel.html">checkConfLevel()</a></code>
+</li>
+</ul>
+</div>
+<div class="section level3">
+<h3 id="small_blue_diamond-ranges--intervals">🔹 Ranges &amp; Intervals<a class="anchor" aria-label="anchor" href="#small_blue_diamond-ranges--intervals"></a>
+</h3>
+<ul>
+<li>Between operators: <code>%[]%</code>, <code>%()%</code>, <code>%[)%</code>, <code>%(]%</code>
+</li>
+<li>Outside operators: <code>%][%</code>, <code>%)(%</code>, <code>%](%</code>, <code>%)[%</code>
+</li>
+<li>
+<code><a href="reference/intervals.html">overlaps()</a></code>, <code><a href="reference/intervals.html">overlapSize()</a></code>, <code><a href="reference/intervals.html">distance()</a></code>
 </li>
 </ul>
 </div>
@@ -147,10 +166,13 @@
 <code><a href="reference/naIf.html">naIf()</a></code>, <code><a href="reference/naReplace.html">naReplace()</a></code>, <code><a href="reference/nz.html">nz()</a></code>
 </li>
 <li>
-<code><a href="reference/trim.html">trim()</a></code>, <code><a href="reference/winsorize.html">winsorize()</a></code>, <code><a href="reference/setLength.html">setLength()</a></code>
+<code><a href="reference/trim.html">trim()</a></code>, <code><a href="reference/winsorize.html">winsorize()</a></code>, <code><a href="reference/setLength.html">setLength()</a></code>, <code><a href="reference/recycle.html">recycle()</a></code>
 </li>
 <li>
-<code><a href="reference/moveAvg.html">moveAvg()</a></code>, <code><a href="reference/midx.html">midx()</a></code>, <code><a href="reference/vRot.html">vRot()</a></code>, <code><a href="reference/vShift.html">vShift()</a></code>, <code><a href="reference/pairApply.html">pairApply()</a></code>
+<code><a href="reference/moveAvg.html">moveAvg()</a></code>, <code><a href="reference/quot.html">quot()</a></code>, <code><a href="reference/midx.html">midx()</a></code>, <code><a href="reference/vRot.html">vRot()</a></code>, <code><a href="reference/vShift.html">vShift()</a></code>
+</li>
+<li>
+<code><a href="reference/pairApply.html">pairApply()</a></code>, <code><a href="reference/unwhich.html">unwhich()</a></code>
 </li>
 </ul>
 </div>
@@ -167,6 +189,9 @@
 <li>
 <code><a href="reference/char-ascii-conversion.html">charToAscii()</a></code> / <code><a href="reference/char-ascii-conversion.html">asciiToChar()</a></code>, <code><a href="reference/asCDateFmt.html">asCDateFmt()</a></code>
 </li>
+<li>
+<code><a href="reference/columnWrap.html">columnWrap()</a></code>, <code><a href="reference/generatePassword.html">generatePassword()</a></code>
+</li>
 </ul>
 </div>
 <div class="section level3">
@@ -174,19 +199,19 @@
 </h3>
 <ul>
 <li>
-<code><a href="reference/roundTo.html">roundTo()</a></code>, <code><a href="reference/linScale.html">linScale()</a></code>, <code><a href="reference/logit.html">logit()</a></code>
+<code><a href="reference/roundTo.html">roundTo()</a></code>, <code><a href="reference/linScale.html">linScale()</a></code>, <code><a href="reference/logit.html">logit()</a></code> / <code><a href="reference/logit.html">logitInv()</a></code>
 </li>
 <li>
-<code><a href="reference/precision.html">nDec()</a></code>, <code><a href="reference/precision.html">prec()</a></code>, <code><a href="reference/precision.html">frac()</a></code>, <code>maxDigits()</code>
+<code><a href="reference/precision.html">nDec()</a></code>, <code><a href="reference/precision.html">maxDec()</a></code>, <code><a href="reference/precision.html">prec()</a></code>, <code><a href="reference/precision.html">frac()</a></code>
 </li>
 <li>
-<code><a href="reference/rankX.html">rankX()</a></code>, <code><a href="reference/percentRank.html">percentRank()</a></code>, <code><a href="reference/nUnique.html">nUnique()</a></code>
+<code><a href="reference/rankX.html">rankX()</a></code>, <code><a href="reference/percentRank.html">percentRank()</a></code>
 </li>
 <li>
 <code><a href="reference/dotProd.html">dotProd()</a></code>, <code><a href="reference/crossProd.html">crossProd()</a></code>, <code><a href="reference/crossProdN.html">crossProdN()</a></code>
 </li>
 <li>
-<code><a href="reference/unirootAll.html">unirootAll()</a></code>, <code><a href="reference/untable.html">untable()</a></code>
+<code><a href="reference/unirootAll.html">unirootAll()</a></code>, <code><a href="reference/ptInPoly.html">ptInPoly()</a></code>
 </li>
 </ul>
 </div>
@@ -206,16 +231,16 @@
 <code><a href="reference/combN.html">combN()</a></code>, <code><a href="reference/combSet.html">combSet()</a></code>, <code><a href="reference/combPairs.html">combPairs()</a></code>, <code><a href="reference/permn.html">permn()</a></code>
 </li>
 <li>
-<code><a href="reference/sampleX.html">sampleX()</a></code>, <code><a href="reference/randGroupSplit.html">randGroupSplit()</a></code>, <code><a href="reference/unwhich.html">unwhich()</a></code>
+<code><a href="reference/sampleX.html">sampleX()</a></code>, <code><a href="reference/randGroupSplit.html">randGroupSplit()</a></code>, <code><a href="reference/withSeed.html">withSeed()</a></code>
 </li>
 </ul>
 </div>
 <div class="section level3">
-<h3 id="small_blue_diamond-tables--merging">🔹 Tables &amp; Merging<a class="anchor" aria-label="anchor" href="#small_blue_diamond-tables--merging"></a>
+<h3 id="small_blue_diamond-tables">🔹 Tables<a class="anchor" aria-label="anchor" href="#small_blue_diamond-tables"></a>
 </h3>
 <ul>
 <li>
-<code><a href="reference/collapseTable.html">collapseTable()</a></code>, <code><a href="reference/multMerge.html">multMerge()</a></code>, <code><a href="reference/printCharMatrix.html">printCharMatrix()</a></code>
+<code><a href="reference/parseTable.html">parseTable()</a></code>, <code><a href="reference/collapseTable.html">collapseTable()</a></code>, <code><a href="reference/untable.html">untable()</a></code>, <code><a href="reference/printCharMatrix.html">printCharMatrix()</a></code>
 </li>
 </ul>
 </div>
@@ -246,7 +271,7 @@
 <code><a href="reference/urlExists.html">urlExists()</a></code>, <code><a href="reference/pdfManual.html">pdfManual()</a></code>
 </li>
 <li>
-<code><a href="reference/parseSasDatalines.html">parseSasDatalines()</a></code> — parse SAS DATALINES blocks into a data.frame</li>
+<code><a href="reference/parseSasDatalines.html">parseSasDatalines()</a></code> — parse SAS DATALINES blocks into a data frame</li>
 </ul>
 </div>
 <div class="section level3">
@@ -254,7 +279,7 @@
 </h3>
 <ul>
 <li>
-<code><a href="reference/callIf.html">callIf()</a></code>, <code><a href="reference/mergeArgs.html">mergeArgs()</a></code>, <code><a href="reference/extractArgs.html">extractArgs()</a></code>, <code><a href="reference/getDotsArg.html">getDotsArg()</a></code>, <code><a href="reference/quot.html">quot()</a></code>
+<code><a href="reference/callIf.html">callIf()</a></code>, <code><a href="reference/mergeArgs.html">mergeArgs()</a></code>, <code><a href="reference/extractArgs.html">extractArgs()</a></code>, <code><a href="reference/getDotsArg.html">getDotsArg()</a></code>
 </li>
 <li>
 <code><a href="reference/resolveFormula.html">resolveFormula()</a></code>, <code><a href="reference/resolveGroups.html">resolveGroups()</a></code>, <code><a href="reference/resolveContingency.html">resolveContingency()</a></code>
@@ -299,9 +324,11 @@
 <span></span>
 <span><span class="co"># first non-missing value</span></span>
 <span><span class="fu"><a href="reference/coalesceX.html">coalesceX</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="cn">NA</span>, <span class="cn">NA</span>, <span class="fl">5</span>, <span class="fl">3</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="co">#&gt; [1] 5</span></span>
 <span></span>
 <span><span class="co"># round to arbitrary multiples</span></span>
 <span><span class="fu"><a href="reference/roundTo.html">roundTo</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">1.23</span>, <span class="fl">4.56</span><span class="op">)</span>, <span class="fl">0.25</span><span class="op">)</span></span>
+<span><span class="co">#&gt; [1] 1.25 4.50</span></span>
 <span></span>
 <span><span class="co"># all 2-element subsets</span></span>
 <span><span class="fu"><a href="reference/combSet.html">combSet</a></span><span class="op">(</span><span class="va">letters</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">4</span><span class="op">]</span>, <span class="fl">2</span><span class="op">)</span></span>
@@ -315,7 +342,10 @@
 <span><span class="st">  Bob   25 88.0</span></span>
 <span><span class="st">  ;</span></span>
 <span><span class="st">"</span></span>
-<span><span class="fu"><a href="reference/parseSasDatalines.html">parseSasDatalines</a></span><span class="op">(</span><span class="va">sas</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu"><a href="reference/parseSasDatalines.html">parseSasDatalines</a></span><span class="op">(</span><span class="va">sas</span><span class="op">)</span></span>
+<span><span class="co">#&gt;    name age score</span></span>
+<span><span class="co">#&gt; 1 Alice  30  95.5</span></span>
+<span><span class="co">#&gt; 2   Bob  25  88.0</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="pray-acknowledgements">🙏 Acknowledgements<a class="anchor" aria-label="anchor" href="#pray-acknowledgements"></a>

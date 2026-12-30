@@ -145,7 +145,11 @@ groupApply.default <- function(x, by, FUN, ..., drop = TRUE, name = "x") {
     return(keys)
   }
 
-  res <- lapply(idx, function(i) FUN(x[i], ...))
+  # POSIXlt is a list inside and no valid column; data.frame() converts it too
+  res <- lapply(idx, function(i) {
+    r <- FUN(x[i], ...)
+    if (inherits(r, "POSIXlt")) as.POSIXct(r) else r
+  })
 
   if (all(vapply(res, is.data.frame, logical(1L)))) {
 
@@ -178,12 +182,22 @@ groupApply.default <- function(x, by, FUN, ..., drop = TRUE, name = "x") {
       })
     }
 
-    m <- do.call(rbind, lapply(unname(res), unclass))
-    out <- as.data.frame(m, stringsAsFactors = FALSE)
+    k <- length(res[[1L]])
+    if (k == 0L || any(vapply(res, is.list, logical(1L)))) {
+      out <- as.data.frame(do.call(rbind, lapply(unname(res), unclass)),
+                           stringsAsFactors = FALSE)
+    } else {
+      # column by column, so that factors, dates etc. keep their class
+      out <- lapply(seq_len(k), function(j)
+        .combine(lapply(unname(res), `[[`, j)))
+      out <- structure(out, names = paste0("V", seq_len(k)),
+                       class = "data.frame",
+                       row.names = .set_row_names(length(res)))
+    }
 
     names(out) <- if (!is.null(resNames)) resNames
-                  else if (ncol(m) == 1L) name
-                  else paste0("V", seq_len(ncol(m)))
+                  else if (ncol(out) == 1L) name
+                  else paste0("V", seq_len(ncol(out)))
   }
 
   allNames <- make.unique(c(names(keys), names(out)))
@@ -192,4 +206,21 @@ groupApply.default <- function(x, by, FUN, ..., drop = TRUE, name = "x") {
   out <- cbind(keys, out)
   rownames(out) <- NULL
   out
+}
+
+
+# == internal helper functions =================================================
+
+# Combine single values with c(), keeping the class. c() dispatches on its
+# first argument only, so a plain NA (a group without a result) is first
+# given the class of the others.
+#' @noRd
+.combine <- function(lst) {
+  obj <- vapply(lst, is.object, logical(1L))
+  if (any(obj)) {
+    missingValue <- lst[[which(obj)[1L]]][NA_integer_]
+    plainNA <- !obj & vapply(lst, function(z) is.na(z), logical(1L))
+    lst[plainNA] <- list(missingValue)
+  }
+  do.call(c, lst)
 }

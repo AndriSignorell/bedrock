@@ -5,7 +5,7 @@ Checks whether a distance matrix corresponds to Euclidean distances.
 ## Usage
 
 ``` r
-isEuclid(x, tol = 0.0000001)
+isEuclid(x, tol = 10^-7)
 ```
 
 ## Arguments
