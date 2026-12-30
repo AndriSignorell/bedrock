@@ -32,18 +32,18 @@ replaced. Non-matching elements are returned unchanged.
 
 ## See also
 
-[`mGsub()`](https://andrisignorell.github.io/pharos/reference/mGsub.md)
+[`mGsub()`](https://andrisignorell.github.io/bedrock/reference/mGsub.md)
 for substring replacement.
 
 Other data.recode:
-[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
-[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
-[`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
-[`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md),
-[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
-[`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
-[`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md),
-[`stringsAsFactors()`](https://andrisignorell.github.io/pharos/reference/stringsAsFactors.md)
+[`asBinary()`](https://andrisignorell.github.io/bedrock/reference/asBinary.md),
+[`caseWhen()`](https://andrisignorell.github.io/bedrock/reference/caseWhen.md),
+[`combLevels()`](https://andrisignorell.github.io/bedrock/reference/combLevels.md),
+[`dummy()`](https://andrisignorell.github.io/bedrock/reference/dummy.md),
+[`nf()`](https://andrisignorell.github.io/bedrock/reference/nf.md),
+[`recodeX()`](https://andrisignorell.github.io/bedrock/reference/recodeX.md),
+[`revCode()`](https://andrisignorell.github.io/bedrock/reference/revCode.md),
+[`stringsAsFactors()`](https://andrisignorell.github.io/bedrock/reference/stringsAsFactors.md)
 
 ## Examples
 

@@ -49,12 +49,12 @@ installed Rd database rather than from the sources.
 [`tools::Rd_db()`](https://rdrr.io/r/tools/Rdutils.html)
 
 Other pkg.funinfo:
-[`auditNames()`](https://andrisignorell.github.io/pharos/reference/auditNames.md),
-[`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
-[`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
-[`funKeywords()`](https://andrisignorell.github.io/pharos/reference/funKeywords.md),
-[`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md),
-[`rdTitle()`](https://andrisignorell.github.io/pharos/reference/rdTitle.md)
+[`auditNames()`](https://andrisignorell.github.io/bedrock/reference/auditNames.md),
+[`funArgs()`](https://andrisignorell.github.io/bedrock/reference/funArgs.md),
+[`funCalls()`](https://andrisignorell.github.io/bedrock/reference/funCalls.md),
+[`funKeywords()`](https://andrisignorell.github.io/bedrock/reference/funKeywords.md),
+[`funList()`](https://andrisignorell.github.io/bedrock/reference/funList.md),
+[`rdTitle()`](https://andrisignorell.github.io/bedrock/reference/rdTitle.md)
 
 ## Examples
 

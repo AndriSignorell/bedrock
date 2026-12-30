@@ -45,10 +45,10 @@ on as an argument value instead of silently deleting the entry).
 [`modifyList()`](https://rdrr.io/r/utils/modifyList.html)
 
 Other pkg.args:
-[`callIf()`](https://andrisignorell.github.io/pharos/reference/callIf.md),
-[`extractArgs()`](https://andrisignorell.github.io/pharos/reference/extractArgs.md),
-[`getDotsArg()`](https://andrisignorell.github.io/pharos/reference/getDotsArg.md),
-[`recycle()`](https://andrisignorell.github.io/pharos/reference/recycle.md)
+[`callIf()`](https://andrisignorell.github.io/bedrock/reference/callIf.md),
+[`extractArgs()`](https://andrisignorell.github.io/bedrock/reference/extractArgs.md),
+[`getDotsArg()`](https://andrisignorell.github.io/bedrock/reference/getDotsArg.md),
+[`recycle()`](https://andrisignorell.github.io/bedrock/reference/recycle.md)
 
 ## Examples
 

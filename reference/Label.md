@@ -62,9 +62,9 @@ Assigning `NULL` removes the label(s).
 ## See also
 
 Other label.attrs:
-[`renameX()`](https://andrisignorell.github.io/pharos/reference/renameX.md),
-[`setAttr-removeAttr-keepAttr`](https://andrisignorell.github.io/pharos/reference/setAttr-removeAttr-keepAttr.md),
-[`setNamesX()`](https://andrisignorell.github.io/pharos/reference/setNamesX.md)
+[`renameX()`](https://andrisignorell.github.io/bedrock/reference/renameX.md),
+[`setAttr-removeAttr-keepAttr`](https://andrisignorell.github.io/bedrock/reference/setAttr-removeAttr-keepAttr.md),
+[`setNamesX()`](https://andrisignorell.github.io/bedrock/reference/setNamesX.md)
 
 ## Examples
 

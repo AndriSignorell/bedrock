@@ -43,9 +43,9 @@ test a `NaN` would be silently accepted as "no interval wanted".
 
 ## See also
 
-[`checkFlag()`](https://andrisignorell.github.io/pharos/reference/checkFlag.md),
-[`checkCount()`](https://andrisignorell.github.io/pharos/reference/checkCount.md),
-[`checkString()`](https://andrisignorell.github.io/pharos/reference/checkString.md)
+[`checkFlag()`](https://andrisignorell.github.io/bedrock/reference/checkFlag.md),
+[`checkCount()`](https://andrisignorell.github.io/bedrock/reference/checkCount.md),
+[`checkString()`](https://andrisignorell.github.io/bedrock/reference/checkString.md)
 
 ## Examples
 

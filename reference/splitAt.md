@@ -38,10 +38,10 @@ Each element of the returned list corresponds to a contiguous subset of
 [`split()`](https://rdrr.io/r/base/split.html)
 
 Other data.reshape:
-[`collapseTable()`](https://andrisignorell.github.io/pharos/reference/collapseTable.md),
-[`long-wide-reshape`](https://andrisignorell.github.io/pharos/reference/long-wide-reshape.md),
-[`splitX()`](https://andrisignorell.github.io/pharos/reference/splitX.md),
-[`untable()`](https://andrisignorell.github.io/pharos/reference/untable.md)
+[`collapseTable()`](https://andrisignorell.github.io/bedrock/reference/collapseTable.md),
+[`long-wide-reshape`](https://andrisignorell.github.io/bedrock/reference/long-wide-reshape.md),
+[`splitX()`](https://andrisignorell.github.io/bedrock/reference/splitX.md),
+[`untable()`](https://andrisignorell.github.io/bedrock/reference/untable.md)
 
 ## Examples
 

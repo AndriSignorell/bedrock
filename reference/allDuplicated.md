@@ -48,8 +48,8 @@ values.
 [`table()`](https://rdrr.io/r/base/table.html) for counting frequencies.
 
 Other data.equal:
-[`allIdentical()`](https://andrisignorell.github.io/pharos/reference/allIdentical.md),
-[`compareDataFrames()`](https://andrisignorell.github.io/pharos/reference/compareDataFrames.md)
+[`allIdentical()`](https://andrisignorell.github.io/bedrock/reference/allIdentical.md),
+[`compareDataFrames()`](https://andrisignorell.github.io/bedrock/reference/compareDataFrames.md)
 
 ## Examples
 

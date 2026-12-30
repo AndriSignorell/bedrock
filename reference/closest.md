@@ -48,7 +48,7 @@ Returns `NA` if `x` is empty or all-`NA` (with `na.rm = TRUE`).
 ## Details
 
 Distance is computed as \\\|x_i - a\|\\. Ties are detected via
-[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md)
+[`isZero()`](https://andrisignorell.github.io/bedrock/reference/isZero.md)
 rather than exact equality, which avoids spurious misses due to
 floating-point representation (e.g. `0.3 - 0.2 != 0.1`).
 
@@ -66,11 +66,11 @@ Recycling follows standard R rules.
 [`which()`](https://rdrr.io/r/base/which.html)
 
 Other math.basic:
-[`crossProd()`](https://andrisignorell.github.io/pharos/reference/crossProd.md),
-[`crossProdN()`](https://andrisignorell.github.io/pharos/reference/crossProdN.md),
-[`dotProd()`](https://andrisignorell.github.io/pharos/reference/dotProd.md),
-[`roundTo()`](https://andrisignorell.github.io/pharos/reference/roundTo.md),
-[`unirootAll()`](https://andrisignorell.github.io/pharos/reference/unirootAll.md)
+[`crossProd()`](https://andrisignorell.github.io/bedrock/reference/crossProd.md),
+[`crossProdN()`](https://andrisignorell.github.io/bedrock/reference/crossProdN.md),
+[`dotProd()`](https://andrisignorell.github.io/bedrock/reference/dotProd.md),
+[`roundTo()`](https://andrisignorell.github.io/bedrock/reference/roundTo.md),
+[`unirootAll()`](https://andrisignorell.github.io/bedrock/reference/unirootAll.md)
 
 ## Examples
 

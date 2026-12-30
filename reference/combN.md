@@ -41,12 +41,12 @@ a numeric value.
 `vignette("Combinatorics", package = "bedrock")`
 
 Other combinatorics:
-[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
-[`combSet()`](https://andrisignorell.github.io/pharos/reference/combSet.md),
-[`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md),
-[`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md),
-[`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md),
-[`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md)
+[`combPairs()`](https://andrisignorell.github.io/bedrock/reference/combPairs.md),
+[`combSet()`](https://andrisignorell.github.io/bedrock/reference/combSet.md),
+[`pairApply()`](https://andrisignorell.github.io/bedrock/reference/pairApply.md),
+[`permn()`](https://andrisignorell.github.io/bedrock/reference/permn.md),
+[`randGroupSplit()`](https://andrisignorell.github.io/bedrock/reference/randGroupSplit.md),
+[`sampleX()`](https://andrisignorell.github.io/bedrock/reference/sampleX.md)
 
 ## Examples
 

@@ -83,10 +83,10 @@ are kept and converted column by column.
 [`xtabs()`](https://rdrr.io/r/stats/xtabs.html)
 
 Other data.reshape:
-[`collapseTable()`](https://andrisignorell.github.io/pharos/reference/collapseTable.md),
-[`long-wide-reshape`](https://andrisignorell.github.io/pharos/reference/long-wide-reshape.md),
-[`splitAt()`](https://andrisignorell.github.io/pharos/reference/splitAt.md),
-[`splitX()`](https://andrisignorell.github.io/pharos/reference/splitX.md)
+[`collapseTable()`](https://andrisignorell.github.io/bedrock/reference/collapseTable.md),
+[`long-wide-reshape`](https://andrisignorell.github.io/bedrock/reference/long-wide-reshape.md),
+[`splitAt()`](https://andrisignorell.github.io/bedrock/reference/splitAt.md),
+[`splitX()`](https://andrisignorell.github.io/bedrock/reference/splitX.md)
 
 ## Examples
 

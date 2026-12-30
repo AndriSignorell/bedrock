@@ -62,10 +62,10 @@ winsorization.
 `DescToolsX::scaleX()`, `robustHD::winsorize()`
 
 Other math.transform:
-[`linScale()`](https://andrisignorell.github.io/pharos/reference/linScale.md),
-[`logit()`](https://andrisignorell.github.io/pharos/reference/logit.md),
-[`percentRank()`](https://andrisignorell.github.io/pharos/reference/percentRank.md),
-[`rankX()`](https://andrisignorell.github.io/pharos/reference/rankX.md)
+[`linScale()`](https://andrisignorell.github.io/bedrock/reference/linScale.md),
+[`logit()`](https://andrisignorell.github.io/bedrock/reference/logit.md),
+[`percentRank()`](https://andrisignorell.github.io/bedrock/reference/percentRank.md),
+[`rankX()`](https://andrisignorell.github.io/bedrock/reference/rankX.md)
 
 ## Examples
 

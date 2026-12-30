@@ -42,13 +42,13 @@ segmented sieve rather than for a larger allocation.
 ## See also
 
 Other number.theory:
-[`GCD-LCM`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md),
-[`digitSum()`](https://andrisignorell.github.io/pharos/reference/digitSum.md),
-[`divisors()`](https://andrisignorell.github.io/pharos/reference/divisors.md),
-[`factorize()`](https://andrisignorell.github.io/pharos/reference/factorize.md),
-[`fibonacci()`](https://andrisignorell.github.io/pharos/reference/fibonacci.md),
-[`isOdd()`](https://andrisignorell.github.io/pharos/reference/isOdd.md),
-[`isPrime()`](https://andrisignorell.github.io/pharos/reference/isPrime.md)
+[`GCD-LCM`](https://andrisignorell.github.io/bedrock/reference/GCD-LCM.md),
+[`digitSum()`](https://andrisignorell.github.io/bedrock/reference/digitSum.md),
+[`divisors()`](https://andrisignorell.github.io/bedrock/reference/divisors.md),
+[`factorize()`](https://andrisignorell.github.io/bedrock/reference/factorize.md),
+[`fibonacci()`](https://andrisignorell.github.io/bedrock/reference/fibonacci.md),
+[`isOdd()`](https://andrisignorell.github.io/bedrock/reference/isOdd.md),
+[`isPrime()`](https://andrisignorell.github.io/bedrock/reference/isPrime.md)
 
 ## Examples
 

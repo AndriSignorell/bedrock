@@ -38,9 +38,9 @@ down rather than here.
 
 ## See also
 
-[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
-[`checkCount()`](https://andrisignorell.github.io/pharos/reference/checkCount.md),
-[`checkString()`](https://andrisignorell.github.io/pharos/reference/checkString.md)
+[`checkConfLevel()`](https://andrisignorell.github.io/bedrock/reference/checkConfLevel.md),
+[`checkCount()`](https://andrisignorell.github.io/bedrock/reference/checkCount.md),
+[`checkString()`](https://andrisignorell.github.io/bedrock/reference/checkString.md)
 
 ## Examples
 

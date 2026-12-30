@@ -22,15 +22,15 @@ isFilePath(x)
 
 ## See also
 
-[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md)
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isURL.md)
 for the complementary URL check.
 
 Other file.path:
-[`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
-[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
-[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
-[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md),
-[`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md)
+[`buildPath()`](https://andrisignorell.github.io/bedrock/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/bedrock/reference/findDownload.md),
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isURL.md),
+[`splitPath()`](https://andrisignorell.github.io/bedrock/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/bedrock/reference/urlExists.md)
 
 ## Examples
 

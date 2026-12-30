@@ -382,11 +382,11 @@ the call is looked up one frame up.
 
 [`model.frame()`](https://rdrr.io/r/stats/model.frame.html),
 [`Pair()`](https://rdrr.io/r/stats/Pair.html),
-[`resolveGroups()`](https://andrisignorell.github.io/pharos/reference/resolveGroups.md)
+[`resolveGroups()`](https://andrisignorell.github.io/bedrock/reference/resolveGroups.md)
 
 Other data.resolve:
-[`resolveContingency()`](https://andrisignorell.github.io/pharos/reference/resolveContingency.md),
-[`resolveGroups()`](https://andrisignorell.github.io/pharos/reference/resolveGroups.md)
+[`resolveContingency()`](https://andrisignorell.github.io/bedrock/reference/resolveContingency.md),
+[`resolveGroups()`](https://andrisignorell.github.io/bedrock/reference/resolveGroups.md)
 
 ## Examples
 

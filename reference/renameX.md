@@ -99,9 +99,9 @@ positionally: the first element replaces `names(x)[1]`, the second
 [`setNames()`](https://rdrr.io/r/stats/setNames.html)
 
 Other label.attrs:
-[`label()`](https://andrisignorell.github.io/pharos/reference/Label.md),
-[`setAttr-removeAttr-keepAttr`](https://andrisignorell.github.io/pharos/reference/setAttr-removeAttr-keepAttr.md),
-[`setNamesX()`](https://andrisignorell.github.io/pharos/reference/setNamesX.md)
+[`label()`](https://andrisignorell.github.io/bedrock/reference/Label.md),
+[`setAttr-removeAttr-keepAttr`](https://andrisignorell.github.io/bedrock/reference/setAttr-removeAttr-keepAttr.md),
+[`setNamesX()`](https://andrisignorell.github.io/bedrock/reference/setNamesX.md)
 
 ## Examples
 

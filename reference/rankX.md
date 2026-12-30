@@ -98,10 +98,10 @@ to:
 [`data.table::frankv()`](https://rdrr.io/pkg/data.table/man/frank.html)
 
 Other math.transform:
-[`linScale()`](https://andrisignorell.github.io/pharos/reference/linScale.md),
-[`logit()`](https://andrisignorell.github.io/pharos/reference/logit.md),
-[`percentRank()`](https://andrisignorell.github.io/pharos/reference/percentRank.md),
-[`winsorize()`](https://andrisignorell.github.io/pharos/reference/winsorize.md)
+[`linScale()`](https://andrisignorell.github.io/bedrock/reference/linScale.md),
+[`logit()`](https://andrisignorell.github.io/bedrock/reference/logit.md),
+[`percentRank()`](https://andrisignorell.github.io/bedrock/reference/percentRank.md),
+[`winsorize()`](https://andrisignorell.github.io/bedrock/reference/winsorize.md)
 
 ## Examples
 

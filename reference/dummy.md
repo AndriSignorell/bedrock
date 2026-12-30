@@ -73,14 +73,14 @@ Column names reflect the semantics of the coding: level names for
 [`contr.poly()`](https://rdrr.io/r/stats/contrast.html)
 
 Other data.recode:
-[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
-[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
-[`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
-[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md),
-[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
-[`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
-[`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md),
-[`stringsAsFactors()`](https://andrisignorell.github.io/pharos/reference/stringsAsFactors.md)
+[`asBinary()`](https://andrisignorell.github.io/bedrock/reference/asBinary.md),
+[`caseWhen()`](https://andrisignorell.github.io/bedrock/reference/caseWhen.md),
+[`combLevels()`](https://andrisignorell.github.io/bedrock/reference/combLevels.md),
+[`mReplace()`](https://andrisignorell.github.io/bedrock/reference/mReplace.md),
+[`nf()`](https://andrisignorell.github.io/bedrock/reference/nf.md),
+[`recodeX()`](https://andrisignorell.github.io/bedrock/reference/recodeX.md),
+[`revCode()`](https://andrisignorell.github.io/bedrock/reference/revCode.md),
+[`stringsAsFactors()`](https://andrisignorell.github.io/bedrock/reference/stringsAsFactors.md)
 
 ## Examples
 

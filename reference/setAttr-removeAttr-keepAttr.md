@@ -40,9 +40,9 @@ modified object.
 [`unname()`](https://rdrr.io/r/base/unname.html)
 
 Other label.attrs:
-[`label()`](https://andrisignorell.github.io/pharos/reference/Label.md),
-[`renameX()`](https://andrisignorell.github.io/pharos/reference/renameX.md),
-[`setNamesX()`](https://andrisignorell.github.io/pharos/reference/setNamesX.md)
+[`label()`](https://andrisignorell.github.io/bedrock/reference/Label.md),
+[`renameX()`](https://andrisignorell.github.io/bedrock/reference/renameX.md),
+[`setNamesX()`](https://andrisignorell.github.io/bedrock/reference/setNamesX.md)
 
 ## Examples
 

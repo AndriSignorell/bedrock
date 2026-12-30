@@ -58,14 +58,14 @@ non-negative.
 ## See also
 
 Other data.predicate:
-[`flags()`](https://andrisignorell.github.io/pharos/reference/flags.md),
-[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md),
-[`isEuclid()`](https://andrisignorell.github.io/pharos/reference/isEuclid.md),
-[`isLowCardinality()`](https://andrisignorell.github.io/pharos/reference/isLowCardinality.md),
-[`isNone()`](https://andrisignorell.github.io/pharos/reference/isNone.md),
-[`isNumeric()`](https://andrisignorell.github.io/pharos/reference/isNumeric.md),
-[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
-[`nUnique()`](https://andrisignorell.github.io/pharos/reference/nunique.md)
+[`flags()`](https://andrisignorell.github.io/bedrock/reference/flags.md),
+[`isDichotomous()`](https://andrisignorell.github.io/bedrock/reference/isDichotomous.md),
+[`isEuclid()`](https://andrisignorell.github.io/bedrock/reference/isEuclid.md),
+[`isLowCardinality()`](https://andrisignorell.github.io/bedrock/reference/isLowCardinality.md),
+[`isNone()`](https://andrisignorell.github.io/bedrock/reference/isNone.md),
+[`isNumeric()`](https://andrisignorell.github.io/bedrock/reference/isNumeric.md),
+[`isZero()`](https://andrisignorell.github.io/bedrock/reference/isZero.md),
+[`nUnique()`](https://andrisignorell.github.io/bedrock/reference/nunique.md)
 
 ## Examples
 

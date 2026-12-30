@@ -44,10 +44,10 @@ which is prime, as `9007199254740996`. Every representable double above
 caller to notice. For larger numbers, use `gmp::isprime()` with a
 `gmp::as.bigz()` or character input.
 
-[`factorize()`](https://andrisignorell.github.io/pharos/reference/factorize.md)
+[`factorize()`](https://andrisignorell.github.io/bedrock/reference/factorize.md)
 carries the same bound but rejects the input with an error instead. The
 difference is deliberate:
-[`factorize()`](https://andrisignorell.github.io/pharos/reference/factorize.md)
+[`factorize()`](https://andrisignorell.github.io/bedrock/reference/factorize.md)
 answers one number per call element and can refuse the call, whereas a
 vectorized predicate should not let a single unrepresentable element
 discard the result for all the others.
@@ -55,13 +55,13 @@ discard the result for all the others.
 ## See also
 
 Other number.theory:
-[`GCD-LCM`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md),
-[`digitSum()`](https://andrisignorell.github.io/pharos/reference/digitSum.md),
-[`divisors()`](https://andrisignorell.github.io/pharos/reference/divisors.md),
-[`factorize()`](https://andrisignorell.github.io/pharos/reference/factorize.md),
-[`fibonacci()`](https://andrisignorell.github.io/pharos/reference/fibonacci.md),
-[`isOdd()`](https://andrisignorell.github.io/pharos/reference/isOdd.md),
-[`primes()`](https://andrisignorell.github.io/pharos/reference/primes.md)
+[`GCD-LCM`](https://andrisignorell.github.io/bedrock/reference/GCD-LCM.md),
+[`digitSum()`](https://andrisignorell.github.io/bedrock/reference/digitSum.md),
+[`divisors()`](https://andrisignorell.github.io/bedrock/reference/divisors.md),
+[`factorize()`](https://andrisignorell.github.io/bedrock/reference/factorize.md),
+[`fibonacci()`](https://andrisignorell.github.io/bedrock/reference/fibonacci.md),
+[`isOdd()`](https://andrisignorell.github.io/bedrock/reference/isOdd.md),
+[`primes()`](https://andrisignorell.github.io/bedrock/reference/primes.md)
 
 ## Examples
 

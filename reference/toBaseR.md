@@ -47,8 +47,8 @@ converted to factors in both cases.
 ## See also
 
 Other data.coerce:
-[`as.array.xtabs()`](https://andrisignorell.github.io/pharos/reference/as.array.xtabs.md),
-[`type-aliases`](https://andrisignorell.github.io/pharos/reference/type-aliases.md)
+[`as.array.xtabs()`](https://andrisignorell.github.io/bedrock/reference/as.array.xtabs.md),
+[`type-aliases`](https://andrisignorell.github.io/bedrock/reference/type-aliases.md)
 
 ## Examples
 

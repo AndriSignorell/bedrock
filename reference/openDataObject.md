@@ -42,7 +42,7 @@ a `data.frame` containing the imported data. If metadata is available:
 - factor levels are labeled using provided codes.
 
 - variable labels are assigned using
-  [`label()`](https://andrisignorell.github.io/pharos/reference/Label.md).
+  [`label()`](https://andrisignorell.github.io/bedrock/reference/Label.md).
 
 ## Details
 
@@ -67,7 +67,7 @@ factors. Data values without a matching entry in the codes column become
 ## See also
 
 Other label.import:
-[`dataDescription()`](https://andrisignorell.github.io/pharos/reference/dataDescription.md)
+[`dataDescription()`](https://andrisignorell.github.io/bedrock/reference/dataDescription.md)
 
 ## Examples
 

@@ -42,8 +42,8 @@ When `inclZero = TRUE`, the computation is performed on `c(0, x)`.
 ## See also
 
 Other vector.window:
-[`moveAvg()`](https://andrisignorell.github.io/pharos/reference/moveAvg.md),
-[`quot()`](https://andrisignorell.github.io/pharos/reference/quot.md)
+[`moveAvg()`](https://andrisignorell.github.io/bedrock/reference/moveAvg.md),
+[`quot()`](https://andrisignorell.github.io/bedrock/reference/quot.md)
 
 ## Examples
 

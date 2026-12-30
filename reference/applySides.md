@@ -67,8 +67,8 @@ interval can never claim a value the statistic cannot take.
 
 ## See also
 
-[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
-[`checkFlag()`](https://andrisignorell.github.io/pharos/reference/checkFlag.md)
+[`checkConfLevel()`](https://andrisignorell.github.io/bedrock/reference/checkConfLevel.md),
+[`checkFlag()`](https://andrisignorell.github.io/bedrock/reference/checkFlag.md)
 
 ## Examples
 

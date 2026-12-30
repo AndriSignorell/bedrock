@@ -63,10 +63,10 @@ applications.
 ## See also
 
 Other datasets:
-[`Cards`](https://andrisignorell.github.io/pharos/reference/cards.md),
-[`Pizza`](https://andrisignorell.github.io/pharos/reference/Pizza.md),
-[`Roulette`](https://andrisignorell.github.io/pharos/reference/roulette.md),
-[`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md)
+[`Cards`](https://andrisignorell.github.io/bedrock/reference/cards.md),
+[`Pizza`](https://andrisignorell.github.io/bedrock/reference/Pizza.md),
+[`Roulette`](https://andrisignorell.github.io/bedrock/reference/roulette.md),
+[`readCourseData()`](https://andrisignorell.github.io/bedrock/reference/readCourseData.md)
 
 ## Examples
 

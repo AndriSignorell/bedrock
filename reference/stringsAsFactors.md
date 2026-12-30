@@ -30,14 +30,14 @@ the given data.frame including the converted factors.
 ## See also
 
 Other data.recode:
-[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
-[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
-[`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
-[`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md),
-[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md),
-[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
-[`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
-[`revCode()`](https://andrisignorell.github.io/pharos/reference/revCode.md)
+[`asBinary()`](https://andrisignorell.github.io/bedrock/reference/asBinary.md),
+[`caseWhen()`](https://andrisignorell.github.io/bedrock/reference/caseWhen.md),
+[`combLevels()`](https://andrisignorell.github.io/bedrock/reference/combLevels.md),
+[`dummy()`](https://andrisignorell.github.io/bedrock/reference/dummy.md),
+[`mReplace()`](https://andrisignorell.github.io/bedrock/reference/mReplace.md),
+[`nf()`](https://andrisignorell.github.io/bedrock/reference/nf.md),
+[`recodeX()`](https://andrisignorell.github.io/bedrock/reference/recodeX.md),
+[`revCode()`](https://andrisignorell.github.io/bedrock/reference/revCode.md)
 
 ## Examples
 

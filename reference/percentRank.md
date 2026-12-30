@@ -31,7 +31,7 @@ value receives a percent rank of 1 (if there are at least two
 non-missing values).
 
 Ties are handled using `ties.method = "min"` via
-[`rankX()`](https://andrisignorell.github.io/pharos/reference/rankX.md),
+[`rankX()`](https://andrisignorell.github.io/bedrock/reference/rankX.md),
 meaning tied values receive the same minimal rank.
 
 Missing values (`NA`) are preserved in the output.
@@ -41,13 +41,13 @@ If `x` contains fewer than two non-missing values, all results are `NA`.
 ## See also
 
 [`rank()`](https://rdrr.io/r/base/rank.html),
-[`rankX()`](https://andrisignorell.github.io/pharos/reference/rankX.md)
+[`rankX()`](https://andrisignorell.github.io/bedrock/reference/rankX.md)
 
 Other math.transform:
-[`linScale()`](https://andrisignorell.github.io/pharos/reference/linScale.md),
-[`logit()`](https://andrisignorell.github.io/pharos/reference/logit.md),
-[`rankX()`](https://andrisignorell.github.io/pharos/reference/rankX.md),
-[`winsorize()`](https://andrisignorell.github.io/pharos/reference/winsorize.md)
+[`linScale()`](https://andrisignorell.github.io/bedrock/reference/linScale.md),
+[`logit()`](https://andrisignorell.github.io/bedrock/reference/logit.md),
+[`rankX()`](https://andrisignorell.github.io/bedrock/reference/rankX.md),
+[`winsorize()`](https://andrisignorell.github.io/bedrock/reference/winsorize.md)
 
 ## Examples
 

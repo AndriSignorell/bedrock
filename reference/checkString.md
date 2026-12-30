@@ -38,9 +38,9 @@ that needs a non-empty one says so itself.
 
 ## See also
 
-[`checkConfLevel()`](https://andrisignorell.github.io/pharos/reference/checkConfLevel.md),
-[`checkFlag()`](https://andrisignorell.github.io/pharos/reference/checkFlag.md),
-[`checkCount()`](https://andrisignorell.github.io/pharos/reference/checkCount.md)
+[`checkConfLevel()`](https://andrisignorell.github.io/bedrock/reference/checkConfLevel.md),
+[`checkFlag()`](https://andrisignorell.github.io/bedrock/reference/checkFlag.md),
+[`checkCount()`](https://andrisignorell.github.io/bedrock/reference/checkCount.md)
 
 ## Examples
 

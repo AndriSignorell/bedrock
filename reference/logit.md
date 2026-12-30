@@ -80,10 +80,10 @@ well-defined for all real inputs, so no stabilization is required.
 [`plogis()`](https://rdrr.io/r/stats/Logistic.html)
 
 Other math.transform:
-[`linScale()`](https://andrisignorell.github.io/pharos/reference/linScale.md),
-[`percentRank()`](https://andrisignorell.github.io/pharos/reference/percentRank.md),
-[`rankX()`](https://andrisignorell.github.io/pharos/reference/rankX.md),
-[`winsorize()`](https://andrisignorell.github.io/pharos/reference/winsorize.md)
+[`linScale()`](https://andrisignorell.github.io/bedrock/reference/linScale.md),
+[`percentRank()`](https://andrisignorell.github.io/bedrock/reference/percentRank.md),
+[`rankX()`](https://andrisignorell.github.io/bedrock/reference/rankX.md),
+[`winsorize()`](https://andrisignorell.github.io/bedrock/reference/winsorize.md)
 
 ## Examples
 

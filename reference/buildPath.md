@@ -48,11 +48,11 @@ function in the `swissValet` package is useful for this purpose.
 ## See also
 
 Other file.path:
-[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
-[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
-[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
-[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md),
-[`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md)
+[`findDownload()`](https://andrisignorell.github.io/bedrock/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/bedrock/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isURL.md),
+[`splitPath()`](https://andrisignorell.github.io/bedrock/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/bedrock/reference/urlExists.md)
 
 ## Examples
 

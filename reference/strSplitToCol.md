@@ -71,9 +71,9 @@ generated for each element of `x`.
 ## See also
 
 Other string.transform:
-[`char-ascii-conversion`](https://andrisignorell.github.io/pharos/reference/char-ascii-conversion.md),
-[`mGsub()`](https://andrisignorell.github.io/pharos/reference/mGsub.md),
-[`strSplitToDummy()`](https://andrisignorell.github.io/pharos/reference/strSplitToDummy.md)
+[`char-ascii-conversion`](https://andrisignorell.github.io/bedrock/reference/char-ascii-conversion.md),
+[`mGsub()`](https://andrisignorell.github.io/bedrock/reference/mGsub.md),
+[`strSplitToDummy()`](https://andrisignorell.github.io/bedrock/reference/strSplitToDummy.md)
 
 ## Examples
 

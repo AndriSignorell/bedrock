@@ -38,7 +38,7 @@ appendEnum(
 - after:
 
   position after which the column is inserted (see
-  [`appendX()`](https://andrisignorell.github.io/pharos/reference/appendX.md));
+  [`appendX()`](https://andrisignorell.github.io/bedrock/reference/appendX.md));
   default `0L` prepends it.
 
 - colName:
@@ -55,9 +55,9 @@ appendEnum(
 [`append()`](https://rdrr.io/r/base/append.html)
 
 Other data.append:
-[`appendRowNames()`](https://andrisignorell.github.io/pharos/reference/appendRowNames.md),
-[`appendX()`](https://andrisignorell.github.io/pharos/reference/appendX.md),
-[`multMerge()`](https://andrisignorell.github.io/pharos/reference/multMerge.md)
+[`appendRowNames()`](https://andrisignorell.github.io/bedrock/reference/appendRowNames.md),
+[`appendX()`](https://andrisignorell.github.io/bedrock/reference/appendX.md),
+[`multMerge()`](https://andrisignorell.github.io/bedrock/reference/multMerge.md)
 
 ## Examples
 

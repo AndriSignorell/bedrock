@@ -55,11 +55,11 @@ apply.
 ## See also
 
 Other math.basic:
-[`closest()`](https://andrisignorell.github.io/pharos/reference/closest.md),
-[`crossProdN()`](https://andrisignorell.github.io/pharos/reference/crossProdN.md),
-[`dotProd()`](https://andrisignorell.github.io/pharos/reference/dotProd.md),
-[`roundTo()`](https://andrisignorell.github.io/pharos/reference/roundTo.md),
-[`unirootAll()`](https://andrisignorell.github.io/pharos/reference/unirootAll.md)
+[`closest()`](https://andrisignorell.github.io/bedrock/reference/closest.md),
+[`crossProdN()`](https://andrisignorell.github.io/bedrock/reference/crossProdN.md),
+[`dotProd()`](https://andrisignorell.github.io/bedrock/reference/dotProd.md),
+[`roundTo()`](https://andrisignorell.github.io/bedrock/reference/roundTo.md),
+[`unirootAll()`](https://andrisignorell.github.io/bedrock/reference/unirootAll.md)
 
 ## Examples
 

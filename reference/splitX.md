@@ -81,10 +81,10 @@ interaction (similar to `split(..., interaction(...))`).
 ## See also
 
 Other data.reshape:
-[`collapseTable()`](https://andrisignorell.github.io/pharos/reference/collapseTable.md),
-[`long-wide-reshape`](https://andrisignorell.github.io/pharos/reference/long-wide-reshape.md),
-[`splitAt()`](https://andrisignorell.github.io/pharos/reference/splitAt.md),
-[`untable()`](https://andrisignorell.github.io/pharos/reference/untable.md)
+[`collapseTable()`](https://andrisignorell.github.io/bedrock/reference/collapseTable.md),
+[`long-wide-reshape`](https://andrisignorell.github.io/bedrock/reference/long-wide-reshape.md),
+[`splitAt()`](https://andrisignorell.github.io/bedrock/reference/splitAt.md),
+[`untable()`](https://andrisignorell.github.io/bedrock/reference/untable.md)
 
 ## Examples
 

@@ -78,8 +78,8 @@ dropped silently although it was meant to change the result.
 [`seq()`](https://rdrr.io/r/base/seq.html)
 
 Other data.order:
-[`binaryTree()`](https://andrisignorell.github.io/pharos/reference/binaryTree.md),
-[`sortX()`](https://andrisignorell.github.io/pharos/reference/sortX.md)
+[`binaryTree()`](https://andrisignorell.github.io/bedrock/reference/binaryTree.md),
+[`sortX()`](https://andrisignorell.github.io/bedrock/reference/sortX.md)
 
 ## Examples
 

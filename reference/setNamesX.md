@@ -47,9 +47,9 @@ debug later on.
 [`setNames()`](https://rdrr.io/r/stats/setNames.html)
 
 Other label.attrs:
-[`label()`](https://andrisignorell.github.io/pharos/reference/Label.md),
-[`renameX()`](https://andrisignorell.github.io/pharos/reference/renameX.md),
-[`setAttr-removeAttr-keepAttr`](https://andrisignorell.github.io/pharos/reference/setAttr-removeAttr-keepAttr.md)
+[`label()`](https://andrisignorell.github.io/bedrock/reference/Label.md),
+[`renameX()`](https://andrisignorell.github.io/bedrock/reference/renameX.md),
+[`setAttr-removeAttr-keepAttr`](https://andrisignorell.github.io/bedrock/reference/setAttr-removeAttr-keepAttr.md)
 
 ## Examples
 

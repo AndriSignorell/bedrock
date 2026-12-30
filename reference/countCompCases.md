@@ -29,7 +29,7 @@ element `tab` contains the data for the single variables.
 [`na.omit()`](https://rdrr.io/r/stats/na.fail.html)
 
 Other data.missing:
-[`completeColumns()`](https://andrisignorell.github.io/pharos/reference/completeColumns.md)
+[`completeColumns()`](https://andrisignorell.github.io/bedrock/reference/completeColumns.md)
 
 ## Examples
 

@@ -19,7 +19,7 @@ permn(x, sorted = FALSE)
 - sorted:
 
   logical scalar. If `TRUE`, the result matrix is sorted using
-  [`sortX()`](https://andrisignorell.github.io/pharos/reference/sortX.md).
+  [`sortX()`](https://andrisignorell.github.io/bedrock/reference/sortX.md).
   Default is `FALSE`.
 
 ## Value
@@ -33,12 +33,12 @@ per row.
 [`factorial()`](https://rdrr.io/r/base/Special.html)
 
 Other combinatorics:
-[`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md),
-[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
-[`combSet()`](https://andrisignorell.github.io/pharos/reference/combSet.md),
-[`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md),
-[`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md),
-[`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md)
+[`combN()`](https://andrisignorell.github.io/bedrock/reference/combN.md),
+[`combPairs()`](https://andrisignorell.github.io/bedrock/reference/combPairs.md),
+[`combSet()`](https://andrisignorell.github.io/bedrock/reference/combSet.md),
+[`pairApply()`](https://andrisignorell.github.io/bedrock/reference/pairApply.md),
+[`randGroupSplit()`](https://andrisignorell.github.io/bedrock/reference/randGroupSplit.md),
+[`sampleX()`](https://andrisignorell.github.io/bedrock/reference/sampleX.md)
 
 ## Examples
 

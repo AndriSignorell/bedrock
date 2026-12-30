@@ -63,9 +63,9 @@ object of the same class as `x`.
 [`append()`](https://rdrr.io/r/base/append.html)
 
 Other data.append:
-[`appendEnum()`](https://andrisignorell.github.io/pharos/reference/appendEnum.md),
-[`appendRowNames()`](https://andrisignorell.github.io/pharos/reference/appendRowNames.md),
-[`multMerge()`](https://andrisignorell.github.io/pharos/reference/multMerge.md)
+[`appendEnum()`](https://andrisignorell.github.io/bedrock/reference/appendEnum.md),
+[`appendRowNames()`](https://andrisignorell.github.io/bedrock/reference/appendRowNames.md),
+[`multMerge()`](https://andrisignorell.github.io/bedrock/reference/multMerge.md)
 
 ## Examples
 

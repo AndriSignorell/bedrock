@@ -46,11 +46,11 @@ conjugate.
 [`crossprod()`](https://rdrr.io/r/base/crossprod.html)
 
 Other math.basic:
-[`closest()`](https://andrisignorell.github.io/pharos/reference/closest.md),
-[`crossProd()`](https://andrisignorell.github.io/pharos/reference/crossProd.md),
-[`crossProdN()`](https://andrisignorell.github.io/pharos/reference/crossProdN.md),
-[`roundTo()`](https://andrisignorell.github.io/pharos/reference/roundTo.md),
-[`unirootAll()`](https://andrisignorell.github.io/pharos/reference/unirootAll.md)
+[`closest()`](https://andrisignorell.github.io/bedrock/reference/closest.md),
+[`crossProd()`](https://andrisignorell.github.io/bedrock/reference/crossProd.md),
+[`crossProdN()`](https://andrisignorell.github.io/bedrock/reference/crossProdN.md),
+[`roundTo()`](https://andrisignorell.github.io/bedrock/reference/roundTo.md),
+[`unirootAll()`](https://andrisignorell.github.io/bedrock/reference/unirootAll.md)
 
 ## Examples
 

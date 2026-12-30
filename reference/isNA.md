@@ -38,10 +38,10 @@ in that it:
 ## See also
 
 Other vector.na:
-[`coalesceX()`](https://andrisignorell.github.io/pharos/reference/coalesceX.md),
-[`locf()`](https://andrisignorell.github.io/pharos/reference/locf.md),
-[`naIf()`](https://andrisignorell.github.io/pharos/reference/naIf.md),
-[`naReplace()`](https://andrisignorell.github.io/pharos/reference/naReplace.md)
+[`coalesceX()`](https://andrisignorell.github.io/bedrock/reference/coalesceX.md),
+[`locf()`](https://andrisignorell.github.io/bedrock/reference/locf.md),
+[`naIf()`](https://andrisignorell.github.io/bedrock/reference/naIf.md),
+[`naReplace()`](https://andrisignorell.github.io/bedrock/reference/naReplace.md)
 
 ## Examples
 

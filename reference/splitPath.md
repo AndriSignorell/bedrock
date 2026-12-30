@@ -78,11 +78,11 @@ returned as `NA`.
 [`tools::file_path_sans_ext()`](https://rdrr.io/r/tools/fileutils.html)
 
 Other file.path:
-[`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
-[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
-[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
-[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
-[`urlExists()`](https://andrisignorell.github.io/pharos/reference/urlExists.md)
+[`buildPath()`](https://andrisignorell.github.io/bedrock/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/bedrock/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/bedrock/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isURL.md),
+[`urlExists()`](https://andrisignorell.github.io/bedrock/reference/urlExists.md)
 
 ## Examples
 

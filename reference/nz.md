@@ -1,7 +1,7 @@
 # Extract Non-Zero Values
 
 Returns all non-zero elements of a vector. Zeroness is determined by
-[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
+[`isZero()`](https://andrisignorell.github.io/bedrock/reference/isZero.md),
 i.e. within a numerical tolerance.
 
 ## Usage
@@ -19,7 +19,7 @@ nz(x, tol = sqrt(.Machine$double.eps))
 - tol:
 
   tolerance passed to
-  [`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md).
+  [`isZero()`](https://andrisignorell.github.io/bedrock/reference/isZero.md).
 
 ## Value
 
@@ -31,10 +31,10 @@ a vector containing only the non-zero elements of `x`.
 
 ## See also
 
-[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md)
+[`isZero()`](https://andrisignorell.github.io/bedrock/reference/isZero.md)
 
 Other vector.utils:
-[`unwhich()`](https://andrisignorell.github.io/pharos/reference/unwhich.md)
+[`unwhich()`](https://andrisignorell.github.io/bedrock/reference/unwhich.md)
 
 ## Examples
 

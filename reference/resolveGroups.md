@@ -99,8 +99,8 @@ deparsed expression itself for a list.
 ## See also
 
 Other data.resolve:
-[`resolveContingency()`](https://andrisignorell.github.io/pharos/reference/resolveContingency.md),
-[`resolveFormula()`](https://andrisignorell.github.io/pharos/reference/resolveFormula.md)
+[`resolveContingency()`](https://andrisignorell.github.io/bedrock/reference/resolveContingency.md),
+[`resolveFormula()`](https://andrisignorell.github.io/bedrock/reference/resolveFormula.md)
 
 ## Examples
 

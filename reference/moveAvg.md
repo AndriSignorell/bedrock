@@ -109,8 +109,8 @@ this changes index positions).
 [`runmed()`](https://rdrr.io/r/stats/runmed.html)
 
 Other vector.window:
-[`midx()`](https://andrisignorell.github.io/pharos/reference/midx.md),
-[`quot()`](https://andrisignorell.github.io/pharos/reference/quot.md)
+[`midx()`](https://andrisignorell.github.io/bedrock/reference/midx.md),
+[`quot()`](https://andrisignorell.github.io/bedrock/reference/quot.md)
 
 ## Examples
 

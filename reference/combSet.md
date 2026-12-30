@@ -65,12 +65,12 @@ independently for each value of `m`.
 `vignette("Combinatorics")`
 
 Other combinatorics:
-[`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md),
-[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
-[`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md),
-[`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md),
-[`randGroupSplit()`](https://andrisignorell.github.io/pharos/reference/randGroupSplit.md),
-[`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md)
+[`combN()`](https://andrisignorell.github.io/bedrock/reference/combN.md),
+[`combPairs()`](https://andrisignorell.github.io/bedrock/reference/combPairs.md),
+[`pairApply()`](https://andrisignorell.github.io/bedrock/reference/pairApply.md),
+[`permn()`](https://andrisignorell.github.io/bedrock/reference/permn.md),
+[`randGroupSplit()`](https://andrisignorell.github.io/bedrock/reference/randGroupSplit.md),
+[`sampleX()`](https://andrisignorell.github.io/bedrock/reference/sampleX.md)
 
 ## Examples
 

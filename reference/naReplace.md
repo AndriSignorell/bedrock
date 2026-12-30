@@ -37,10 +37,10 @@ an existing level, the missing values are simply filled with it.
 ## See also
 
 Other vector.na:
-[`coalesceX()`](https://andrisignorell.github.io/pharos/reference/coalesceX.md),
-[`isNA()`](https://andrisignorell.github.io/pharos/reference/isNA.md),
-[`locf()`](https://andrisignorell.github.io/pharos/reference/locf.md),
-[`naIf()`](https://andrisignorell.github.io/pharos/reference/naIf.md)
+[`coalesceX()`](https://andrisignorell.github.io/bedrock/reference/coalesceX.md),
+[`isNA()`](https://andrisignorell.github.io/bedrock/reference/isNA.md),
+[`locf()`](https://andrisignorell.github.io/bedrock/reference/locf.md),
+[`naIf()`](https://andrisignorell.github.io/bedrock/reference/naIf.md)
 
 ## Examples
 

@@ -50,7 +50,7 @@ function returns `NULL`.
 ## See also
 
 Other label.import:
-[`openDataObject()`](https://andrisignorell.github.io/pharos/reference/openDataObject.md)
+[`openDataObject()`](https://andrisignorell.github.io/bedrock/reference/openDataObject.md)
 
 ## Examples
 

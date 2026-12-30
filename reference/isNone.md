@@ -38,18 +38,18 @@ missing-value policy.
 
 ## See also
 
-[`callIf()`](https://andrisignorell.github.io/pharos/reference/callIf.md),
+[`callIf()`](https://andrisignorell.github.io/bedrock/reference/callIf.md),
 which applies the same pattern when calling a drawing function.
 
 Other data.predicate:
-[`flags()`](https://andrisignorell.github.io/pharos/reference/flags.md),
-[`isDichotomous()`](https://andrisignorell.github.io/pharos/reference/isDichotomous.md),
-[`isEuclid()`](https://andrisignorell.github.io/pharos/reference/isEuclid.md),
-[`isLowCardinality()`](https://andrisignorell.github.io/pharos/reference/isLowCardinality.md),
-[`isNumeric()`](https://andrisignorell.github.io/pharos/reference/isNumeric.md),
-[`isWholeLike()`](https://andrisignorell.github.io/pharos/reference/isWholeLike.md),
-[`isZero()`](https://andrisignorell.github.io/pharos/reference/isZero.md),
-[`nUnique()`](https://andrisignorell.github.io/pharos/reference/nunique.md)
+[`flags()`](https://andrisignorell.github.io/bedrock/reference/flags.md),
+[`isDichotomous()`](https://andrisignorell.github.io/bedrock/reference/isDichotomous.md),
+[`isEuclid()`](https://andrisignorell.github.io/bedrock/reference/isEuclid.md),
+[`isLowCardinality()`](https://andrisignorell.github.io/bedrock/reference/isLowCardinality.md),
+[`isNumeric()`](https://andrisignorell.github.io/bedrock/reference/isNumeric.md),
+[`isWholeLike()`](https://andrisignorell.github.io/bedrock/reference/isWholeLike.md),
+[`isZero()`](https://andrisignorell.github.io/bedrock/reference/isZero.md),
+[`nUnique()`](https://andrisignorell.github.io/bedrock/reference/nunique.md)
 
 ## Examples
 

@@ -42,10 +42,10 @@ categorical data.
 ## See also
 
 Other datasets:
-[`Pizza`](https://andrisignorell.github.io/pharos/reference/Pizza.md),
-[`Roulette`](https://andrisignorell.github.io/pharos/reference/roulette.md),
-[`Tarot`](https://andrisignorell.github.io/pharos/reference/tarot.md),
-[`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md)
+[`Pizza`](https://andrisignorell.github.io/bedrock/reference/Pizza.md),
+[`Roulette`](https://andrisignorell.github.io/bedrock/reference/roulette.md),
+[`Tarot`](https://andrisignorell.github.io/bedrock/reference/tarot.md),
+[`readCourseData()`](https://andrisignorell.github.io/bedrock/reference/readCourseData.md)
 
 ## Examples
 

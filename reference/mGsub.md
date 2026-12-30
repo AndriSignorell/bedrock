@@ -38,13 +38,13 @@ shorter one consumes its characters before the longer one is considered.
 
 ## See also
 
-[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md)
+[`mReplace()`](https://andrisignorell.github.io/bedrock/reference/mReplace.md)
 for exact whole-element replacement.
 
 Other string.transform:
-[`char-ascii-conversion`](https://andrisignorell.github.io/pharos/reference/char-ascii-conversion.md),
-[`strSplitToCol()`](https://andrisignorell.github.io/pharos/reference/strSplitToCol.md),
-[`strSplitToDummy()`](https://andrisignorell.github.io/pharos/reference/strSplitToDummy.md)
+[`char-ascii-conversion`](https://andrisignorell.github.io/bedrock/reference/char-ascii-conversion.md),
+[`strSplitToCol()`](https://andrisignorell.github.io/bedrock/reference/strSplitToCol.md),
+[`strSplitToDummy()`](https://andrisignorell.github.io/bedrock/reference/strSplitToDummy.md)
 
 ## Examples
 

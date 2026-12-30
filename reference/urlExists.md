@@ -45,11 +45,11 @@ function returns `FALSE` and stores the error message as an attribute.
 ## See also
 
 Other file.path:
-[`buildPath()`](https://andrisignorell.github.io/pharos/reference/buildPath.md),
-[`findDownload()`](https://andrisignorell.github.io/pharos/reference/findDownload.md),
-[`isFilePath()`](https://andrisignorell.github.io/pharos/reference/isFilePath.md),
-[`isUrl()`](https://andrisignorell.github.io/pharos/reference/isURL.md),
-[`splitPath()`](https://andrisignorell.github.io/pharos/reference/splitPath.md)
+[`buildPath()`](https://andrisignorell.github.io/bedrock/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/bedrock/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/bedrock/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isURL.md),
+[`splitPath()`](https://andrisignorell.github.io/bedrock/reference/splitPath.md)
 
 ## Examples
 

@@ -32,8 +32,8 @@ classes.
 ## See also
 
 Other data.coerce:
-[`toBaseR()`](https://andrisignorell.github.io/pharos/reference/toBaseR.md),
-[`type-aliases`](https://andrisignorell.github.io/pharos/reference/type-aliases.md)
+[`toBaseR()`](https://andrisignorell.github.io/bedrock/reference/toBaseR.md),
+[`type-aliases`](https://andrisignorell.github.io/bedrock/reference/type-aliases.md)
 
 ## Examples
 

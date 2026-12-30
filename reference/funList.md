@@ -43,12 +43,12 @@ Language*. Wadsworth & Brooks/Cole.
 [`getNamespaceExports()`](https://rdrr.io/r/base/ns-reflect.html)
 
 Other pkg.funinfo:
-[`auditNames()`](https://andrisignorell.github.io/pharos/reference/auditNames.md),
-[`funArgs()`](https://andrisignorell.github.io/pharos/reference/funArgs.md),
-[`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
-[`funKeywords()`](https://andrisignorell.github.io/pharos/reference/funKeywords.md),
-[`rdLabels()`](https://andrisignorell.github.io/pharos/reference/rdLabels.md),
-[`rdTitle()`](https://andrisignorell.github.io/pharos/reference/rdTitle.md)
+[`auditNames()`](https://andrisignorell.github.io/bedrock/reference/auditNames.md),
+[`funArgs()`](https://andrisignorell.github.io/bedrock/reference/funArgs.md),
+[`funCalls()`](https://andrisignorell.github.io/bedrock/reference/funCalls.md),
+[`funKeywords()`](https://andrisignorell.github.io/bedrock/reference/funKeywords.md),
+[`rdLabels()`](https://andrisignorell.github.io/bedrock/reference/rdLabels.md),
+[`rdTitle()`](https://andrisignorell.github.io/bedrock/reference/rdTitle.md)
 
 ## Examples
 
@@ -79,37 +79,38 @@ funList("bedrock")
 #>  [64] "factorize"              "fibonacci"              "findDownload"          
 #>  [67] "flags"                  "frac"                   "funArgs"               
 #>  [70] "funCalls"               "funKeywords"            "funList"               
-#>  [73] "getConcepts"            "getDotsArg"             "groupApply"            
-#>  [76] "hexToDec"               "int"                    "isDichotomous"         
-#>  [79] "isEuclid"               "isFilePath"             "isLowCardinality"      
-#>  [82] "isNA"                   "isNone"                 "isNumeric"             
-#>  [85] "isOdd"                  "isPrime"                "isUrl"                 
-#>  [88] "isWholeLike"            "isZero"                 "keepAttr"              
-#>  [91] "label"                  "label<-"                "linScale"              
-#>  [94] "locf"                   "logit"                  "logitInv"              
-#>  [97] "mGsub"                  "mReplace"               "maxDec"                
-#> [100] "mergeArgs"              "midx"                   "moveAvg"               
-#> [103] "multMerge"              "nDec"                   "nUnique"               
-#> [106] "naIf"                   "naReplace"              "nchr"                  
-#> [109] "nf"                     "num"                    "nz"                    
-#> [112] "octToDec"               "openDataObject"         "overlapSize"           
-#> [115] "overlaps"               "pairApply"              "parseSasDatalines"     
-#> [118] "parseTable"             "pdfManual"              "peekFile"              
-#> [121] "percentRank"            "permn"                  "prec"                  
-#> [124] "primes"                 "printCharMatrix"        "ptInPoly"              
-#> [127] "quot"                   "rBetaShape"             "rSum21"                
-#> [130] "randGroupSplit"         "rankX"                  "rdLabels"              
-#> [133] "rdTitle"                "readCourseData"         "readDownload"          
-#> [136] "recodeX"                "recycle"                "removeAttr"            
-#> [139] "renameX"                "resolveContingency"     "resolveFormula"        
-#> [142] "resolveFormulaFromCall" "resolveGroups"          "revCode"               
-#> [145] "revX"                   "romanToInt"             "roundTo"               
-#> [148] "sampleX"                "setAttr"                "setLength"             
-#> [151] "setNamesX"              "sortX"                  "splitAt"               
-#> [154] "splitPath"              "splitX"                 "strSplitToCol"         
-#> [157] "strSplitToDummy"        "strX"                   "stringsAsFactors"      
-#> [160] "toBaseR"                "toLong"                 "toWide"                
-#> [163] "trim"                   "unirootAll"             "untable"               
-#> [166] "unwhich"                "urlExists"              "vRot"                  
-#> [169] "vShift"                 "winsorize"              "withSeed"              
+#>  [73] "generatePassword"       "getConcepts"            "getDotsArg"            
+#>  [76] "groupApply"             "hexToDec"               "int"                   
+#>  [79] "isDichotomous"          "isEuclid"               "isFilePath"            
+#>  [82] "isLowCardinality"       "isNA"                   "isNone"                
+#>  [85] "isNumeric"              "isOdd"                  "isPrime"               
+#>  [88] "isUrl"                  "isWholeLike"            "isZero"                
+#>  [91] "keepAttr"               "label"                  "label<-"               
+#>  [94] "linScale"               "locf"                   "logit"                 
+#>  [97] "logitInv"               "mGsub"                  "mReplace"              
+#> [100] "maxDec"                 "mergeArgs"              "midx"                  
+#> [103] "moveAvg"                "multMerge"              "nDec"                  
+#> [106] "nUnique"                "naIf"                   "naReplace"             
+#> [109] "nchr"                   "nf"                     "num"                   
+#> [112] "nz"                     "octToDec"               "openDataObject"        
+#> [115] "overlapSize"            "overlaps"               "pairApply"             
+#> [118] "parseSasDatalines"      "parseTable"             "pdfManual"             
+#> [121] "peekFile"               "percentRank"            "permn"                 
+#> [124] "prec"                   "primes"                 "printCharMatrix"       
+#> [127] "ptInPoly"               "quot"                   "rBetaShape"            
+#> [130] "rSum21"                 "randGroupSplit"         "rankX"                 
+#> [133] "rdLabels"               "rdTitle"                "readCourseData"        
+#> [136] "readDownload"           "recodeX"                "recycle"               
+#> [139] "removeAttr"             "renameX"                "resolveContingency"    
+#> [142] "resolveFormula"         "resolveFormulaFromCall" "resolveGroups"         
+#> [145] "revCode"                "revX"                   "romanToInt"            
+#> [148] "roundTo"                "sampleX"                "setAttr"               
+#> [151] "setLength"              "setNamesX"              "sortX"                 
+#> [154] "splitAt"                "splitPath"              "splitX"                
+#> [157] "strSplitToCol"          "strSplitToDummy"        "strX"                  
+#> [160] "stringsAsFactors"       "toBaseR"                "toLong"                
+#> [163] "toWide"                 "trim"                   "unirootAll"            
+#> [166] "untable"                "unwhich"                "urlExists"             
+#> [169] "vRot"                   "vShift"                 "winsorize"             
+#> [172] "withSeed"              
 ```

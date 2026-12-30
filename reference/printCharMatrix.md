@@ -83,7 +83,7 @@ in packages.
 ## See also
 
 Other data.print:
-[`columnWrap()`](https://andrisignorell.github.io/pharos/reference/columnWrap.md)
+[`columnWrap()`](https://andrisignorell.github.io/bedrock/reference/columnWrap.md)
 
 ## Examples
 

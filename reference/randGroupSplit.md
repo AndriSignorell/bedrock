@@ -38,12 +38,12 @@ reproducible with [`set.seed()`](https://rdrr.io/r/base/Random.html).
 ## See also
 
 Other combinatorics:
-[`combN()`](https://andrisignorell.github.io/pharos/reference/combN.md),
-[`combPairs()`](https://andrisignorell.github.io/pharos/reference/combPairs.md),
-[`combSet()`](https://andrisignorell.github.io/pharos/reference/combSet.md),
-[`pairApply()`](https://andrisignorell.github.io/pharos/reference/pairApply.md),
-[`permn()`](https://andrisignorell.github.io/pharos/reference/permn.md),
-[`sampleX()`](https://andrisignorell.github.io/pharos/reference/sampleX.md)
+[`combN()`](https://andrisignorell.github.io/bedrock/reference/combN.md),
+[`combPairs()`](https://andrisignorell.github.io/bedrock/reference/combPairs.md),
+[`combSet()`](https://andrisignorell.github.io/bedrock/reference/combSet.md),
+[`pairApply()`](https://andrisignorell.github.io/bedrock/reference/pairApply.md),
+[`permn()`](https://andrisignorell.github.io/bedrock/reference/permn.md),
+[`sampleX()`](https://andrisignorell.github.io/bedrock/reference/sampleX.md)
 
 ## Examples
 

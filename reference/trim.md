@@ -49,9 +49,9 @@ This function is basically an excerpt from the base function
 ## See also
 
 Other vector.reshape:
-[`setLength()`](https://andrisignorell.github.io/pharos/reference/setLength.md),
-[`vRot()`](https://andrisignorell.github.io/pharos/reference/vRot.md),
-[`vShift()`](https://andrisignorell.github.io/pharos/reference/vShift.md)
+[`setLength()`](https://andrisignorell.github.io/bedrock/reference/setLength.md),
+[`vRot()`](https://andrisignorell.github.io/bedrock/reference/vRot.md),
+[`vShift()`](https://andrisignorell.github.io/bedrock/reference/vShift.md)
 
 ## Examples
 

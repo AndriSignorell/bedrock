@@ -70,10 +70,10 @@ occurrence of each value in the mapping vector.
 ## See also
 
 Other data.reshape:
-[`long-wide-reshape`](https://andrisignorell.github.io/pharos/reference/long-wide-reshape.md),
-[`splitAt()`](https://andrisignorell.github.io/pharos/reference/splitAt.md),
-[`splitX()`](https://andrisignorell.github.io/pharos/reference/splitX.md),
-[`untable()`](https://andrisignorell.github.io/pharos/reference/untable.md)
+[`long-wide-reshape`](https://andrisignorell.github.io/bedrock/reference/long-wide-reshape.md),
+[`splitAt()`](https://andrisignorell.github.io/bedrock/reference/splitAt.md),
+[`splitX()`](https://andrisignorell.github.io/bedrock/reference/splitX.md),
+[`untable()`](https://andrisignorell.github.io/bedrock/reference/untable.md)
 
 ## Examples
 

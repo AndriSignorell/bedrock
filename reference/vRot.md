@@ -31,9 +31,9 @@ the other.
 ## See also
 
 Other vector.reshape:
-[`setLength()`](https://andrisignorell.github.io/pharos/reference/setLength.md),
-[`trim()`](https://andrisignorell.github.io/pharos/reference/trim.md),
-[`vShift()`](https://andrisignorell.github.io/pharos/reference/vShift.md)
+[`setLength()`](https://andrisignorell.github.io/bedrock/reference/setLength.md),
+[`trim()`](https://andrisignorell.github.io/bedrock/reference/trim.md),
+[`vShift()`](https://andrisignorell.github.io/bedrock/reference/vShift.md)
 
 ## Examples
 

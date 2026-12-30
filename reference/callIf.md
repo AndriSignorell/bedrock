@@ -71,10 +71,10 @@ explicit `NULL` can be used to reset an argument).
 ## See also
 
 Other pkg.args:
-[`extractArgs()`](https://andrisignorell.github.io/pharos/reference/extractArgs.md),
-[`getDotsArg()`](https://andrisignorell.github.io/pharos/reference/getDotsArg.md),
-[`mergeArgs()`](https://andrisignorell.github.io/pharos/reference/mergeArgs.md),
-[`recycle()`](https://andrisignorell.github.io/pharos/reference/recycle.md)
+[`extractArgs()`](https://andrisignorell.github.io/bedrock/reference/extractArgs.md),
+[`getDotsArg()`](https://andrisignorell.github.io/bedrock/reference/getDotsArg.md),
+[`mergeArgs()`](https://andrisignorell.github.io/bedrock/reference/mergeArgs.md),
+[`recycle()`](https://andrisignorell.github.io/bedrock/reference/recycle.md)
 
 ## Examples
 

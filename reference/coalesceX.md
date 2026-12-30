@@ -50,10 +50,10 @@ data structure.
 [`is.finite()`](https://rdrr.io/r/base/is.finite.html)
 
 Other vector.na:
-[`isNA()`](https://andrisignorell.github.io/pharos/reference/isNA.md),
-[`locf()`](https://andrisignorell.github.io/pharos/reference/locf.md),
-[`naIf()`](https://andrisignorell.github.io/pharos/reference/naIf.md),
-[`naReplace()`](https://andrisignorell.github.io/pharos/reference/naReplace.md)
+[`isNA()`](https://andrisignorell.github.io/bedrock/reference/isNA.md),
+[`locf()`](https://andrisignorell.github.io/bedrock/reference/locf.md),
+[`naIf()`](https://andrisignorell.github.io/bedrock/reference/naIf.md),
+[`naReplace()`](https://andrisignorell.github.io/bedrock/reference/naReplace.md)
 
 ## Examples
 

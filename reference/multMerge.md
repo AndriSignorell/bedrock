@@ -48,9 +48,9 @@ The result has the row names resulting from the merge.
 [`merge()`](https://rdrr.io/r/base/merge.html)
 
 Other data.append:
-[`appendEnum()`](https://andrisignorell.github.io/pharos/reference/appendEnum.md),
-[`appendRowNames()`](https://andrisignorell.github.io/pharos/reference/appendRowNames.md),
-[`appendX()`](https://andrisignorell.github.io/pharos/reference/appendX.md)
+[`appendEnum()`](https://andrisignorell.github.io/bedrock/reference/appendEnum.md),
+[`appendRowNames()`](https://andrisignorell.github.io/bedrock/reference/appendRowNames.md),
+[`appendX()`](https://andrisignorell.github.io/bedrock/reference/appendX.md)
 
 ## Examples
 

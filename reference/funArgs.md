@@ -56,12 +56,12 @@ depending on `output`:
 [`args()`](https://rdrr.io/r/base/args.html)
 
 Other pkg.funinfo:
-[`auditNames()`](https://andrisignorell.github.io/pharos/reference/auditNames.md),
-[`funCalls()`](https://andrisignorell.github.io/pharos/reference/funCalls.md),
-[`funKeywords()`](https://andrisignorell.github.io/pharos/reference/funKeywords.md),
-[`funList()`](https://andrisignorell.github.io/pharos/reference/funList.md),
-[`rdLabels()`](https://andrisignorell.github.io/pharos/reference/rdLabels.md),
-[`rdTitle()`](https://andrisignorell.github.io/pharos/reference/rdTitle.md)
+[`auditNames()`](https://andrisignorell.github.io/bedrock/reference/auditNames.md),
+[`funCalls()`](https://andrisignorell.github.io/bedrock/reference/funCalls.md),
+[`funKeywords()`](https://andrisignorell.github.io/bedrock/reference/funKeywords.md),
+[`funList()`](https://andrisignorell.github.io/bedrock/reference/funList.md),
+[`rdLabels()`](https://andrisignorell.github.io/bedrock/reference/rdLabels.md),
+[`rdTitle()`](https://andrisignorell.github.io/bedrock/reference/rdTitle.md)
 
 ## Examples
 

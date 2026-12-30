@@ -39,9 +39,9 @@ matrix.
 [`append()`](https://rdrr.io/r/base/append.html)
 
 Other data.append:
-[`appendEnum()`](https://andrisignorell.github.io/pharos/reference/appendEnum.md),
-[`appendX()`](https://andrisignorell.github.io/pharos/reference/appendX.md),
-[`multMerge()`](https://andrisignorell.github.io/pharos/reference/multMerge.md)
+[`appendEnum()`](https://andrisignorell.github.io/bedrock/reference/appendEnum.md),
+[`appendX()`](https://andrisignorell.github.io/bedrock/reference/appendX.md),
+[`multMerge()`](https://andrisignorell.github.io/bedrock/reference/multMerge.md)
 
 ## Examples
 

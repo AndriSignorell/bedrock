@@ -47,7 +47,7 @@ Internally, the function uses
 [`complete.cases()`](https://rdrr.io/r/stats/complete.cases.html)
 
 Other data.missing:
-[`countCompCases()`](https://andrisignorell.github.io/pharos/reference/countCompCases.md)
+[`countCompCases()`](https://andrisignorell.github.io/bedrock/reference/countCompCases.md)
 
 ## Examples
 

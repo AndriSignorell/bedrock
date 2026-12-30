@@ -157,10 +157,10 @@ zur deskriptiven und induktiven Statistik* Springer, Berlin Heidelberg.
 ## See also
 
 Other datasets:
-[`Cards`](https://andrisignorell.github.io/pharos/reference/cards.md),
-[`Roulette`](https://andrisignorell.github.io/pharos/reference/roulette.md),
-[`Tarot`](https://andrisignorell.github.io/pharos/reference/tarot.md),
-[`readCourseData()`](https://andrisignorell.github.io/pharos/reference/readCourseData.md)
+[`Cards`](https://andrisignorell.github.io/bedrock/reference/cards.md),
+[`Roulette`](https://andrisignorell.github.io/bedrock/reference/roulette.md),
+[`Tarot`](https://andrisignorell.github.io/bedrock/reference/tarot.md),
+[`readCourseData()`](https://andrisignorell.github.io/bedrock/reference/readCourseData.md)
 
 ## Examples
 

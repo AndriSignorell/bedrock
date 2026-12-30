@@ -37,13 +37,13 @@ divisors can be determined with the function
 ## See also
 
 Other number.theory:
-[`GCD-LCM`](https://andrisignorell.github.io/pharos/reference/GCD-LCM.md),
-[`digitSum()`](https://andrisignorell.github.io/pharos/reference/digitSum.md),
-[`factorize()`](https://andrisignorell.github.io/pharos/reference/factorize.md),
-[`fibonacci()`](https://andrisignorell.github.io/pharos/reference/fibonacci.md),
-[`isOdd()`](https://andrisignorell.github.io/pharos/reference/isOdd.md),
-[`isPrime()`](https://andrisignorell.github.io/pharos/reference/isPrime.md),
-[`primes()`](https://andrisignorell.github.io/pharos/reference/primes.md)
+[`GCD-LCM`](https://andrisignorell.github.io/bedrock/reference/GCD-LCM.md),
+[`digitSum()`](https://andrisignorell.github.io/bedrock/reference/digitSum.md),
+[`factorize()`](https://andrisignorell.github.io/bedrock/reference/factorize.md),
+[`fibonacci()`](https://andrisignorell.github.io/bedrock/reference/fibonacci.md),
+[`isOdd()`](https://andrisignorell.github.io/bedrock/reference/isOdd.md),
+[`isPrime()`](https://andrisignorell.github.io/bedrock/reference/isPrime.md),
+[`primes()`](https://andrisignorell.github.io/bedrock/reference/primes.md)
 
 ## Examples
 

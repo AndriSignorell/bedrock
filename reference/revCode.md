@@ -51,14 +51,14 @@ A warning is issued if values of `x` lie outside an explicitly provided
 ## See also
 
 Other data.recode:
-[`asBinary()`](https://andrisignorell.github.io/pharos/reference/asBinary.md),
-[`caseWhen()`](https://andrisignorell.github.io/pharos/reference/caseWhen.md),
-[`combLevels()`](https://andrisignorell.github.io/pharos/reference/combLevels.md),
-[`dummy()`](https://andrisignorell.github.io/pharos/reference/dummy.md),
-[`mReplace()`](https://andrisignorell.github.io/pharos/reference/mReplace.md),
-[`nf()`](https://andrisignorell.github.io/pharos/reference/nf.md),
-[`recodeX()`](https://andrisignorell.github.io/pharos/reference/recodeX.md),
-[`stringsAsFactors()`](https://andrisignorell.github.io/pharos/reference/stringsAsFactors.md)
+[`asBinary()`](https://andrisignorell.github.io/bedrock/reference/asBinary.md),
+[`caseWhen()`](https://andrisignorell.github.io/bedrock/reference/caseWhen.md),
+[`combLevels()`](https://andrisignorell.github.io/bedrock/reference/combLevels.md),
+[`dummy()`](https://andrisignorell.github.io/bedrock/reference/dummy.md),
+[`mReplace()`](https://andrisignorell.github.io/bedrock/reference/mReplace.md),
+[`nf()`](https://andrisignorell.github.io/bedrock/reference/nf.md),
+[`recodeX()`](https://andrisignorell.github.io/bedrock/reference/recodeX.md),
+[`stringsAsFactors()`](https://andrisignorell.github.io/bedrock/reference/stringsAsFactors.md)
 
 ## Examples
 
