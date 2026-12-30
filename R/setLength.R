@@ -29,6 +29,17 @@ setLength <- function(x, n, fill = NA) {
   if (length(n) != 1L || is.na(n) || n %% 1 != 0 || n < 0)
     stop("'n' must be a single non-negative whole number.")
 
-  head(c(x, rep(fill, max(0, n - length(x)))), n)
+  len <- length(x)
+  if (n <= len)
+    return(head(x, n))
+
+  # extend by index, so that factors and dates keep their class
+  nms   <- names(x)
+  added <- seq.int(len + 1, n)
+  x     <- x[seq_len(n)]
+  x[added] <- fill
+  if (!is.null(nms))
+    names(x)[added] <- ""
+  x
 }
 

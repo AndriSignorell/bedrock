@@ -102,7 +102,7 @@ combSet <- function(x,
       res <- as.matrix(
         do.call(
           expand.grid,
-          as.list(as.data.frame(replicate(m, x)))
+          c(rep(list(x), m), list(stringsAsFactors = FALSE))
         )
       )
 
@@ -120,17 +120,20 @@ combSet <- function(x,
 
     } else {
 
+      # combine positions, not values: combn(5, m) would mean 1:5
+      idx <- combn(seq_along(x), m)
+
       if (ordered) {
 
         # permn() returns a matrix directly
         res <- do.call(
           rbind,
-          combn(x, m = m, FUN = permn, simplify = FALSE)
+          lapply(seq_len(ncol(idx)), function(j) permn(x[idx[, j]]))
         )
 
       } else {
 
-        res <- t(combn(x, m))
+        res <- matrix(x[idx], ncol = m, byrow = TRUE)
       }
     }
   }

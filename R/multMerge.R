@@ -84,7 +84,8 @@ multMerge <- function(..., all.x = TRUE, all.y = TRUE, by = NULL) {
             all.y  = all.y,
             sort   = FALSE),
     lapply(lst, function(x)
-      data.frame(.mmKey = row.names(x), x, stringsAsFactors = FALSE)
+      data.frame(.mmKey = row.names(x), x, check.names = FALSE,
+                 stringsAsFactors = FALSE)
     ))
   rownames(res) <- res$.mmKey
   res$.mmKey <- NULL
@@ -104,7 +105,7 @@ multMerge <- function(..., all.x = TRUE, all.y = TRUE, by = NULL) {
   
   if (!is.null(by)) {
     # restore key column and remove rownames
-    res <- data.frame(row.names(res), res)
+    res <- data.frame(row.names(res), res, check.names = FALSE)
     colnames(res)[1] <- by
     rownames(res) <- NULL
   }

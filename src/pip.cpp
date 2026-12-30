@@ -42,6 +42,17 @@ IntegerVector pip_cpp(NumericVector ptx,
     
     double x = ptx[ii];
     double y = pty[ii];
+
+    // a missing point has no position; an infinite one is always outside
+    if (ISNAN(x) || ISNAN(y)) {
+      out[ii] = NA_INTEGER;
+      continue;
+    }
+    if (!R_FINITE(x) || !R_FINITE(y)) {
+      out[ii] = 0;
+      continue;
+    }
+
     double angle = 0.0;
     bool on_border = false;
     

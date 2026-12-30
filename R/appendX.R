@@ -151,7 +151,8 @@ appendX.data.frame <- function(x, values, after = NULL,
       names(values) <- colnames(x)
     }
 
-    values <- as.data.frame(values, stringsAsFactors = FALSE)
+    values <- as.data.frame(values, optional = TRUE,
+                            stringsAsFactors = FALSE)
 
     if (!is.null(newNames))
       rownames(values) <- newNames
@@ -181,7 +182,8 @@ appendX.data.frame <- function(x, values, after = NULL,
     else if (!is.null(newNames))
       names(values) <- newNames
 
-    values <- as.data.frame(values, stringsAsFactors = FALSE)
+    values <- as.data.frame(values, optional = TRUE,
+                            stringsAsFactors = FALSE)
 
     # cbind (instead of append) preserves the data.frame class and row names
     if (after == 0) {

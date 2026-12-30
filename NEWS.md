@@ -1,3 +1,28 @@
+# bedrock 0.1.32
+
+**New**
+
+* `generatePassword()` creates a cryptographically secure alphanumeric
+  password (since 0.1.31, needs 'openssl').
+
+**Bug fixes**
+
+* `locf()` keeps the class of dates and date-times, also in the columns of a
+  data frame; they were returned as numbers.
+* `mGsub()` returned garbled text when a pattern contained a digit that also
+  occurs in the internal tokens.
+* `ptInPoly()` returns `NA` for points with a missing coordinate instead of
+  reporting them as inside. Non-finite polygon vertices are an error.
+* `flags()` and `sortX()` work on tibbles; `flags()` returned every column.
+* `sortX(method = "mixed")` compares numbers numerically when other elements
+  have text in the same position ("9" < "10" < "a").
+* `combSet()` treats a single number as one element, not as `1:x`, and returns
+  the right shape for a single element with `replace = TRUE`.
+* `setLength()` keeps the class of factors when extending them.
+* `appendX()` and `multMerge()` keep non-syntactic column names; appending a
+  row to a data frame with such names failed.
+* `quot()` returns a valid series for `ts` input.
+
 # bedrock 0.1.29
 
 **Bug fixes** (from an external review of 0.1.28)

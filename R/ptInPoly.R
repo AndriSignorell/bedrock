@@ -18,6 +18,7 @@
 #'   \item{0}{point is outside the polygon.}
 #'   \item{1}{point is inside the polygon or on its boundary.}
 #' }
+#' Points with a missing coordinate yield `NA`.
 #'
 #' @details
 #' - The polygon is implicitly closed (last vertex connects to the first).
@@ -62,6 +63,9 @@ ptInPoly <- function(x, y, polyX, polyY) {
   polyX <- as.numeric(polyX)
   polyY <- as.numeric(polyY)
   
+  if (!all(is.finite(polyX)) || !all(is.finite(polyY)))
+    stop("polyX and polyY must contain finite values only")
+
   # Call C++ implementation
   pip_cpp(x, y, polyX, polyY)
 }

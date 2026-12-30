@@ -240,6 +240,8 @@ importFrom(stats,
   quantile,
   relevel,
   runif,
+  ts,
+  tsp,
   uniroot,
   xtabs
 )

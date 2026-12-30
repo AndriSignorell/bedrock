@@ -41,7 +41,8 @@ mGsub <- function(x, patterns, replacements) {
     stop("'patterns' and 'replacements' must have the same length")
 
   # temporary unique tokens
-  tokens <- paste0("\u0001", seq_along(patterns), "\u0001")
+  # tokens are free of digits: a pattern such as "1" must not hit them
+  tokens <- paste0("\u0001", strrep("\u0002", seq_along(patterns)), "\u0003")
 
   # step 1: patterns -> tokens
   for (i in seq_along(patterns)) {

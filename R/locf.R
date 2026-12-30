@@ -74,6 +74,9 @@ locf <- function(x) {
   # rep(x[!is.na(x)], diff(c(which(!is.na(x)), length(x)+1)))
 
   ok <- !is.na(x)
-  rep(c(NA, x[ok]), diff(c(1L, which(ok), length(x) + 1L)))
+  # index into x instead of c(NA, x[ok]), which would drop the class of
+  # dates and date-times
+  x[] <- x[c(NA_integer_, which(ok))[cumsum(ok) + 1L]]
+  x
 
 }

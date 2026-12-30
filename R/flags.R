@@ -71,7 +71,7 @@ flags <- function(x, strict = FALSE, na.rm = FALSE,
     seq_len(ncol(x)),
     function(i)
       isDichotomous(
-        x[, i],
+        if (is.data.frame(x)) x[[i]] else x[, i],
         strict = strict,
         na.rm = na.rm
       ),

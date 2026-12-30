@@ -254,27 +254,21 @@ sortX.data.frame <- function(x,
       p
     })
 
-    # Build one sort key per token position
-    cols <- vector("list", max_len)
+    # Two sort keys per token position: the number, then the text. A padded
+    # slot comes first ("A" < "A1"), then numbers in numeric order, then text.
+    cols <- vector("list", 2L * max_len)
 
     for (j in seq_len(max_len)) {
       col <- lapply(parsed, function(p) p[[j]])
 
-      if (all(vapply(col,
-                     function(v) is.null(v) || (length(v) == 1L && is.numeric(v)),
-                     logical(1)))) {
-        # Numeric key; padded slots get -Inf so that shorter strings sort
-        # before longer ones with the same prefix ("A" < "A1")
-        cols[[j]] <- vapply(col,
-                            function(v) if (is.null(v)) -Inf else v,
-                            numeric(1))
-      } else {
-        # Text (or mixed) key; padded slots become "", which sorts first
-        cols[[j]] <- vapply(col,
-                            function(v) if (is.null(v)) ""
-                                        else as.character(v),
-                            character(1))
-      }
+      cols[[2L * j - 1L]] <- vapply(col,
+                                    function(v) if (is.null(v)) -Inf
+                                                else if (is.numeric(v)) v
+                                                else Inf,
+                                    numeric(1))
+      cols[[2L * j]] <- vapply(col,
+                               function(v) if (is.character(v)) v else "",
+                               character(1))
     }
 
     ord_ok <- ok_idx[do.call(order, c(cols, list(decreasing = decreasing)))]
@@ -370,7 +364,7 @@ sortX.data.frame <- function(x,
       
     } else {
       # Regular column
-      col_val <- x[, col_i]
+      col_val <- if (is.data.frame(x)) x[[col_i]] else x[, col_i]
       # Optionally treat factors as character
       if (is.factor(col_val) && factorsAsCharacter)
         col_val <- as.character(col_val)

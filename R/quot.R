@@ -62,6 +62,10 @@ quot <- function(x, lag = 1L, quotients = 1L, ...) {
     for (i in seq_len(quotients))
       r <- r[i1] / r[-length(r):-(length(r) - lag + 1L)]
 
+  # the first lag * quotients time points are lost, as in diff()
+  if (is.ts(x))
+    return(ts(r, end = tsp(x)[2L], frequency = tsp(x)[3L]))
+
   class(r) <- oldClass(x)
   r
 

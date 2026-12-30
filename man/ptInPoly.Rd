@@ -21,6 +21,7 @@ an integer vector of length \code{length(x)}:
 \item{0}{point is outside the polygon.}
 \item{1}{point is inside the polygon or on its boundary.}
 }
+Points with a missing coordinate yield \code{NA}.
 }
 \description{
 Determines whether points lie inside a polygon.
