@@ -46,10 +46,11 @@ way to see why `LCM(0, 6)` has to be 0 rather than 6.
 
 The arguments must not exceed `2^53` (`9007199254740992`) in absolute
 value, the largest integer up to which every integer can be represented
-exactly in a double, as in [`factorize()`](factorize.md). The
-computation runs entirely in 64-bit integers; a least common multiple
-beyond `2^53` is an error, not a rounded value, so the result never
-depends on the order of the arguments.
+exactly in a double, as in
+[`factorize()`](https://andrisignorell.github.io/bedrock/reference/factorize.md).
+The computation runs entirely in 64-bit integers; a least common
+multiple beyond `2^53` is an error, not a rounded value, so the result
+never depends on the order of the arguments.
 
 ## Zero
 
@@ -62,10 +63,14 @@ multiple of every number and the smallest non-negative one, so
 
 ## See also
 
-Other number.theory: [`digitSum()`](digitSum.md),
-[`divisors()`](divisors.md), [`factorize()`](factorize.md),
-[`fibonacci()`](fibonacci.md), [`isOdd()`](isOdd.md),
-[`isPrime()`](isPrime.md), [`primes()`](primes.md)
+Other number.theory:
+[`digitSum()`](https://andrisignorell.github.io/bedrock/reference/digitSum.md),
+[`divisors()`](https://andrisignorell.github.io/bedrock/reference/divisors.md),
+[`factorize()`](https://andrisignorell.github.io/bedrock/reference/factorize.md),
+[`fibonacci()`](https://andrisignorell.github.io/bedrock/reference/fibonacci.md),
+[`isOdd()`](https://andrisignorell.github.io/bedrock/reference/isOdd.md),
+[`isPrime()`](https://andrisignorell.github.io/bedrock/reference/isPrime.md),
+[`primes()`](https://andrisignorell.github.io/bedrock/reference/primes.md)
 
 ## Examples
 

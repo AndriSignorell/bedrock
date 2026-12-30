@@ -62,8 +62,11 @@ applications.
 
 ## See also
 
-Other datasets: [`Cards`](Cards.md), [`Pizza`](Pizza.md),
-[`Roulette`](Roulette.md), [`readCourseData()`](readCourseData.md)
+Other datasets:
+[`Cards`](https://andrisignorell.github.io/bedrock/reference/Cards.md),
+[`Pizza`](https://andrisignorell.github.io/bedrock/reference/Pizza.md),
+[`Roulette`](https://andrisignorell.github.io/bedrock/reference/Roulette.md),
+[`readCourseData()`](https://andrisignorell.github.io/bedrock/reference/readCourseData.md)
 
 ## Examples
 

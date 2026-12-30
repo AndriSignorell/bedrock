@@ -109,7 +109,9 @@ this changes index positions).
 [`forecast::ma()`](https://pkg.robjhyndman.com/forecast/reference/ma.html),
 [`runmed()`](https://rdrr.io/r/stats/runmed.html)
 
-Other vector.window: [`midx()`](midx.md), [`quot()`](quot.md)
+Other vector.window:
+[`midx()`](https://andrisignorell.github.io/bedrock/reference/midx.md),
+[`quot()`](https://andrisignorell.github.io/bedrock/reference/quot.md)
 
 ## Examples
 

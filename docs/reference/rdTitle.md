@@ -32,10 +32,13 @@ trailing whitespace. Stops with an error if `topic` is not found.
 
 [`tools::parse_Rd()`](https://rdrr.io/r/tools/parse_Rd.html)
 
-Other pkg.funinfo: [`auditNames()`](auditNames.md),
-[`funArgs()`](funArgs.md), [`funCalls()`](funCalls.md),
-[`funKeywords()`](funKeywords.md), [`funList()`](funList.md),
-[`rdLabels()`](rdLabels.md)
+Other pkg.funinfo:
+[`auditNames()`](https://andrisignorell.github.io/bedrock/reference/auditNames.md),
+[`funArgs()`](https://andrisignorell.github.io/bedrock/reference/funArgs.md),
+[`funCalls()`](https://andrisignorell.github.io/bedrock/reference/funCalls.md),
+[`funKeywords()`](https://andrisignorell.github.io/bedrock/reference/funKeywords.md),
+[`funList()`](https://andrisignorell.github.io/bedrock/reference/funList.md),
+[`rdLabels()`](https://andrisignorell.github.io/bedrock/reference/rdLabels.md)
 
 ## Examples
 
@@ -50,13 +53,13 @@ writeLines(c("\\\\name{foo}", "\\\\alias{foo}", "\\\\alias{bar}",
            file.path(man, "foo.Rd"))
 
 rdTitle("foo", man = man)
-#> Warning: C:\Users\andri\AppData\Local\Temp\RtmpsBRaqc/man/foo.Rd:1: unexpected '{'
+#> Warning: C:\Users\andri\AppData\Local\Temp\RtmpSMyAEf/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 rdTitle("bar", man = man)          # aliases are matched as well
-#> Warning: C:\Users\andri\AppData\Local\Temp\RtmpsBRaqc/man/foo.Rd:1: unexpected '{'
+#> Warning: C:\Users\andri\AppData\Local\Temp\RtmpSMyAEf/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 rdTitle("nothing", man = man)      # NA
-#> Warning: C:\Users\andri\AppData\Local\Temp\RtmpsBRaqc/man/foo.Rd:1: unexpected '{'
+#> Warning: C:\Users\andri\AppData\Local\Temp\RtmpSMyAEf/man/foo.Rd:1: unexpected '{'
 #> [1] NA
 
 unlink(man, recursive = TRUE)

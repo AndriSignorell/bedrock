@@ -46,10 +46,13 @@ standards.
 
 [`getParseData()`](https://rdrr.io/r/utils/getParseData.html)
 
-Other pkg.funinfo: [`auditNames()`](auditNames.md),
-[`funArgs()`](funArgs.md), [`funKeywords()`](funKeywords.md),
-[`funList()`](funList.md), [`rdLabels()`](rdLabels.md),
-[`rdTitle()`](rdTitle.md)
+Other pkg.funinfo:
+[`auditNames()`](https://andrisignorell.github.io/bedrock/reference/auditNames.md),
+[`funArgs()`](https://andrisignorell.github.io/bedrock/reference/funArgs.md),
+[`funKeywords()`](https://andrisignorell.github.io/bedrock/reference/funKeywords.md),
+[`funList()`](https://andrisignorell.github.io/bedrock/reference/funList.md),
+[`rdLabels()`](https://andrisignorell.github.io/bedrock/reference/rdLabels.md),
+[`rdTitle()`](https://andrisignorell.github.io/bedrock/reference/rdTitle.md)
 
 ## Examples
 

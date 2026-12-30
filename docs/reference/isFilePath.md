@@ -22,11 +22,15 @@ isFilePath(x)
 
 ## See also
 
-[`isUrl()`](isUrl.md) for the complementary URL check.
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isUrl.md)
+for the complementary URL check.
 
-Other file.path: [`buildPath()`](buildPath.md),
-[`findDownload()`](findDownload.md), [`isUrl()`](isUrl.md),
-[`splitPath()`](splitPath.md), [`urlExists()`](urlExists.md)
+Other file.path:
+[`buildPath()`](https://andrisignorell.github.io/bedrock/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/bedrock/reference/findDownload.md),
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isUrl.md),
+[`splitPath()`](https://andrisignorell.github.io/bedrock/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/bedrock/reference/urlExists.md)
 
 ## Examples
 

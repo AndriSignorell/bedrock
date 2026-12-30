@@ -31,11 +31,13 @@ the value of the argument or `default`.
 ## See also
 
 For extracting several arguments at once use
-[`extractArgs()`](extractArgs.md).
+[`extractArgs()`](https://andrisignorell.github.io/bedrock/reference/extractArgs.md).
 
-Other pkg.args: [`callIf()`](callIf.md),
-[`extractArgs()`](extractArgs.md), [`mergeArgs()`](mergeArgs.md),
-[`recycle()`](recycle.md)
+Other pkg.args:
+[`callIf()`](https://andrisignorell.github.io/bedrock/reference/callIf.md),
+[`extractArgs()`](https://andrisignorell.github.io/bedrock/reference/extractArgs.md),
+[`mergeArgs()`](https://andrisignorell.github.io/bedrock/reference/mergeArgs.md),
+[`recycle()`](https://andrisignorell.github.io/bedrock/reference/recycle.md)
 
 ## Examples
 

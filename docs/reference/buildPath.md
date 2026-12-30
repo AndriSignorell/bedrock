@@ -47,9 +47,12 @@ function in the `swissValet` package is useful for this purpose.
 
 ## See also
 
-Other file.path: [`findDownload()`](findDownload.md),
-[`isFilePath()`](isFilePath.md), [`isUrl()`](isUrl.md),
-[`splitPath()`](splitPath.md), [`urlExists()`](urlExists.md)
+Other file.path:
+[`findDownload()`](https://andrisignorell.github.io/bedrock/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/bedrock/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isUrl.md),
+[`splitPath()`](https://andrisignorell.github.io/bedrock/reference/splitPath.md),
+[`urlExists()`](https://andrisignorell.github.io/bedrock/reference/urlExists.md)
 
 ## Examples
 

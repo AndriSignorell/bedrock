@@ -77,9 +77,12 @@ returned as `NA`.
 [`tools::file_ext()`](https://rdrr.io/r/tools/fileutils.html),
 [`tools::file_path_sans_ext()`](https://rdrr.io/r/tools/fileutils.html)
 
-Other file.path: [`buildPath()`](buildPath.md),
-[`findDownload()`](findDownload.md), [`isFilePath()`](isFilePath.md),
-[`isUrl()`](isUrl.md), [`urlExists()`](urlExists.md)
+Other file.path:
+[`buildPath()`](https://andrisignorell.github.io/bedrock/reference/buildPath.md),
+[`findDownload()`](https://andrisignorell.github.io/bedrock/reference/findDownload.md),
+[`isFilePath()`](https://andrisignorell.github.io/bedrock/reference/isFilePath.md),
+[`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isUrl.md),
+[`urlExists()`](https://andrisignorell.github.io/bedrock/reference/urlExists.md)
 
 ## Examples
 

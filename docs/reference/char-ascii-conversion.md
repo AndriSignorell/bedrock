@@ -70,9 +70,10 @@ The `output` argument controls the representation returned by
 [`charToRaw()`](https://rdrr.io/r/base/rawConversion.html),
 [`rawToChar()`](https://rdrr.io/r/base/rawConversion.html)
 
-Other string.transform: [`mGsub()`](mGsub.md),
-[`strSplitToCol()`](strSplitToCol.md),
-[`strSplitToDummy()`](strSplitToDummy.md)
+Other string.transform:
+[`mGsub()`](https://andrisignorell.github.io/bedrock/reference/mGsub.md),
+[`strSplitToCol()`](https://andrisignorell.github.io/bedrock/reference/strSplitToCol.md),
+[`strSplitToDummy()`](https://andrisignorell.github.io/bedrock/reference/strSplitToDummy.md)
 
 ## Examples
 

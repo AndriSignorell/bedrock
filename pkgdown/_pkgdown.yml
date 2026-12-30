@@ -1,5 +1,5 @@
 
-url: https://andrisignorell.github.io/pharos/
+url: https://andrisignorell.github.io/bedrock/
 
 home:
   title: bedrock
@@ -19,24 +19,16 @@ template:
   
 navbar:
   structure:
-    left:  [version, home, intro, reference, articles, tutorials, news]
+    left:  [home, intro, reference, articles, tutorials, news]
     right: [github]
   components:
-    version:
-      icon: fa-book
-      menu:
-      - text: "Documentation for version of package:"
-      - text: Released
-        href: https://andrisignorell.github.io/bedrock/
-      - text: In-development
-        href: https://andrisignorell.github.io/bedrock/dev/
     articles:
       text: Tutorials
       menu:
         - text: "PDF:"
         - text: 'Combinatorics'
-          href:  https://github.com/AndriSignorell/bedrock/blob/main/vignettes/Combinatorics.pdf
-
+          href: https://github.com/AndriSignorell/bedrock/blob/main/vignettes/Combinatorics.pdf
+          
 # About package ==============================================================
 reference:
 - title: Data Manipulation
@@ -218,6 +210,7 @@ reference:
   - sampleX
   - rSum21
   - rBetaShape
+  - generatePassword
 
 - title: Files & Paths
   desc: >

@@ -71,8 +71,11 @@ du zéro*).
 
 ## See also
 
-Other datasets: [`Cards`](Cards.md), [`Pizza`](Pizza.md),
-[`Tarot`](Tarot.md), [`readCourseData()`](readCourseData.md)
+Other datasets:
+[`Cards`](https://andrisignorell.github.io/bedrock/reference/Cards.md),
+[`Pizza`](https://andrisignorell.github.io/bedrock/reference/Pizza.md),
+[`Tarot`](https://andrisignorell.github.io/bedrock/reference/Tarot.md),
+[`readCourseData()`](https://andrisignorell.github.io/bedrock/reference/readCourseData.md)
 
 ## Examples
 
