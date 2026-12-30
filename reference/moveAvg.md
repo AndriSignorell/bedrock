@@ -76,9 +76,10 @@ positions unless `endrule` specifies otherwise.
 
 ## Details
 
-The core computation uses cumulative sums for O(n) efficiency: \$\$ \bar
-x_i = \frac{1}{k}\sum\_{j} x\_{i+j} \$\$ where the summation range
-depends on `align`.
+The core computation uses block-wise partial sums for O(n) efficiency.
+No differences are taken, so that small values next to very large ones
+keep their precision: \$\$ \bar x_i = \frac{1}{k}\sum\_{j} x\_{i+j} \$\$
+where the summation range depends on `align`.
 
 **Even-order windows and center alignment**
 

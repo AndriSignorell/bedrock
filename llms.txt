@@ -1,7 +1,6 @@
 # 📦 bedrock
 
-**Title:** Base Functions for the DescToolsX Ecosystem  
-**License:** GPL (≥ 2)
+**Base Functions for the DescToolsX Ecosystem**
 
 ## 🧩 Overview
 
@@ -11,8 +10,8 @@ manipulation, inspection, vector operations, string handling, math and
 combinatorics — that serve as building blocks for the higher-level
 statistical, graphics, and modelling packages of the suite.
 
-The package is self-contained. It has no dependency on any other package
-of the suite and is equally useful on its own.
+It does not depend on any other package of the suite and is equally
+useful on its own.
 
 It follows the DescToolsX design rules: a consistent lowerCamelCase API,
 generic functions with S3 methods, predictable argument names and
@@ -38,6 +37,10 @@ remotes::install_github("AndriSignorell/bedrock")
 
 ## 📚 Core Features
 
+A selection; the
+[reference](https://andrisignorell.github.io/bedrock/reference/) lists
+all functions.
+
 ### 🔹 Data Manipulation
 
 Appending, recoding, renaming, sorting, and reshaping of vectors,
@@ -46,7 +49,8 @@ factors, matrices, and data frames.
 - [`appendX()`](https://andrisignorell.github.io/bedrock/reference/appendX.md),
   [`appendRowNames()`](https://andrisignorell.github.io/bedrock/reference/appendRowNames.md),
   [`appendEnum()`](https://andrisignorell.github.io/bedrock/reference/appendEnum.md)
-- [`recodeX()`](https://andrisignorell.github.io/bedrock/reference/recodeX.md),
+- [`caseWhen()`](https://andrisignorell.github.io/bedrock/reference/caseWhen.md),
+  [`recodeX()`](https://andrisignorell.github.io/bedrock/reference/recodeX.md),
   [`revCode()`](https://andrisignorell.github.io/bedrock/reference/revCode.md),
   [`combLevels()`](https://andrisignorell.github.io/bedrock/reference/combLevels.md),
   [`dummy()`](https://andrisignorell.github.io/bedrock/reference/dummy.md)
@@ -59,8 +63,9 @@ factors, matrices, and data frames.
   [`toLong()`](https://andrisignorell.github.io/bedrock/reference/long-wide-reshape.md)
   /
   [`toWide()`](https://andrisignorell.github.io/bedrock/reference/long-wide-reshape.md)
-- [`recycle()`](https://andrisignorell.github.io/bedrock/reference/recycle.md),
-  [`columnWrap()`](https://andrisignorell.github.io/bedrock/reference/columnWrap.md),
+- [`groupApply()`](https://andrisignorell.github.io/bedrock/reference/groupApply.md)
+  — apply a function by groups, returning a plain data frame
+- [`multMerge()`](https://andrisignorell.github.io/bedrock/reference/multMerge.md),
   [`compareDataFrames()`](https://andrisignorell.github.io/bedrock/reference/compareDataFrames.md)
 - [`toBaseR()`](https://andrisignorell.github.io/bedrock/reference/toBaseR.md),
   [`stringsAsFactors()`](https://andrisignorell.github.io/bedrock/reference/stringsAsFactors.md)
@@ -83,13 +88,26 @@ Predicates and checks for data quality and structure.
   [`isNA()`](https://andrisignorell.github.io/bedrock/reference/isNA.md)
 - [`allDuplicated()`](https://andrisignorell.github.io/bedrock/reference/allDuplicated.md),
   [`allIdentical()`](https://andrisignorell.github.io/bedrock/reference/allIdentical.md),
-  [`completeColumns()`](https://andrisignorell.github.io/bedrock/reference/completeColumns.md),
-  [`countCompCases()`](https://andrisignorell.github.io/bedrock/reference/countCompCases.md),
+  [`nUnique()`](https://andrisignorell.github.io/bedrock/reference/nunique.md),
   [`flags()`](https://andrisignorell.github.io/bedrock/reference/flags.md)
-- Between operators: `%[]%`, `%()%`, `%[)%`, `%(]%`
+- [`completeColumns()`](https://andrisignorell.github.io/bedrock/reference/completeColumns.md),
+  [`countCompCases()`](https://andrisignorell.github.io/bedrock/reference/countCompCases.md)
 - [`isFilePath()`](https://andrisignorell.github.io/bedrock/reference/isFilePath.md),
   [`isUrl()`](https://andrisignorell.github.io/bedrock/reference/isURL.md),
   [`isEuclid()`](https://andrisignorell.github.io/bedrock/reference/isEuclid.md)
+- Argument checks:
+  [`checkFlag()`](https://andrisignorell.github.io/bedrock/reference/checkFlag.md),
+  [`checkCount()`](https://andrisignorell.github.io/bedrock/reference/checkCount.md),
+  [`checkString()`](https://andrisignorell.github.io/bedrock/reference/checkString.md),
+  [`checkConfLevel()`](https://andrisignorell.github.io/bedrock/reference/checkConfLevel.md)
+
+### 🔹 Ranges & Intervals
+
+- Between operators: `%[]%`, `%()%`, `%[)%`, `%(]%`
+- Outside operators: `%][%`, `%)(%`, `%](%`, `%)[%`
+- [`overlaps()`](https://andrisignorell.github.io/bedrock/reference/intervals.md),
+  [`overlapSize()`](https://andrisignorell.github.io/bedrock/reference/intervals.md),
+  [`distance()`](https://andrisignorell.github.io/bedrock/reference/intervals.md)
 
 ### 🔹 Vector Operations
 
@@ -101,12 +119,15 @@ Predicates and checks for data quality and structure.
   [`nz()`](https://andrisignorell.github.io/bedrock/reference/nz.md)
 - [`trim()`](https://andrisignorell.github.io/bedrock/reference/trim.md),
   [`winsorize()`](https://andrisignorell.github.io/bedrock/reference/winsorize.md),
-  [`setLength()`](https://andrisignorell.github.io/bedrock/reference/setLength.md)
+  [`setLength()`](https://andrisignorell.github.io/bedrock/reference/setLength.md),
+  [`recycle()`](https://andrisignorell.github.io/bedrock/reference/recycle.md)
 - [`moveAvg()`](https://andrisignorell.github.io/bedrock/reference/moveAvg.md),
+  [`quot()`](https://andrisignorell.github.io/bedrock/reference/quot.md),
   [`midx()`](https://andrisignorell.github.io/bedrock/reference/midx.md),
   [`vRot()`](https://andrisignorell.github.io/bedrock/reference/vRot.md),
-  [`vShift()`](https://andrisignorell.github.io/bedrock/reference/vShift.md),
-  [`pairApply()`](https://andrisignorell.github.io/bedrock/reference/pairApply.md)
+  [`vShift()`](https://andrisignorell.github.io/bedrock/reference/vShift.md)
+- [`pairApply()`](https://andrisignorell.github.io/bedrock/reference/pairApply.md),
+  [`unwhich()`](https://andrisignorell.github.io/bedrock/reference/unwhich.md)
 
 ### 🔹 String Utilities
 
@@ -118,24 +139,27 @@ Predicates and checks for data quality and structure.
   /
   [`asciiToChar()`](https://andrisignorell.github.io/bedrock/reference/char-ascii-conversion.md),
   [`asCDateFmt()`](https://andrisignorell.github.io/bedrock/reference/asCDateFmt.md)
+- [`columnWrap()`](https://andrisignorell.github.io/bedrock/reference/columnWrap.md),
+  [`generatePassword()`](https://andrisignorell.github.io/bedrock/reference/generatePassword.md)
 
 ### 🔹 Mathematical Functions
 
 - [`roundTo()`](https://andrisignorell.github.io/bedrock/reference/roundTo.md),
   [`linScale()`](https://andrisignorell.github.io/bedrock/reference/linScale.md),
   [`logit()`](https://andrisignorell.github.io/bedrock/reference/logit.md)
+  /
+  [`logitInv()`](https://andrisignorell.github.io/bedrock/reference/logit.md)
 - [`nDec()`](https://andrisignorell.github.io/bedrock/reference/precision.md),
+  [`maxDec()`](https://andrisignorell.github.io/bedrock/reference/precision.md),
   [`prec()`](https://andrisignorell.github.io/bedrock/reference/precision.md),
-  [`frac()`](https://andrisignorell.github.io/bedrock/reference/precision.md),
-  `maxDigits()`
+  [`frac()`](https://andrisignorell.github.io/bedrock/reference/precision.md)
 - [`rankX()`](https://andrisignorell.github.io/bedrock/reference/rankX.md),
-  [`percentRank()`](https://andrisignorell.github.io/bedrock/reference/percentRank.md),
-  [`nUnique()`](https://andrisignorell.github.io/bedrock/reference/nunique.md)
+  [`percentRank()`](https://andrisignorell.github.io/bedrock/reference/percentRank.md)
 - [`dotProd()`](https://andrisignorell.github.io/bedrock/reference/dotProd.md),
   [`crossProd()`](https://andrisignorell.github.io/bedrock/reference/crossProd.md),
   [`crossProdN()`](https://andrisignorell.github.io/bedrock/reference/crossProdN.md)
 - [`unirootAll()`](https://andrisignorell.github.io/bedrock/reference/unirootAll.md),
-  [`untable()`](https://andrisignorell.github.io/bedrock/reference/untable.md)
+  [`ptInPoly()`](https://andrisignorell.github.io/bedrock/reference/ptInPoly.md)
 
 ### 🔹 Number Theory & Combinatorics
 
@@ -161,12 +185,13 @@ Predicates and checks for data quality and structure.
   [`permn()`](https://andrisignorell.github.io/bedrock/reference/permn.md)
 - [`sampleX()`](https://andrisignorell.github.io/bedrock/reference/sampleX.md),
   [`randGroupSplit()`](https://andrisignorell.github.io/bedrock/reference/randGroupSplit.md),
-  [`unwhich()`](https://andrisignorell.github.io/bedrock/reference/unwhich.md)
+  [`withSeed()`](https://andrisignorell.github.io/bedrock/reference/withSeed.md)
 
-### 🔹 Tables & Merging
+### 🔹 Tables
 
-- [`collapseTable()`](https://andrisignorell.github.io/bedrock/reference/collapseTable.md),
-  [`multMerge()`](https://andrisignorell.github.io/bedrock/reference/multMerge.md),
+- [`parseTable()`](https://andrisignorell.github.io/bedrock/reference/parseTable.md),
+  [`collapseTable()`](https://andrisignorell.github.io/bedrock/reference/collapseTable.md),
+  [`untable()`](https://andrisignorell.github.io/bedrock/reference/untable.md),
   [`printCharMatrix()`](https://andrisignorell.github.io/bedrock/reference/printCharMatrix.md)
 
 ### 🔹 Labels & Metadata
@@ -190,15 +215,14 @@ Predicates and checks for data quality and structure.
 - [`urlExists()`](https://andrisignorell.github.io/bedrock/reference/urlExists.md),
   [`pdfManual()`](https://andrisignorell.github.io/bedrock/reference/pdfManual.md)
 - [`parseSasDatalines()`](https://andrisignorell.github.io/bedrock/reference/parseSASDatalines.md)
-  — parse SAS DATALINES blocks into a data.frame
+  — parse SAS DATALINES blocks into a data frame
 
 ### 🔹 Programming & Introspection
 
 - [`callIf()`](https://andrisignorell.github.io/bedrock/reference/callIf.md),
   [`mergeArgs()`](https://andrisignorell.github.io/bedrock/reference/mergeArgs.md),
   [`extractArgs()`](https://andrisignorell.github.io/bedrock/reference/extractArgs.md),
-  [`getDotsArg()`](https://andrisignorell.github.io/bedrock/reference/getDotsArg.md),
-  [`quot()`](https://andrisignorell.github.io/bedrock/reference/quot.md)
+  [`getDotsArg()`](https://andrisignorell.github.io/bedrock/reference/getDotsArg.md)
 - [`resolveFormula()`](https://andrisignorell.github.io/bedrock/reference/resolveFormula.md),
   [`resolveGroups()`](https://andrisignorell.github.io/bedrock/reference/resolveGroups.md),
   [`resolveContingency()`](https://andrisignorell.github.io/bedrock/reference/resolveContingency.md)
@@ -239,9 +263,11 @@ x %[]% c(3, 6)
 
 # first non-missing value
 coalesceX(c(NA, NA, 5, 3))
+#> [1] 5
 
 # round to arbitrary multiples
 roundTo(c(1.23, 4.56), 0.25)
+#> [1] 1.25 4.50
 
 # all 2-element subsets
 combSet(letters[1:4], 2)
@@ -256,6 +282,9 @@ sas <- "
   ;
 "
 parseSasDatalines(sas)
+#>    name age score
+#> 1 Alice  30  95.5
+#> 2   Bob  25  88.0
 ```
 
 ## 🙏 Acknowledgements
